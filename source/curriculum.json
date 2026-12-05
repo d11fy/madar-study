@@ -91,7 +91,18 @@
         "applyEnglish": [
           "What is the difference between reading a laboratory value and understanding it chemically?",
           "Reading identifies the number; understanding links it to the substance, its function and the effects of changes."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A patient has an abnormal glucose result. What is the main aim of the first biochemistry lecture?",
+          "options": [
+            "Connect the laboratory value to molecules and body function",
+            "Diagnose the disease from glucose alone",
+            "Memorize all metabolic pathways",
+            "Ignore symptoms and laboratory values"
+          ],
+          "translation": "مريض لديه قراءة جلوكوز غير طبيعية؛ ما الهدف من المحاضرة الأولى؟",
+          "explanation": "نتعامل مع الرقم بوصفه معلومة عن الجزيئات ووظائفها، ونربطه بالسياق السريري دون تشخيص اعتمادًا على نتيجة واحدة. يبدأ المسار بالمريض ثم العضو والنسيج والخلية والجزيء والذرة."
+        }
       },
       {
         "no": "2",
@@ -139,6 +150,11 @@
             "المركب (Compound)",
             "مادة تتكون من عناصر مختلفة مرتبطة كيميائيًا.",
             "H₂O مركب، بينما المحلول الملحي خليط."
+          ],
+          [
+            "Mixture",
+            "المخلوط مزيج مادي لمادتين أو أكثر دون تكون مركب كيميائي جديد.",
+            "المحلول الملحي مثال على المخلوط المتجانس؛ الماء مركب وليس عنصرًا."
           ]
         ],
         "apply": [
@@ -178,12 +194,33 @@
           [
             "Compound",
             "A substance made of different elements chemically bonded."
+          ],
+          [
+            "Mixture",
+            "A physical combination of substances that are not chemically joined as a new compound."
           ]
         ],
         "applyEnglish": [
           "An atom has 11 protons and 10 electrons. What is its net charge?",
           "+1."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A neutral atom has 11 protons and loses one electron. What is its resulting charge?",
+          "options": [
+            "+1",
+            "−1",
+            "0",
+            "+2"
+          ],
+          "translation": "ذرة متعادلة فيها 11 بروتونًا وفقدت إلكترونًا؛ ما شحنتها؟",
+          "explanation": "بعد الفقد يصبح عدد الإلكترونات 10. الشحنة الكلية = 11 − 10 = +1. النيوترونات لا تدخل في حساب الشحنة. فقد الإلكترون ينتج كاتيونًا، واكتسابه ينتج أنيونًا."
+        },
+        "trueFalse": {
+          "prompt": "A neutron has no electrical charge.",
+          "truth": true,
+          "translation": "النيوترون لا يملك شحنة كهربائية.",
+          "explanation": "تغيير عدد الإلكترونات وليس النيوترونات يغير الشحنة الصافية للذرة."
+        }
       },
       {
         "no": "3",
@@ -257,7 +294,24 @@
         "applyEnglish": [
           "Does δ− on oxygen in water mean that it is an O²⁻ ion?",
           "No. It is a partial charge."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which interaction exists between the oxygen of one water molecule and the hydrogen of another?",
+          "options": [
+            "Hydrogen bonding",
+            "Ionic bonding within NaCl",
+            "Nonpolar covalent bonding",
+            "Electron transfer from oxygen to hydrogen"
+          ],
+          "translation": "أي تفاعل يربط أكسجين جزيء ماء بهيدروجين جزيء ماء آخر؟",
+          "explanation": "داخل جزيء الماء توجد روابط تساهمية قطبية، أما بين الجزيئات فتوجد روابط هيدروجينية. الشحنات δ− وδ+ جزئية وليست شحنات أيونية كاملة."
+        },
+        "trueFalse": {
+          "prompt": "The O–H bond within water is a hydrogen bond.",
+          "truth": false,
+          "translation": "الرابطة O–H داخل جزيء الماء رابطة هيدروجينية.",
+          "explanation": "هي تساهمية قطبية، أما الهيدروجينية فتربط مناطق قطبية بين الجزيئات."
+        }
       },
       {
         "no": "4",
@@ -340,7 +394,18 @@
         "applyEnglish": [
           "Why does evaporation of sweat cool the skin?",
           "Evaporation requires heat energy."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Why does water surround Na⁺ with its oxygen side?",
+          "options": [
+            "Oxygen has a partial negative charge",
+            "Oxygen has a full positive charge",
+            "Water is nonpolar",
+            "Sodium and oxygen have the same charge"
+          ],
+          "translation": "لماذا يتجه طرف الأكسجين في الماء نحو أيون الصوديوم؟",
+          "explanation": "الأكسجين يجذب الإلكترونات أكثر من الهيدروجين، فيحمل δ− وينجذب إلى Na⁺. ويحدث العكس مع Cl⁻ حيث تتجه أطراف الهيدروجين δ+ نحوه. هذه القطبية تفسر دور الماء كمذيب ووسيط نقل."
+        }
       },
       {
         "no": "5",
@@ -383,6 +448,16 @@
             "Hypertonic",
             "محلول ذو تركيز فعال أعلى خارج الخلية.",
             "يخرج الماء فتنكمش الخلية."
+          ],
+          [
+            "Selectively permeable membrane",
+            "غشاء يسمح بمرور بعض المواد دون غيرها أو بسرعات مختلفة.",
+            "نفاذية الغشاء تؤثر في انتقال الماء والمواد المذابة؛ لا يساوي التركيز وحده التوتر."
+          ],
+          [
+            "Concentration units",
+            "النسبة المئوية وملغ/ديسيلتر ومليمول/لتر وملي مكافئ/لتر وحدات يرد استعمالها في المختبر.",
+            "0.9% NaCl = 0.9 g/100 mL؛ لا تعني أن كل كيس يحتوي الكمية نفسها."
           ]
         ],
         "apply": [
@@ -418,12 +493,37 @@
           [
             "Hypertonic",
             "A solution with a higher effective solute concentration outside the cell."
+          ],
+          [
+            "Selectively permeable membrane",
+            "A membrane that permits some substances to pass more readily than others."
+          ],
+          [
+            "Concentration units",
+            "Common nursing units include percent, mg/dL, mmol/L and mEq/L."
           ]
         ],
         "applyEnglish": [
           "What happens to a red blood cell in a hypertonic solution?",
           "It shrinks as water leaves the cell."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A red blood cell is placed in a hypotonic solution. What is the expected net movement of water?",
+          "options": [
+            "Into the cell",
+            "Out of the cell",
+            "No net movement",
+            "Only movement of sodium"
+          ],
+          "translation": "وُضعت كرية دم حمراء في محلول منخفض التوتر؛ إلى أين يتحرك الماء؟",
+          "explanation": "ينتقل الماء صافيًا إلى الخلية لأن تركيز المذاب الفعال خارجها أقل. تتمدد الخلية وقد تنحل. في isotonic لا يتغير حجمها صافيًا، وفي hypertonic يخرج الماء وتنكمش. 0.9% NaCl تعني 0.9 g لكل 100 mL من المحلول."
+        },
+        "trueFalse": {
+          "prompt": "A hypertonic solution causes net water movement out of a red blood cell.",
+          "truth": true,
+          "translation": "المحلول مرتفع التوتر يؤدي إلى خروج الماء صافيًا من كرية الدم.",
+          "explanation": "الفرق في تركيز المذاب الفعال يجعل حجم الخلية ينخفض."
+        }
       },
       {
         "no": "6",
@@ -497,7 +597,18 @@
         "applyEnglish": [
           "Does low Na⁺ concentration always mean that total body sodium is low?",
           "No. Concentration also depends on the amount of water."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which electrolyte is predominantly intracellular?",
+          "options": [
+            "Potassium (K⁺)",
+            "Sodium (Na⁺)",
+            "Chloride (Cl⁻)",
+            "Bicarbonate (HCO₃⁻)"
+          ],
+          "translation": "أي إلكتروليت يوجد بتركيز أعلى داخل الخلايا؟",
+          "explanation": "البوتاسيوم هو الكاتيون الرئيسي داخل الخلية، والصوديوم خارجها. لا يعني ذلك غياب أي منهما من الحيز الآخر. توازن الشحنات والماء مهم لوظيفة الأعصاب والعضلات. المحاضرة متاحة هنا ضمن المنهاج الكامل مع تنبيه الاستبعاد المؤقت."
+        }
       },
       {
         "no": "7",
@@ -545,6 +656,11 @@
             "CO₂",
             "يتصل كيميائيًا بتكوين H⁺ في نظام البيكربونات.",
             "ارتفاع CO₂ يميل إلى خفض pH عند ثبات العوامل الأخرى."
+          ],
+          [
+            "Hydrogen ion activity",
+            "ازدياد نشاط H⁺ يعني انخفاض pH.",
+            "التغير بوحدة على المقياس اللوغاريتمي يعادل تغيرًا بنحو عشرة أضعاف في نشاط H⁺."
           ]
         ],
         "apply": [
@@ -584,12 +700,33 @@
           [
             "Carbon dioxide (CO₂)",
             "Chemically linked to H⁺ formation in the bicarbonate system."
+          ],
+          [
+            "Hydrogen ion activity",
+            "An increase in hydrogen ion activity corresponds to a decrease in pH."
           ]
         ],
         "applyEnglish": [
           "How does H⁺ activity at pH 6 compare with pH 7?",
           "Approximately ten times higher."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Arterial blood pH is 7.28. Which interpretation is correct?",
+          "options": [
+            "Acidemia",
+            "Alkalemia",
+            "Normal arterial pH",
+            "The cause is definitely respiratory"
+          ],
+          "translation": "درجة حموضة الدم الشرياني 7.28؛ ما التفسير الصحيح؟",
+          "explanation": "المدى الطبيعي 7.35–7.45. القيمة 7.28 أقل من الطبيعي رغم أنها فوق 7، فتسمى acidemia. لا تحدد قيمة pH وحدها السبب. المقياس لوغاريتمي؛ انخفاض pH من 7 إلى 6 يعني زيادة نشاط H⁺ نحو عشرة أضعاف."
+        },
+        "trueFalse": {
+          "prompt": "A pH change from 7 to 6 represents only a twofold increase in hydrogen ion activity.",
+          "truth": false,
+          "translation": "الانتقال من pH 7 إلى 6 يضاعف نشاط H⁺ مرتين فقط.",
+          "explanation": "الزيادة تقارب عشرة أضعاف لأن المقياس لوغاريتمي."
+        }
       },
       {
         "no": "8",
@@ -642,6 +779,11 @@
             "Metabolic alkalosis",
             "اضطراب أولي بارتفاع HCO₃⁻ يميل إلى رفع pH.",
             "التعويض ليس مرادفًا لزوال السبب."
+          ],
+          [
+            "Compensation",
+            "استجابة فسيولوجية تحد من أثر الاضطراب الحمضي القاعدي الأولي.",
+            "التعويض ليس إثباتًا لزوال السبب، ولا تكفي قراءة pH منفردة."
           ]
         ],
         "apply": [
@@ -685,12 +827,33 @@
           [
             "Metabolic alkalosis",
             "A primary rise in HCO₃⁻ that tends to raise pH."
+          ],
+          [
+            "Compensation",
+            "Physiological responses that oppose the primary acid–base disturbance."
           ]
         ],
         "applyEnglish": [
           "In a simplified example, pH and HCO₃⁻ are low. What primary disturbance is suggested?",
           "Metabolic acidosis."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "An ABG shows pH 7.28, low HCO₃⁻ and low PaCO₂. Which pattern best fits?",
+          "options": [
+            "Metabolic acidosis with a respiratory compensatory response",
+            "Primary respiratory acidosis",
+            "Primary metabolic alkalosis",
+            "Normal acid–base balance"
+          ],
+          "translation": "نتيجة غازات الدم: pH 7.28 وبيكربونات منخفضة وثاني أكسيد الكربون منخفض؛ أي نمط؟",
+          "explanation": "انخفاض pH مع انخفاض HCO₃⁻ يشير إلى حماض استقلابي؛ انخفاض CO₂ يتفق مع تعويض تنفسي. المعادلة CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. المحاليل المنظمة تعمل سريعًا، والرئتان تتحكمان في CO₂، والكليتان في H⁺ وHCO₃⁻. لا تكفي هذه القيم وحدها للتشخيص السريري."
+        },
+        "trueFalse": {
+          "prompt": "Buffers completely prevent all changes in pH.",
+          "truth": false,
+          "translation": "المحاليل المنظمة تمنع كل تغير في pH.",
+          "explanation": "تحد من مقدار التغير، ولا تجعل pH ثابتًا تمامًا."
+        }
       }
     ]
   },
@@ -768,7 +931,24 @@
         "applyEnglish": [
           "An ocular lens magnifies 10× and the objective 100×. What is the total magnification?",
           "1000×."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "An ocular lens magnifies 10× and an objective magnifies 40×. Calculate total magnification.",
+          "options": [
+            "400×",
+            "50×",
+            "40×",
+            "4×"
+          ],
+          "translation": "عدسة عينية 10× وشيئية 40×؛ احسب التكبير الكلي.",
+          "explanation": "التكبير الكلي = العينية × الشيئية = 400×. القدرة التفريقية Resolution هي تمييز نقطتين متقاربتين؛ لا تساوي التكبير. زيت الغمر يحسن انتقال الضوء عند العدسة المناسبة."
+        },
+        "trueFalse": {
+          "prompt": "Greater magnification always means greater resolution.",
+          "truth": false,
+          "translation": "التكبير الأكبر يعني دائمًا قدرة تفريقية أفضل.",
+          "explanation": "يمكن تكبير صورة دون تحسن التفاصيل؛ المفهومان مختلفان."
+        }
       },
       {
         "no": "3b",
@@ -811,6 +991,11 @@
             "Flagella stain",
             "صبغة تساعد على إظهار الأسواط.",
             "الأسواط رفيعة جدًا ويصعب رؤيتها مباشرة بالضوء."
+          ],
+          [
+            "Mordant",
+            "مادة تساعد على تثبيت الصبغة أو زيادة وضوح التركيب المراد رؤيته.",
+            "تذكر المحاضرة استعمال mordant مع الصبغات؛ راجع وظيفة كل مادة في خطوات غرام."
           ]
         ],
         "apply": [
@@ -846,12 +1031,33 @@
           [
             "Flagella stain",
             "A technique used to visualize flagella."
+          ],
+          [
+            "Mordant",
+            "A substance that helps retain a stain or enhance visibility of a structure."
           ]
         ],
         "applyEnglish": [
           "What does a pink appearance after Gram staining indicate?",
           "Gram-negative bacteria."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "After correct Gram staining, cells appear purple. Which group do they belong to?",
+          "options": [
+            "Gram-positive bacteria",
+            "Gram-negative bacteria",
+            "All acid-fast bacteria",
+            "All unstained cells"
+          ],
+          "translation": "بعد صبغة غرام الصحيحة تظهر الخلايا بنفسجية؛ لأي مجموعة تنتمي؟",
+          "explanation": "البكتيريا Gram-positive تحتفظ بمعقد crystal violet–iodine بسبب طبقة الببتيدوغليكان السميكة؛ أما Gram-negative فتفقد اللون الأول أثناء إزالة اللون وتظهر بلون الصبغة المضادة. الصبغة البسيطة تبيّن الشكل والترتيب ولا تصنف غرام."
+        },
+        "trueFalse": {
+          "prompt": "Simple staining uses a single basic dye.",
+          "truth": true,
+          "translation": "الصبغة البسيطة تستعمل صبغة قاعدية واحدة.",
+          "explanation": "تتيح مشاهدة الشكل والحجم والترتيب."
+        }
       },
       {
         "no": "4a",
@@ -934,7 +1140,18 @@
         "applyEnglish": [
           "Which structure is associated with attachment rather than motility?",
           "Fimbriae."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which bacterial structure primarily enables motility?",
+          "options": [
+            "Flagellum",
+            "Fimbria",
+            "Ribosome",
+            "Nucleoid"
+          ],
+          "translation": "أي تركيب بكتيري مسؤول أساسًا عن الحركة؟",
+          "explanation": "السوط يرتبط بالحركة، والأهداب fimbriae بالالتصاق، وبعض pili بنقل المادة الوراثية. لا تخلط شكل الخلية (coccus أو bacillus) مع تركيبها الخارجي."
+        }
       },
       {
         "no": "4b",
@@ -982,6 +1199,11 @@
             "Endospore",
             "تركيب مقاوم يسمح لبعض البكتيريا بالبقاء عند الظروف غير الملائمة.",
             "ليس وسيلة للتكاثر؛ ينتج عن عملية التبوغ."
+          ],
+          [
+            "Group translocation",
+            "نقل يتم فيه تعديل المادة كيميائيًا أثناء دخولها.",
+            "تصف الشرائح انتقالًا يتطلب بروتين ناقل وPEP، ويختلف عن الانتشار البسيط."
           ]
         ],
         "apply": [
@@ -1021,12 +1243,33 @@
           [
             "Endospore",
             "A resistant structure allowing some bacteria to survive unfavorable conditions."
+          ],
+          [
+            "Group translocation",
+            "Transport in which the substance is chemically modified during passage."
           ]
         ],
         "applyEnglish": [
           "How does active transport differ from simple diffusion?",
           "Active transport requires energy and can move substances against a gradient."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which structure allows some bacteria to survive harsh environmental conditions without reproducing?",
+          "options": [
+            "Endospore",
+            "Ribosome",
+            "Nucleoid",
+            "Plasma membrane alone"
+          ],
+          "translation": "أي تركيب يتيح لبعض البكتيريا البقاء في ظروف قاسية دون أن يكون وسيلة تكاثر؟",
+          "explanation": "الأبواغ الداخلية تراكيب مقاومة وليست أبواغ تكاثر. الغشاء ينظم انتقال المواد، والريبوسوم يشارك في تصنيع البروتين، والمنطقة النووية تحوي المادة الوراثية."
+        },
+        "trueFalse": {
+          "prompt": "Endospore formation is a reproductive process that increases the number of bacterial cells.",
+          "truth": false,
+          "translation": "تكوين البوغ الداخلي وسيلة تكاثر تزيد عدد البكتيريا.",
+          "explanation": "وظيفته البقاء، لا زيادة العدد."
+        }
       },
       {
         "no": "6a",
@@ -1074,6 +1317,11 @@
             "Differential medium",
             "وسط يسمح بتمييز الكائنات وفق خصائص ظاهرة.",
             "مثل اختلاف المظهر نتيجة تفاعل كيميائي."
+          ],
+          [
+            "Microaerophile",
+            "كائن يحتاج للأكسجين ولكن بتركيز أقل من الموجود في الهواء عادة.",
+            "قارن بالهوائي الإجباري واللاهوائي الاختياري."
           ]
         ],
         "apply": [
@@ -1113,12 +1361,33 @@
           [
             "Differential medium",
             "A medium that distinguishes organisms by visible characteristics."
+          ],
+          [
+            "Microaerophile",
+            "An organism that requires oxygen at concentrations below atmospheric levels."
           ]
         ],
         "applyEnglish": [
           "What is the function of a selective medium?",
           "It inhibits some organisms while allowing others to grow."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A medium inhibits some microorganisms while permitting others to grow. Which term applies?",
+          "options": [
+            "Selective medium",
+            "Differential medium only",
+            "Distilled water",
+            "A direct microscopic count"
+          ],
+          "translation": "وسط يمنع بعض الكائنات الدقيقة ويسمح لغيرها بالنمو؛ ما اسمه؟",
+          "explanation": "الانتقائي يفضل نمو فئة على أخرى. التفريقي يميز الكائنات النامية بصفة ظاهرة أو تفاعل معين. قد يجتمع الوصفان في وسط واحد. راجع كذلك متطلبات الحرارة والأكسجين."
+        },
+        "trueFalse": {
+          "prompt": "A medium can be both selective and differential.",
+          "truth": true,
+          "translation": "قد يكون الوسط انتقائيًا وتفريقيًا معًا.",
+          "explanation": "يمكن أن يثبط مجموعة ويميز خصائص مجموعة أخرى."
+        }
       },
       {
         "no": "6b",
@@ -1161,6 +1430,11 @@
             "Plate count",
             "تقدير العدد من المستعمرات القابلة للنمو.",
             "يعبر عن CFU؛ قد تمثل المستعمرة أكثر من خلية."
+          ],
+          [
+            "Colony-forming unit (CFU)",
+            "وحدة حية قادرة على تشكيل مستعمرة في ظروف الزرع.",
+            "المستعمرة قد تنشأ من أكثر من خلية؛ لذلك لا يساوي CFU بالضرورة عدد الخلايا المفردة."
           ]
         ],
         "apply": [
@@ -1196,12 +1470,27 @@
           [
             "Plate count",
             "Estimation of viable cell numbers from colonies that grow."
+          ],
+          [
+            "Colony-forming unit (CFU)",
+            "A viable cell or group of cells capable of forming a visible colony under culture conditions."
           ]
         ],
         "applyEnglish": [
           "During which phase does exponential bacterial multiplication occur?",
           "Log phase."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "In which growth phase does the population increase rapidly by repeated cell division?",
+          "options": [
+            "Log phase",
+            "Lag phase",
+            "Death phase",
+            "Stationary phase"
+          ],
+          "translation": "في أي طور يزداد عدد الخلايا بسرعة نتيجة الانقسام المتكرر؟",
+          "explanation": "Lag مرحلة التأقلم؛ Log نمو أسي؛ Stationary توازن تقريبي بين التكاثر والموت؛ Death انخفاض عدد الخلايا الحية. العد بالزرع يقيس الوحدات المكوّنة للمستعمرات CFU وليس بالضرورة كل خلية منفردة."
+        }
       },
       {
         "no": "7a",
@@ -1293,7 +1582,24 @@
         "applyEnglish": [
           "Why is pasteurization not considered sterilization?",
           "It reduces microbial numbers without necessarily eliminating all microbial forms."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which process is intended to eliminate all microbial life, including bacterial endospores?",
+          "options": [
+            "Sterilization",
+            "Disinfection",
+            "Antisepsis",
+            "Pasteurization"
+          ],
+          "translation": "أي عملية تهدف إلى القضاء على جميع أشكال الحياة الميكروبية بما فيها الأبواغ الداخلية؟",
+          "explanation": "Sterilization تختلف عن disinfection للأسطح وantisepsis للأنسجة الحية. البسترة تقلل الميكروبات ضمن شروط محددة ولا تعني التعقيم. اقرأ الطريقة والهدف قبل اختيار المصطلح."
+        },
+        "trueFalse": {
+          "prompt": "Pasteurization is identical to sterilization.",
+          "truth": false,
+          "translation": "البسترة مطابقة للتعقيم.",
+          "explanation": "تختلف العمليات من حيث الهدف ومدى إزالة الحياة الميكروبية."
+        }
       },
       {
         "no": "7b",
@@ -1336,6 +1642,11 @@
             "Peroxygens",
             "مواد مؤكسدة مثل فوق أكسيد الهيدروجين.",
             "تتلف تراكيب الميكروبات بآليات أكسدة."
+          ],
+          [
+            "Contact time",
+            "المدة التي يتعرض فيها السطح أو الكائن للمطهر وفق ظروف محددة.",
+            "تتأثر الفعالية أيضًا بالتركيز ووجود المواد العضوية وpH كما في صفحة 189."
           ]
         ],
         "apply": [
@@ -1371,12 +1682,27 @@
           [
             "Peroxygens",
             "Oxidizing agents such as hydrogen peroxide."
+          ],
+          [
+            "Contact time",
+            "The duration of exposure to a disinfectant under specified conditions."
           ]
         ],
         "applyEnglish": [
           "What factors besides disinfectant type influence effectiveness?",
           "Contact time, concentration and the presence of organic matter."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Why can organic matter reduce the effectiveness of a chemical disinfectant?",
+          "options": [
+            "It may interfere with disinfectant action",
+            "It always sterilizes the surface",
+            "It makes contact time irrelevant",
+            "It guarantees greater effectiveness"
+          ],
+          "translation": "لماذا قد تقلل المواد العضوية فعالية المطهر؟",
+          "explanation": "يذكر الملف التركيز والمواد العضوية ودرجة الحموضة وزمن التعرض ضمن عوامل الفعالية. لذلك لا يكفي معرفة اسم المطهر أو تركيزه بمعزل عن ظروف استخدامه."
+        }
       },
       {
         "no": "12",
@@ -1468,7 +1794,18 @@
         "applyEnglish": [
           "How do yeasts and molds differ in structure?",
           "Yeasts are unicellular; molds consist of fungal filaments."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which description distinguishes yeast from a typical mold?",
+          "options": [
+            "Yeast is usually unicellular",
+            "Yeast is a prokaryotic bacterium",
+            "Mold never forms hyphae",
+            "Yeast is a helminth"
+          ],
+          "translation": "ما الصفة التي تميز الخميرة من العفن النموذجي؟",
+          "explanation": "الفطريات حقيقية النواة؛ الخميرة غالبًا أحادية الخلية، والعفن يتكون عادة من خيوط hyphae تشكل mycelium. الأوليات والديدان مجموعات مختلفة من الكائنات حقيقية النواة."
+        }
       },
       {
         "no": "14a",
@@ -1511,6 +1848,11 @@
             "Acute / Chronic",
             "المرض الحاد سريع التطور، والمزمن يمتد مدة أطول.",
             "لا يساوي التصنيف مكان العدوى أو طريق انتقالها."
+          ],
+          [
+            "Koch's postulates",
+            "إطار تاريخي يربط كائنًا دقيقًا بمرض معين.",
+            "تُدرس المبادئ والقيود بحسب المحاضرة؛ لا تفترض أن كل عامل يمكن زرعه بالطريقة نفسها."
           ]
         ],
         "apply": [
@@ -1546,12 +1888,33 @@
           [
             "Acute / Chronic",
             "Rapidly developing disease versus disease lasting a longer time."
+          ],
+          [
+            "Koch's postulates",
+            "A historical framework for linking a microorganism to a disease."
           ]
         ],
         "applyEnglish": [
           "Which term describes the number of new cases during a month?",
           "Incidence."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which measure counts new cases occurring during a specified period?",
+          "options": [
+            "Incidence",
+            "Prevalence",
+            "Mortality",
+            "A symptom"
+          ],
+          "translation": "أي مقياس يحسب الحالات الجديدة خلال مدة محددة؟",
+          "explanation": "Incidence يتعلق بالحالات الجديدة، بينما Prevalence يعبر عن الحالات الموجودة. العلامة Sign ملاحظة موضوعية والعرض Symptom ما يشعر به المريض. ينبغي تحديد الفترة والمجتمع عند قراءة المقاييس."
+        },
+        "trueFalse": {
+          "prompt": "Incidence and prevalence always measure the same cases.",
+          "truth": false,
+          "translation": "الحدوث والانتشار يقيسان الحالات نفسها دائمًا.",
+          "explanation": "الحدوث للحالات الجديدة والانتشار للحالات الموجودة."
+        }
       },
       {
         "no": "14b",
@@ -1634,7 +1997,18 @@
         "applyEnglish": [
           "Does an asymptomatic human carrier rule out transmission?",
           "No. A carrier can transmit the pathogen without symptoms."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A person develops an infection associated with a hospital stay. Which concept is most relevant?",
+          "options": [
+            "Nosocomial infection",
+            "Commensalism",
+            "Normal microbiota only",
+            "An inherited trait"
+          ],
+          "translation": "شخص ظهرت لديه عدوى مرتبطة بالإقامة في المستشفى؛ ما المصطلح الأنسب؟",
+          "explanation": "العدوى المرتبطة بالرعاية الصحية مفهوم يختلف عن مجرد وجود الميكروبات الطبيعية. Reservoir مصدر مستمر، Carrier قد ينقل العامل دون أعراض واضحة، ووسيلة الانتقال تحدد كيف يصل العامل إلى المضيف."
+        }
       },
       {
         "no": "15",
@@ -1682,6 +2056,11 @@
             "Portal of exit",
             "طريق خروج العامل من المضيف.",
             "مثل الجهاز التنفسي أو الهضمي بحسب العامل."
+          ],
+          [
+            "Antitoxin",
+            "جسم مضاد موجه نحو سم محدد.",
+            "توضح صفحة 271 الفرق بين السم والأجسام المضادة التي تعادله."
           ]
         ],
         "apply": [
@@ -1721,12 +2100,27 @@
           [
             "Portal of exit",
             "The route by which an agent leaves a host."
+          ],
+          [
+            "Antitoxin",
+            "An antibody directed against a particular toxin."
           ]
         ],
         "applyEnglish": [
           "What is the difference between ID50 and LD50?",
           "ID50 relates to infection in half of the test population; LD50 to death in half."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which bacterial toxin is associated with lipopolysaccharide in Gram-negative outer membranes?",
+          "options": [
+            "Endotoxin",
+            "Exotoxin",
+            "Coagulase",
+            "Adhesin"
+          ],
+          "translation": "أي سم بكتيري يرتبط بالليبوبوليسكريد في الغشاء الخارجي للبكتيريا سالبة غرام؟",
+          "explanation": "Endotoxin مرتبط بمكونات الغشاء الخارجي لسالبة غرام، أما exotoxins فبروتينات تنتجها بعض البكتيريا. Adhesins تتيح الالتصاق؛ وتختلف القدرة على إحداث المرض عن شدة الضراوة."
+        }
       }
     ]
   },
@@ -1813,7 +2207,18 @@
         "applyEnglish": [
           "Which word part is located at the end of a medical term?",
           "Suffix."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "In the term gastritis, what does -itis indicate?",
+          "options": [
+            "Inflammation",
+            "Surgical removal",
+            "Pain only",
+            "An opening"
+          ],
+          "translation": "في كلمة gastritis ما معنى اللاحقة -itis؟",
+          "explanation": "gastr يدل على المعدة و-itis على الالتهاب. لتحليل المصطلح ابدأ باللاحقة ثم الجذر والبادئة إن وجدت. Gastritis يعني التهاب المعدة."
+        }
       },
       {
         "no": "2",
@@ -1887,7 +2292,24 @@
         "applyEnglish": [
           "Why is hepatitis written without o before -itis?",
           "Because the suffix begins with a vowel."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which example correctly joins a root to a suffix beginning with a vowel?",
+          "options": [
+            "gastr + itis → gastritis",
+            "gastr/o + itis → gastroitis",
+            "gastr + itis → itisgastr",
+            "itis + gastr/o → itisgastro"
+          ],
+          "translation": "أي مثال يطبق قاعدة وصل الجذر بلاحقة تبدأ بحرف علة؟",
+          "explanation": "غالبًا تحذف combining vowel قبل لاحقة تبدأ بحرف علة؛ gastritis وليس gastroitis. تُستخدم صيغة الوصل مع كثير من اللواحق التي تبدأ بصامت أو عند ربط جذرين. انتبه للاستثناءات التي يوردها المصدر."
+        },
+        "trueFalse": {
+          "prompt": "A combining vowel is usually omitted before a suffix beginning with a vowel.",
+          "truth": true,
+          "translation": "غالبًا يحذف حرف الوصل قبل لاحقة تبدأ بحرف علة.",
+          "explanation": "gastr + itis مثال على القاعدة العامة."
+        }
       },
       {
         "no": "3",
@@ -1961,7 +2383,18 @@
         "applyEnglish": [
           "Why is accurate spelling important in medical terminology?",
           "A different letter or word part can change the medical meaning."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which plural form is correct?",
+          "options": [
+            "Bacteria",
+            "Bacteriums",
+            "Bacteriae",
+            "Bacterias"
+          ],
+          "translation": "أي صيغة جمع صحيحة لكلمة bacterium؟",
+          "explanation": "Bacterium مفرد وBacteria جمع. Vertebra مفرد وVertebrae جمع. لا تضع s بصورة آلية مع الألفاظ اللاتينية؛ احفظ أنماط الجمع مع أمثلة المصدر."
+        }
       },
       {
         "no": "4",
@@ -2071,7 +2504,24 @@
         "applyEnglish": [
           "Which suffix indicates surgical removal rather than an incision?",
           "-ectomy."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A term ends in -ectomy. What does the suffix specify?",
+          "options": [
+            "Surgical removal",
+            "Surgical incision",
+            "Inflammation",
+            "Pain"
+          ],
+          "translation": "مصطلح ينتهي باللاحقة -ectomy؛ ماذا تدل؟",
+          "explanation": "ectomy استئصال جراحي؛ tomy شق جراحي؛ itis التهاب؛ algia ألم. هذه المقارنة أساسية في صياغات الامتحان."
+        },
+        "trueFalse": {
+          "prompt": "The suffix -tomy indicates surgical removal.",
+          "truth": false,
+          "translation": "اللاحقة -tomy تعني الاستئصال الجراحي.",
+          "explanation": "تعني الشق الجراحي؛ -ectomy هي الاستئصال."
+        }
       },
       {
         "no": "5a",
@@ -2217,7 +2667,18 @@
         "applyEnglish": [
           "Break down the term hepatitis.",
           "hepat = liver; -itis = inflammation."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "What does hepat/o refer to in a medical term?",
+          "options": [
+            "Liver",
+            "Heart",
+            "Stomach",
+            "Brain"
+          ],
+          "translation": "ماذا يعني الجذر hepat/o؟",
+          "explanation": "hepat/o كبد؛ cardi/o قلب؛ gastr/o معدة؛ cerebr/o دماغ. اربط الجذر بالعضو ثم حلل اللاحقة لتحديد المرض أو الإجراء."
+        }
       },
       {
         "no": "5b",
@@ -2354,7 +2815,18 @@
         "applyEnglish": [
           "What is the difference between the ureter and urethra?",
           "The ureter carries urine from kidney to bladder; the urethra carries it out of the bladder."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "What is the organ referred to by nephr/o and ren/o?",
+          "options": [
+            "Kidney",
+            "Ureter",
+            "Urethra",
+            "Nose"
+          ],
+          "translation": "ما العضو الذي تدل عليه nephr/o وren/o؟",
+          "explanation": "nephr/o وren/o كلاهما يشير للكلية، أما ureter/o للحالب وurethr/o للإحليل. لا تخلط الجذور المتقاربة في الجهاز البولي."
+        }
       },
       {
         "no": "6",
@@ -2509,7 +2981,24 @@
         "applyEnglish": [
           "What is the difference between inter- and intra-?",
           "Inter- means between; intra- means within."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A patient has hypoglycemia. What does hypo- indicate?",
+          "options": [
+            "Below normal",
+            "Above normal",
+            "Around",
+            "Between"
+          ],
+          "translation": "في مصطلح hypoglycemia ما معنى hypo-؟",
+          "explanation": "hypo- نقص أو أقل من الطبيعي؛ hyper- زيادة؛ peri- حول؛ inter- بين. لا يكفي حفظ البادئة وحدها، بل اربطها بالجذر واللاحقة."
+        },
+        "trueFalse": {
+          "prompt": "Hyper- and hypo- have opposite meanings.",
+          "truth": true,
+          "translation": "البادئتان hyper- وhypo- متضادتان.",
+          "explanation": "hyper زيادة وhypo نقص أو انخفاض."
+        }
       },
       {
         "no": "7",
@@ -2619,7 +3108,24 @@
         "applyEnglish": [
           "Which anatomical plane divides the body into anterior and posterior portions?",
           "Coronal plane."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which plane divides the body into anterior and posterior portions?",
+          "options": [
+            "Coronal plane",
+            "Sagittal plane",
+            "Transverse plane",
+            "Distal plane"
+          ],
+          "translation": "أي مستوى يقسم الجسم إلى جزء أمامي وخلفي؟",
+          "explanation": "Coronal أمامي/خلفي؛ Sagittal أيمن/أيسر؛ Transverse علوي/سفلي. Distal اتجاه وليس مستوى تشريحيًا. المراجع الاتجاهية تعتمد على الوضع التشريحي."
+        },
+        "trueFalse": {
+          "prompt": "The transverse plane separates superior and inferior portions.",
+          "truth": true,
+          "translation": "المستوى المستعرض يقسم الجسم إلى جزء علوي وسفلي.",
+          "explanation": "يختلف عن sagittal وcoronal."
+        }
       },
       {
         "no": "8",
@@ -2720,7 +3226,24 @@
         "applyEnglish": [
           "What is enlargement of muscle due to increased cell size called?",
           "Hypertrophy."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Moving the arm away from the body's midline is called what?",
+          "options": [
+            "Abduction",
+            "Adduction",
+            "Flexion",
+            "Extension"
+          ],
+          "translation": "تحريك الذراع بعيدًا عن الخط الناصف يسمى ماذا؟",
+          "explanation": "Abduction ابتعاد؛ Adduction اقتراب؛ Flexion ثني؛ Extension بسط. ادرس الحركة بالنسبة للوضع التشريحي، لا بالنسبة لاتجاه الصورة على الشاشة."
+        },
+        "trueFalse": {
+          "prompt": "Abduction moves a limb toward the midline.",
+          "truth": false,
+          "translation": "Abduction حركة الطرف باتجاه الخط الناصف.",
+          "explanation": "الابتعاد هو abduction والاقتراب adduction."
+        }
       },
       {
         "no": "9a",
@@ -2839,7 +3362,18 @@
         "applyEnglish": [
           "Which term means paleness of the skin?",
           "Pallor."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A chart describes pallor. What is being observed?",
+          "options": [
+            "Unusual paleness",
+            "Excessive sweating",
+            "Hair loss",
+            "A raised scar"
+          ],
+          "translation": "ملف مريض يذكر pallor؛ ماذا يصف؟",
+          "explanation": "Pallor شحوب؛ Diaphoresis تعرق غزير؛ Alopecia تساقط الشعر؛ Keloid ندبة مفرطة النمو. لا تخلط العلامة الجلدية مع تفسير سببها."
+        }
       },
       {
         "no": "9b",
@@ -2902,6 +3436,16 @@
             "Sign",
             "دليل موضوعي يمكن ملاحظته.",
             "Symptom خبرة ذاتية يشعر بها المريض."
+          ],
+          [
+            "Anaphylaxis",
+            "تفاعل تحسسي جهازي شديد.",
+            "يرد المصطلح ضمن العلامات والأعراض في ص109؛ لا يساوي الأعراض الخفيفة الموضعية."
+          ],
+          [
+            "Atypical",
+            "غير نمطي أو مختلف عن الشكل المعتاد.",
+            "البادئة a- تدل على عدم أو غياب في هذا الاستخدام."
           ]
         ],
         "apply": [
@@ -2953,12 +3497,31 @@
           [
             "Sign",
             "Objective evidence that can be observed."
+          ],
+          [
+            "Anaphylaxis",
+            "A severe systemic hypersensitivity reaction."
+          ],
+          [
+            "Atypical",
+            "Not conforming to the usual pattern."
           ]
         ],
         "applyEnglish": [
           "Is a patient's report of nausea a sign or a symptom?",
           "Symptom."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which term means a temporary loss of consciousness commonly described as fainting?",
+          "options": [
+            "Syncope",
+            "Coma",
+            "Lethargy",
+            "Nausea"
+          ],
+          "translation": "ما المصطلح الذي يعني الإغماء أو فقدان الوعي المؤقت؟",
+          "explanation": "Syncope إغماء، Coma غيبوبة، Lethargy خمول، Nausea غثيان. الفرق بين الألفاظ لا يعني تشخيص سبب فقدان الوعي."
+        }
       },
       {
         "no": "10",
@@ -3077,7 +3640,24 @@
         "applyEnglish": [
           "Which term means listening to body sounds?",
           "Auscultation."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A nurse listens to breath sounds using a stethoscope. Which examination method is this?",
+          "options": [
+            "Auscultation",
+            "Percussion",
+            "Ligation",
+            "Prophylaxis"
+          ],
+          "translation": "ممرض يستمع لأصوات التنفس بالسماعة؛ ما اسم طريقة الفحص؟",
+          "explanation": "Auscultation استماع؛ Percussion قرع؛ Palpation جس. Ligation ربط وProphylaxis وقاية، وليسا طريقتين للاستماع إلى الأصوات."
+        },
+        "trueFalse": {
+          "prompt": "Auscultation and percussion describe identical examination techniques.",
+          "truth": false,
+          "translation": "الاستماع والقرع طريقتا فحص متطابقتان.",
+          "explanation": "الاستماع للأصوات والقرع لإحداث أصوات أو تقييم الاستجابة."
+        }
       },
       {
         "no": "11",
@@ -3205,7 +3785,18 @@
         "applyEnglish": [
           "How does remission differ from exacerbation?",
           "Reduction or subsidence of symptoms versus worsening of symptoms."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A sample of tissue is removed for examination. Which term is most appropriate?",
+          "options": [
+            "Biopsy",
+            "Infusion",
+            "Palpation",
+            "Diagnosis"
+          ],
+          "translation": "أُخذت عينة نسيج للفحص؛ أي مصطلح أنسب؟",
+          "explanation": "Biopsy خزعة؛ Infusion إدخال سائل أو دواء بالتسريب؛ Palpation جس؛ Diagnosis تحديد المرض. Specimen هو العينة نفسها وقد لا تكون نسيجًا."
+        }
       }
     ]
   },
@@ -3310,7 +3901,18 @@
         "applyEnglish": [
           "What is the difference between basic and applied science?",
           "Basic science aims to understand phenomena; applied science uses knowledge to solve problems."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A psychologist applies research findings to improve students' performance. Which type of science is this?",
+          "options": [
+            "Applied science",
+            "Basic science only",
+            "Neurotransmission",
+            "Perceptual development"
+          ],
+          "translation": "عالم نفس يستخدم نتائج البحث لتحسين أداء الطلاب؛ ما النوع؟",
+          "explanation": "العلم التطبيقي يوظف النتائج لحل مشكلة؛ الأساسي يهدف للفهم حتى دون تطبيق فوري. أهداف علم النفس تشمل الوصف والتفسير والتنبؤ، وهي مختلفة عن مجالات الممارسة."
+        }
       },
       {
         "no": "1b",
@@ -3375,7 +3977,18 @@
         "applyEnglish": [
           "Which perspective emphasizes stimuli and reinforcement?",
           "Behaviorist perspective."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which perspective emphasizes how thoughts and information processing influence behavior?",
+          "options": [
+            "Cognitive perspective",
+            "Behaviorist perspective",
+            "Neurobiological perspective only",
+            "Psychoanalytic perspective"
+          ],
+          "translation": "أي منظور يركز على التفكير ومعالجة المعلومات وتأثيرهما في السلوك؟",
+          "explanation": "المعرفي يدرس العمليات العقلية؛ السلوكي يركز على السلوك والتعلم؛ العصبي البيولوجي على الجهاز العصبي؛ التحليل النفسي على العمليات اللاواعية؛ الإنساني على الخبرة والنمو الشخصي."
+        }
       },
       {
         "no": "2",
@@ -3428,6 +4041,11 @@
             "Neurotransmission",
             "اتصال الخلايا العصبية بإشارات كهروكيميائية.",
             "النواقل العصبية تشمل الدوبامين والسيروتونين والنورأدرينالين وGABA كما في الملف."
+          ],
+          [
+            "Brain stem",
+            "جذع الدماغ يشمل الدماغ المتوسط والجسر والنخاع المستطيل.",
+            "تذكر هذه الأجزاء في المحاضرة ص52؛ لا تخلطها بالمخيخ."
           ]
         ],
         "apply": [
@@ -3471,12 +4089,27 @@
           [
             "Neurotransmission",
             "Communication between neurons through electrochemical signals."
+          ],
+          [
+            "Brain stem",
+            "A region including the midbrain, pons and medulla oblongata."
           ]
         ],
         "applyEnglish": [
           "Which autonomic branch is relatively dominant during rest and digestion?",
           "Parasympathetic nervous system."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which division generally prepares the body for a fight-or-flight response?",
+          "options": [
+            "Sympathetic division",
+            "Parasympathetic division",
+            "Somatic sensory pathway",
+            "Cerebellum"
+          ],
+          "translation": "أي قسم يهيئ الجسم عادة لاستجابة الكر أو الفر؟",
+          "explanation": "الودي sympathetic يرتبط بالاستنفار، ونظير الودي parasympathetic بالراحة والاستعادة. لا تخلط الجهاز العصبي الذاتي بالمسار الجسدي الإرادي؛ ولا الخلايا الحسية بالمسارات الحركية."
+        }
       },
       {
         "no": "3",
@@ -3568,7 +4201,24 @@
         "applyEnglish": [
           "A sound is detected and then identified as a bell. Which part is perception?",
           "Identifying the sound as a bell."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A person detects a sound and then recognizes it as a ringing telephone. Which process is recognition?",
+          "options": [
+            "Perception",
+            "Sensation",
+            "Stimulus energy",
+            "Vigilance"
+          ],
+          "translation": "شخص يلتقط صوتًا ثم يتعرف عليه كرنين هاتف؛ ما عملية التعرف؟",
+          "explanation": "Sensation استقبال المثير الحسي، Perception تنظيم المدخلات وإضفاء المعنى. الصوت نفسه Stimulus. يمكن للخبرة والتوقعات أن تؤثرا في تفسير المثير."
+        },
+        "trueFalse": {
+          "prompt": "Sensation and perception are identical processes.",
+          "truth": false,
+          "translation": "الإحساس والإدراك عمليتان متطابقتان.",
+          "explanation": "الإحساس استقبال والإدراك تنظيم وتفسير."
+        }
       },
       {
         "no": "4",
@@ -3642,7 +4292,24 @@
         "applyEnglish": [
           "Which attentional function is required to monitor a screen for a long period?",
           "Vigilance (sustained attention)."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A student focuses on a lecturer despite nearby conversation. Which process is illustrated?",
+          "options": [
+            "Selective attention",
+            "Divided attention",
+            "Sleep",
+            "Long-term storage"
+          ],
+          "translation": "طالب يركز على المحاضر رغم حديث قريب؛ أي نوع انتباه؟",
+          "explanation": "الانتقائي يركز على مثير ويتجاهل المنافس؛ المقسم يوزع الانتباه بين المهام؛ اليقظة تحافظ عليه عبر الزمن. صعوبة تقسيم الانتباه تعتمد على طبيعة المهام وتلقائيتها."
+        },
+        "trueFalse": {
+          "prompt": "Selective attention involves focusing on a particular stimulus while ignoring competing stimuli.",
+          "truth": true,
+          "translation": "الانتباه الانتقائي تركيز على مثير مع تجاهل المثيرات المنافسة.",
+          "explanation": "يختلف عن تقسيم الانتباه بين مهام متعددة."
+        }
       },
       {
         "no": "5",
@@ -3685,6 +4352,11 @@
             "Hypnosis",
             "حالة تركيز واسترخاء وقابلية للإيحاء بحسب عرض المحاضرة.",
             "ليست مرادفًا للنوم الطبيعي."
+          ],
+          [
+            "Sleep apnea",
+            "انقطاع متكرر للتنفس أثناء النوم.",
+            "ورد ضمن اضطرابات النوم ص103؛ يختلف عن الأرق، ولا يحل مثال دراسي محل التقييم الطبي."
           ]
         ],
         "apply": [
@@ -3720,12 +4392,27 @@
           [
             "Hypnosis",
             "A state of concentration, relaxation and suggestibility as presented in the course."
+          ],
+          [
+            "Sleep apnea",
+            "Repeated interruption of breathing during sleep."
           ]
         ],
         "applyEnglish": [
           "What does REM stand for?",
           "Rapid eye movement."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "Which sleep phase is characterized by rapid eye movements?",
+          "options": [
+            "REM sleep",
+            "NREM sleep only",
+            "Wakefulness only",
+            "Insomnia"
+          ],
+          "translation": "أي طور من النوم يتميز بحركات العين السريعة؟",
+          "explanation": "REM يختلف عن NREM، ويتناوبان في دورات أثناء النوم. Insomnia صعوبة في النوم وليست طورًا منه. يرتبط الدرس بالوعي وأنماط النوم وتغير النشاط الدماغي."
+        }
       },
       {
         "no": "6a",
@@ -3808,7 +4495,24 @@
         "applyEnglish": [
           "A behavior increases after removal of an unpleasant stimulus. What is this process?",
           "Negative reinforcement."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A behavior becomes more frequent because it is followed by a rewarding consequence. Which principle is illustrated?",
+          "options": [
+            "Reinforcement",
+            "Punishment",
+            "Extinction only",
+            "Unconditioned stimulus"
+          ],
+          "translation": "سلوك أصبح أكثر تكرارًا لأنه أعقب بنتيجة معززة؛ أي مبدأ؟",
+          "explanation": "التعزيز يزيد احتمال السلوك، والعقاب يقلله. في operant conditioning ترتبط النتائج بالسلوك؛ في classical conditioning يرتبط مثير بمثير. السالب والموجب يصفان الإزالة والإضافة لا الخير والشر."
+        },
+        "trueFalse": {
+          "prompt": "Reinforcement decreases the future probability of a behavior.",
+          "truth": false,
+          "translation": "التعزيز يخفض احتمال السلوك مستقبلًا.",
+          "explanation": "التعزيز يزيد الاحتمال، والعقاب يخفضه."
+        }
       },
       {
         "no": "6b",
@@ -3891,7 +4595,18 @@
         "applyEnglish": [
           "A student learns a skill by watching a classmate. What type of learning is this?",
           "Observational learning."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A student learns a procedure by watching another person demonstrate it. Which learning type fits?",
+          "options": [
+            "Observational learning",
+            "Latent learning only",
+            "Punishment",
+            "Sensory memory"
+          ],
+          "translation": "طالب يتعلم إجراءً من مشاهدة شخص يطبقه؛ أي نوع تعلم؟",
+          "explanation": "التعلم بالملاحظة يعتمد على النموذج؛ التعلم الكامن قد لا يظهر حتى توجد حافزية. وفي مراحل بياجيه يختلف التفكير الحسي الحركي عن العمليات الملموسة والتفكير المجرد."
+        }
       },
       {
         "no": "7",
@@ -3983,7 +4698,24 @@
         "applyEnglish": [
           "A student understands material but cannot recall it during an exam. Which process is affected?",
           "Retrieval."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A learner recalls information from yesterday without looking at notes. Which process is being used?",
+          "options": [
+            "Retrieval",
+            "Encoding only",
+            "Sensory registration only",
+            "Interference only"
+          ],
+          "translation": "طالب يسترجع معلومات الأمس دون النظر للملاحظات؛ أي عملية؟",
+          "explanation": "Retrieval استرجاع ما خُزن؛ Encoding ترميز المعلومات. تتمايز الذاكرة الحسية وقصيرة الأمد وطويلة الأمد. التداخل والنسيان ليسا بالضرورة دليلًا على زوال الأثر."
+        },
+        "trueFalse": {
+          "prompt": "Retrieval refers to accessing stored information.",
+          "truth": true,
+          "translation": "الاسترجاع هو الوصول إلى المعلومات المخزنة.",
+          "explanation": "يختلف عن الترميز الذي يساعد على إدخال المعلومة للذاكرة."
+        }
       },
       {
         "no": "8a",
@@ -4075,7 +4807,18 @@
         "applyEnglish": [
           "Which component of Freud's model deals with reality?",
           "Ego."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "In Freud's structural model, which component mediates between impulses, moral demands and reality?",
+          "options": [
+            "Ego",
+            "Id",
+            "Superego only",
+            "Sensory memory"
+          ],
+          "translation": "وفق نموذج فرويد، أي مكوّن يوازن بين الدوافع والمطالب الأخلاقية والواقع؟",
+          "explanation": "Id يمثل الدوافع؛ Superego المعايير الأخلاقية؛ Ego يتعامل مع الواقع ويتوسط بين المطالب. هذا عرض لنظرية فرويد كما يدرسها المساق، لا حقيقة تشخيصية مؤكدة لكل فرد."
+        }
       },
       {
         "no": "8b",
@@ -4123,6 +4866,26 @@
             "Dissociation",
             "فصل بعض الخبرات عن الإحساس المعتاد بالذات أو الوعي بحسب عرض الملف.",
             "لا يجوز تشخيص شخص من مثال تعليمي واحد."
+          ],
+          [
+            "Denial",
+            "إنكار جانب من الواقع الخارجي في إطار آليات الدفاع النفسي.",
+            "يختلف عن الكبت الذي يبعد محتوى نفسيًا عن الوعي."
+          ],
+          [
+            "Regression",
+            "الرجوع إلى نمط سلوكي من مرحلة سابقة.",
+            "هذا وصف نظري للآلية وليس حكمًا تشخيصيًا على شخص."
+          ],
+          [
+            "Undoing",
+            "محاولة إبطال فكرة أو فعل غير مقبول بفعل معاكس رمزيًا.",
+            "يميز عن التبرير الذي يفسر الفعل بسبب يبدو مقبولًا."
+          ],
+          [
+            "Compensation",
+            "تعويض نقص متصور بإبراز قدرة أخرى.",
+            "يرد ضمن الدفاعات في ص193."
           ]
         ],
         "apply": [
@@ -4162,12 +4925,45 @@
           [
             "Dissociation",
             "Separation of some experiences from ordinary awareness or sense of self as presented in the course."
+          ],
+          [
+            "Denial",
+            "Rejecting acknowledgment of an aspect of external reality in the defense-mechanism framework."
+          ],
+          [
+            "Regression",
+            "Returning to an earlier pattern of behavior in the defense-mechanism framework."
+          ],
+          [
+            "Undoing",
+            "An attempt to symbolically counteract an unacceptable thought or action."
+          ],
+          [
+            "Compensation",
+            "Offsetting a perceived inadequacy by emphasizing another strength."
           ]
         ],
         "applyEnglish": [
           "A person consciously postpones thinking about a problem until after an exam. Which defense mechanism is this?",
           "Suppression."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "After an upsetting interaction, a person directs anger toward an unrelated safer target. Which mechanism is illustrated?",
+          "options": [
+            "Displacement",
+            "Projection",
+            "Rationalization",
+            "Suppression"
+          ],
+          "translation": "بعد موقف مزعج يوجّه شخص غضبه نحو هدف آخر أكثر أمانًا؛ أي آلية؟",
+          "explanation": "الإزاحة تحول الانفعال من هدف لآخر. الإسقاط ينسب المشاعر للآخر، والتبرير يعطي سببًا مقبولًا ظاهريًا، والكبت يبعد المادة عن الوعي بصورة لاواعية. المثال تعليمي وليس تشخيصًا."
+        },
+        "trueFalse": {
+          "prompt": "Suppression and repression are identical with respect to conscious awareness.",
+          "truth": false,
+          "translation": "الكبت والقمع متطابقان في مستوى الوعي.",
+          "explanation": "القمع متعمد واعٍ، والكبت لاواعٍ في الإطار النظري."
+        }
       },
       {
         "no": "9",
@@ -4277,7 +5073,18 @@
         "applyEnglish": [
           "Which stage is associated with the search for personal identity?",
           "Identity vs Role confusion."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "According to Erikson's model, which conflict is associated with adolescence?",
+          "options": [
+            "Identity vs role confusion",
+            "Trust vs mistrust",
+            "Integrity vs despair",
+            "Generativity vs stagnation"
+          ],
+          "translation": "وفق إريكسون، أي صراع يرتبط بالمراهقة؟",
+          "explanation": "الهوية مقابل اضطراب الدور ترتبط بالمراهقة؛ الثقة مقابل عدم الثقة بالمرحلة المبكرة؛ التكامل مقابل اليأس بأواخر الحياة. هذه مراحل النمو النفسي الاجتماعي في النظرية."
+        }
       },
       {
         "no": "10",
@@ -4369,7 +5176,18 @@
         "applyEnglish": [
           "Which concept describes observable emotional expression?",
           "Affect."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A clinician observes abrupt changes in a person's emotional expression. Which term best fits?",
+          "options": [
+            "Labile affect",
+            "Euthymic mood",
+            "Long-term memory",
+            "Selective attention"
+          ],
+          "translation": "لاحظ الممارس تغيرات مفاجئة وسريعة في التعبير الانفعالي؛ أي مصطلح؟",
+          "explanation": "Affect يصف التعبير الانفعالي الملاحظ، Mood الحالة المزاجية الأوسع والأكثر استمرارًا نسبيًا. Labile affect سريع التبدل، وEuthymic mood مزاج في المجال الطبيعي."
+        }
       },
       {
         "no": "11",
@@ -4417,6 +5235,11 @@
             "Stress management",
             "استراتيجيات لتعديل البيئة أو تحسين التكيف.",
             "تتضمن المحاضرة التنظيم والدعم والاسترخاء ووسائل أخرى."
+          ],
+          [
+            "Stress management",
+            "طرق لإدارة الضغط أو تخفيف آثاره.",
+            "يعرض المصدر تعديل البيئة المسببة للضغط ضمن خيارات إدارة الضغط في ص253."
           ]
         ],
         "apply": [
@@ -4456,12 +5279,33 @@
           [
             "Stress management",
             "Strategies to modify the environment or improve adaptation."
+          ],
+          [
+            "Stress management",
+            "Methods aimed at reducing or managing stress and its effects."
           ]
         ],
         "applyEnglish": [
           "A student reorganizes tasks to reduce study stress. What type of coping is this?",
           "Problem-focused coping."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "A student changes their study schedule to address a major source of stress. Which coping strategy is this?",
+          "options": [
+            "Problem-focused coping",
+            "Emotion-focused coping only",
+            "Denial",
+            "Sensory adaptation"
+          ],
+          "translation": "طالب يغير جدوله لمعالجة مصدر الضغط؛ أي استراتيجية تكيف؟",
+          "explanation": "التكيف المتمركز حول المشكلة يستهدف السبب، بينما المتمركز حول الانفعال ينظم الاستجابة الانفعالية. مراحل الاستجابة العامة للضغط تشمل الإنذار والمقاومة والإنهاك."
+        },
+        "trueFalse": {
+          "prompt": "Problem-focused coping aims to modify the source of stress.",
+          "truth": true,
+          "translation": "التكيف المتمركز حول المشكلة يهدف لتعديل مصدر الضغط.",
+          "explanation": "التكيف المتمركز حول الانفعال يعالج الاستجابة الانفعالية."
+        }
       }
     ]
   },
@@ -4513,7 +5357,18 @@
           "هل المشقة في تعلم القراءة تمنع الأجر؟",
           "لا، ورد أن القارئ الذي يتتعتع فيه وهو عليه شاق له أجران.",
           "يدل الحديث الوارد في العرض على فضل المجاهدة في التلاوة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي سلوك ينسجم مع آداب تلاوة القرآن المذكورة في المقرر؟",
+          "options": [
+            "حضور القلب والتدبر",
+            "الانشغال بالعبث أثناء التلاوة",
+            "خلط طرق القراءة عشوائيًا",
+            "الاقتصار على السرعة دون مراعاة الأداء"
+          ],
+          "translation": "",
+          "explanation": "التدبر وحضور القلب وتعظيم كلام الله من آداب التلاوة، وكذلك الترتيل والإصغاء لمن يقرأ. يفرق الدرس بين فضل التلاوة وآداب أدائها."
+        }
       },
       {
         "no": "t2",
@@ -4562,7 +5417,18 @@
           "من الراويان المذكوران للإمام عاصم؟",
           "حفص وشعبة.",
           "هما راويان عن عاصم في المادة المقررة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما العلاقة الصحيحة بين الإمام عاصم وحفص؟",
+          "options": [
+            "حفص أحد راويي قراءة عاصم",
+            "عاصم راوٍ عن حفص",
+            "حفص هو شعبة نفسه",
+            "حفص لا صلة له بقراءة عاصم"
+          ],
+          "translation": "",
+          "explanation": "عاصم الكوفي إمام القراءة، وحفص وشعبة راوياه. يذكر العرض سند حفص عن عاصم عن أبي عبد الرحمن السلمي عن علي بن أبي طالب عن النبي ﷺ. احفظ الفرق بين القارئ والراوي."
+        }
       },
       {
         "no": "t3",
@@ -4601,7 +5467,24 @@
           "ما المرتبة الأبطأ المناسبة للتعليم؟",
           "التحقيق.",
           "التدوير وسط، والحدر أسرع مع مراعاة الأحكام."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "قراءة سريعة تراعي أحكام التجويد تُسمى ماذا؟",
+          "options": [
+            "الحدر",
+            "التحقيق",
+            "اللحن الجلي",
+            "اللحن الخفي"
+          ],
+          "translation": "",
+          "explanation": "التحقيق أبطأ المراتب ويستخدم في التعليم، والحدر أسرع مع مراعاة الأحكام، والتدوير وسط بينهما. اللحن خطأ في القراءة وليس مرتبة من مراتبها."
+        },
+        "trueFalse": {
+          "prompt": "الحدر قراءة سريعة لا تلتزم بأحكام التجويد.",
+          "truth": false,
+          "translation": "",
+          "explanation": "الحدر يراعي الأحكام رغم سرعته."
+        }
       },
       {
         "no": "t4",
@@ -4645,7 +5528,18 @@
           "ما السورة المستثناة من البسملة في بدايتها؟",
           "التوبة.",
           "هذا الاستثناء مذكور صراحةً في العرض."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "عند البدء بأول سورة التوبة، ما الحكم المتعلق بالبسملة بحسب المقرر؟",
+          "options": [
+            "لا يؤتى بالبسملة",
+            "تجب البسملة",
+            "تكرر البسملة مرتين",
+            "تؤخر البسملة إلى آخر السورة"
+          ],
+          "translation": "",
+          "explanation": "تستثنى التوبة من البسملة عند ابتداء السورة. الاستعاذة والبسملة لهما أوجه ابتداء ووصل ينبغي دراستها بحسب موضع القراءة."
+        }
       },
       {
         "no": "t5",
@@ -4699,7 +5593,24 @@
           "ما حكم النون في «منْ بعد»؟",
           "إقلاب.",
           "الحرف التالي باء، فتقلب النون ميمًا مخفاة بغنة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما الحكم في مثال «مِنْ بَعْدِ»؟",
+          "options": [
+            "الإقلاب",
+            "الإظهار الحلقي",
+            "الإدغام بغير غنة",
+            "الإظهار المطلق"
+          ],
+          "translation": "",
+          "explanation": "تأتي الباء بعد النون الساكنة، فيكون إقلابًا: تقلب النون ميمًا مخفاة مع الغنة. احفظ حروف الإظهار والإدغام والإخفاء والإقلاب مع أمثلة التطبيق."
+        },
+        "trueFalse": {
+          "prompt": "الباء حرف الإقلاب للنون الساكنة والتنوين.",
+          "truth": true,
+          "translation": "",
+          "explanation": "الإقلاب يكون عند الباء."
+        }
       },
       {
         "no": "t6",
@@ -4738,7 +5649,24 @@
           "ما حكم الميم في «لهمْ ما يشاءون»؟",
           "إدغام شفوي بغنة.",
           "الميم الساكنة قبل الميم المتحركة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما الحكم عند وقوع باء بعد ميم ساكنة؟",
+          "options": [
+            "الإخفاء الشفوي",
+            "الإدغام الشفوي",
+            "الإظهار الحلقي",
+            "الإقلاب للنون الساكنة"
+          ],
+          "translation": "",
+          "explanation": "أحكام الميم الساكنة: الإخفاء قبل الباء، الإدغام قبل الميم، والإظهار قبل بقية الحروف. النون والميم المشددتان لهما غنة."
+        },
+        "trueFalse": {
+          "prompt": "الإخفاء الشفوي يكون عند الباء بعد الميم الساكنة.",
+          "truth": true,
+          "translation": "",
+          "explanation": "هذا الحكم يختص بالميم الساكنة."
+        }
       },
       {
         "no": "s67",
@@ -4797,7 +5725,18 @@
           "ما معنى «فطور»؟",
           "شقوق أو خلل.",
           "ترد في سياق النظر إلى خلق السماوات."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما المقصود بـ«فطور» في سورة الملك؟",
+          "options": [
+            "شقوق وصدوع",
+            "ماء ظاهر",
+            "طرقات الأرض",
+            "رجوع البصر"
+          ],
+          "translation": "",
+          "explanation": "السورة تربط التأمل في خلق السماوات بانتفاء الخلل. فطور شقوق، وتفاوت اختلاف وعدم تناسب، وحسير كليل من كثرة المراجعة؛ اربط كل معنى بموضعه."
+        }
       },
       {
         "no": "s68",
@@ -4851,7 +5790,18 @@
           "ما معنى «ليصرمنها»؟",
           "ليقطعن ثمارها.",
           "المعنى مرتبط بقصة أصحاب الجنة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "في قصة أصحاب الجنة، ماذا تعني «ليصرمنها»؟",
+          "options": [
+            "ليقطعن ثمارها",
+            "ليتركوا ثمارها",
+            "ليستغفروا",
+            "ليزرعوا الأرض"
+          ],
+          "translation": "",
+          "explanation": "معنى الكلمة قطع الثمار. «كالصريم» يشير إلى ما صارت إليه الجنة بعد ما أصابها، و«يتخافتون» يتسارون في الحديث. احفظ المعنى داخل سياق القصة."
+        }
       },
       {
         "no": "s69",
@@ -4905,7 +5855,18 @@
           "ما معنى «دانية» في «قطوفها دانية»؟",
           "قريبة التناول.",
           "المعنى يتعلق بثمار الجنة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما معنى «قطوفها دانية»؟",
+          "options": [
+            "ثمارها قريبة",
+            "ثمارها بعيدة",
+            "ماؤها غائر",
+            "أرضها مضطربة"
+          ],
+          "translation": "",
+          "explanation": "القطوف الثمار، ودانية قريبة. يميز الدرس بين معاني أوصاف النعيم وأوصاف الهلاك في سورة الحاقة."
+        }
       },
       {
         "no": "s70",
@@ -4959,7 +5920,18 @@
           "ما معنى «العهن»؟",
           "الصوف المصبوغ.",
           "تشبيه الجبال به في السورة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما المقصود بـ«العهن» في سورة المعارج؟",
+          "options": [
+            "الصوف",
+            "الحديد",
+            "الماء",
+            "الحجارة"
+          ],
+          "translation": "",
+          "explanation": "العهن الصوف، والمهل من أوصاف شدة المشهد. لا تخلط ألفاظ وصف القيامة بألفاظ وصف سلوك الإنسان مثل هلوعًا وجزوعًا ومنوعًا."
+        }
       },
       {
         "no": "s71",
@@ -5008,7 +5980,18 @@
           "ما معنى «مدرارًا»؟",
           "غزيرًا متتابعًا.",
           "يصف إرسال المطر."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما معنى «مدرارًا»؟",
+          "options": [
+            "كثير الانصباب",
+            "قليل الماء",
+            "في أطوار مختلفة",
+            "متباعدًا"
+          ],
+          "translation": "",
+          "explanation": "مدرارًا يدل على كثرة المطر وتتابعه. «أطوارًا» مراحل مختلفة، و«بساطًا» ما بسط ومهد. راجع الكلمات ضمن خطاب نوح عليه السلام لقومه."
+        }
       },
       {
         "no": "s72",
@@ -5057,7 +6040,18 @@
           "ما معنى «شططًا»؟",
           "إفراطًا في الكذب والضلال.",
           "المعنى يوضح تجاوز الحق."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما المقصود بـ«شططًا»؟",
+          "options": [
+            "مجاوزة الحد",
+            "طريقًا مستقيمًا",
+            "ماءً كثيرًا",
+            "زمنًا قريبًا"
+          ],
+          "translation": "",
+          "explanation": "الشطط مجاوزة الحد؛ الرشد الهداية والصواب. يوضح سياق سورة الجن المعاني المختلفة لهذه الألفاظ."
+        }
       },
       {
         "no": "s73",
@@ -5106,7 +6100,18 @@
           "ما معنى «المزمل»؟",
           "المتلفف بثيابه.",
           "الخطاب في أول السورة للنبي ﷺ."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما معنى «تبتل إليه»؟",
+          "options": [
+            "انقطع إليه بالعبادة",
+            "انصرف عن العبادة",
+            "أسرع في المشي",
+            "نم طويلًا"
+          ],
+          "translation": "",
+          "explanation": "التبتل الانقطاع إلى الله بالعبادة والإخلاص. ناشئة الليل تتعلق بقيام الليل، وسبحًا طويلًا بالسعي والانشغال نهارًا."
+        }
       },
       {
         "no": "s74",
@@ -5160,7 +6165,18 @@
           "ما معنى «عبس»؟",
           "قطب وجهه.",
           "يفرق الملف بين العبوس واشتداده في «بسر»."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما المقصود بـ«سقر»؟",
+          "options": [
+            "اسم من أسماء النار",
+            "اسم جبل",
+            "صفة للنبات",
+            "صوت الناقور"
+          ],
+          "translation": "",
+          "explanation": "سقر اسم من أسماء النار. الناقور يتعلق بالنفخ، وعنيدًا وصف للعناد. افصل بين المعاني التي تتعلق بالقيامة والأخرى التي تصف الإنسان."
+        }
       },
       {
         "no": "s75",
@@ -5209,7 +6225,18 @@
           "ما معنى «لا وزر»؟",
           "لا ملجأ ولا منجى.",
           "المعنى يبين عدم وجود مهرب من الحساب."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما معنى «لا وزر»؟",
+          "options": [
+            "لا ملجأ",
+            "لا حساب",
+            "لا عمل",
+            "لا طريق للقراءة"
+          ],
+          "translation": "",
+          "explanation": "في هذا السياق الوزر الملجأ الذي يتحصن به الإنسان. المفر موضع الفرار، و«سدى» تدل على الإهمال دون تكليف؛ راجع سياق السورة."
+        }
       },
       {
         "no": "s76",
@@ -5263,7 +6290,18 @@
           "ما الفرق بين سندس وإستبرق؟",
           "السندس ديباج رقيق، والإستبرق ديباج غليظ.",
           "معنيان متقابلان وردا في شرح الملف."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما معنى «أمشاج» في سورة الإنسان؟",
+          "options": [
+            "أخلاط",
+            "أنهار",
+            "ثياب حريرية",
+            "جبال"
+          ],
+          "translation": "",
+          "explanation": "أمشاج أخلاط، ونبتليه نختبره، وسلسبيلًا يتعلق بوصف الشراب. اربط ألفاظ الخلق والابتلاء بألفاظ وصف النعيم."
+        }
       },
       {
         "no": "s77",
@@ -5312,7 +6350,18 @@
           "ما معنى «ماءً فراتًا»؟",
           "ماءً عذبًا حلوًا.",
           "يأتي اللفظ مع ذكر نعم الأرض."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ما معنى «ماء فراتًا»؟",
+          "options": [
+            "ماءً عذبًا",
+            "ماءً مالحًا",
+            "ماءً غائرًا",
+            "ماءً قليلًا"
+          ],
+          "translation": "",
+          "explanation": "الفرات الماء العذب، والرواسي الشامخات الجبال الثوابت المرتفعة، والكفات ما يضم ويجمع. تعلم معنى كل لفظ في موضعه."
+        }
       }
     ]
   },
@@ -5369,7 +6418,18 @@
           "ما المصادر الأربعة التي يناقشها المدخل؟",
           "القرآن والسنة والإجماع والقياس.",
           "هي عناوين المصادر الواردة في فهرس الجزء الأول."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "إلحاق مسألة جديدة بأصل في حكم لعلة مشتركة يسمى ماذا؟",
+          "options": [
+            "القياس",
+            "الإجماع",
+            "الوضوء",
+            "الإجارة"
+          ],
+          "translation": "",
+          "explanation": "القياس قائم على العلة المشتركة، والإجماع يتعلق باتفاق المجتهدين. اقرأ تعريف كل مصدر من مصادر الاستدلال في مدخل الفقه، ولا تجعل مجرد التشابه قياسًا."
+        }
       },
       {
         "no": "2",
@@ -5413,7 +6473,18 @@
           "هل كل ماء طاهر يصلح لرفع الحدث؟",
           "لا.",
           "يميز الكتاب بين الطاهر المطهر والطاهر غير المطهر."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي نوع ماء يوصف بأنه طاهر في نفسه ومطهر لغيره؟",
+          "options": [
+            "الماء الطهور",
+            "الماء النجس",
+            "الماء الطاهر غير المطهر",
+            "كل سائل طاهر"
+          ],
+          "translation": "",
+          "explanation": "الفقه يميز بين طهارة الماء وصلاحيته لرفع الحدث وإزالة النجاسة. النجاسة العينية تختلف عن الحكمية. التفاصيل والشروط تُراجع من باب المياه في الكتاب الشافعي."
+        }
       },
       {
         "no": "3",
@@ -5457,7 +6528,18 @@
           "هل المسح على الخفين دون شروط يجزئ دائمًا؟",
           "لا.",
           "الرخصة مقيدة بالشروط والمدة المذكورة في الكتاب."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي عبادة ترتبط بغسل أعضاء معينة ومسح الرأس على ترتيب مخصوص؟",
+          "options": [
+            "الوضوء",
+            "الاستنجاء",
+            "صلاة الجنازة",
+            "البيع"
+          ],
+          "translation": "",
+          "explanation": "الوضوء يرفع الحدث الأصغر وفق شروطه وفرائضه، والاستنجاء إزالة أثر الخارج. المسح على الخفين له شروطه وليس بديلًا مطلقًا عن الوضوء."
+        }
       },
       {
         "no": "4",
@@ -5501,7 +6583,18 @@
           "ما الفرق الأساسي بين الغسل والوضوء؟",
           "الغسل يعم البدن، والوضوء يختص بأعضاء معينة.",
           "لكل منهما أسباب وفرائض وكيفية خاصة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "إذا تعذر استعمال الماء وتحققت شروط الرخصة، فما البديل الشرعي للطهارة من الحدث؟",
+          "options": [
+            "التيمم",
+            "الاستنجاء وحده",
+            "إسقاط الصلاة مطلقًا",
+            "البيع"
+          ],
+          "translation": "",
+          "explanation": "التيمم بديل شرعي عند تحقق شروطه، وليس مجرد اختيار عند وجود القدرة على استعمال الماء. الغسل يتعلق بالحدث الأكبر؛ راجع أسبابه وفرائضه وحالات الحيض والنفاس في المصدر."
+        }
       },
       {
         "no": "5",
@@ -5545,7 +6638,18 @@
           "هل الركن والشرط شيئان متماثلان؟",
           "لا، الشرط خارج ماهية الصلاة والركن جزء منها.",
           "كلاهما معتبر للصحة، مع اختلاف موضعهما في العبادة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي مما يأتي من شروط صحة الصلاة المتعلقة بزمانها؟",
+          "options": [
+            "دخول الوقت",
+            "الركوع",
+            "السجود",
+            "التشهد"
+          ],
+          "translation": "",
+          "explanation": "دخول الوقت شرط، بينما الركوع والسجود والتشهد من أفعال الصلاة. شروط الطهارة وستر العورة واستقبال القبلة تميز عن الأركان التي تقع داخل الصلاة."
+        }
       },
       {
         "no": "6",
@@ -5594,7 +6698,18 @@
           "هل ترك ركن من أركان الصلاة مثل ترك هيئة مسنونة؟",
           "لا.",
           "الركن لازم للصحة، والسنن لها أحكام أخرى؛ راجع باب السهو عند وقوعه."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي فعل يبدأ به المصلي الدخول في الصلاة؟",
+          "options": [
+            "تكبيرة الإحرام",
+            "التسليم",
+            "سجود السهو",
+            "التشهد الأخير"
+          ],
+          "translation": "",
+          "explanation": "تكبيرة الإحرام يدخل بها المصلي في الصلاة والتسليم يختمها. راجع الفرق بين الأركان والسنن ومبطلات الصلاة وأحكام السهو بحسب الكتاب."
+        }
       },
       {
         "no": "7",
@@ -5633,7 +6748,24 @@
           "ما الفرق بين القصر والجمع؟",
           "القصر تقليل عدد ركعات الرباعية، والجمع ضم وقت صلاتين وفق شروطه.",
           "قد يقع أحدهما دون الآخر وفق الأحكام."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "ماذا يعني قصر الصلاة في السفر عند تحقق شروطه؟",
+          "options": [
+            "أداء الصلاة الرباعية ركعتين",
+            "جمع كل الصلوات في صلاة واحدة",
+            "إسقاط الصلاة",
+            "قصر صلاة الفجر إلى ركعة"
+          ],
+          "translation": "",
+          "explanation": "القصر تقليل الرباعية إلى ركعتين عند تحقق شروطه، والجمع ضم صلاتين في وقت إحداهما وفق شروطه. ليسا حكمًا واحدًا، ولا يدخل القصر كل صلاة."
+        },
+        "trueFalse": {
+          "prompt": "القصر والجمع مصطلحان لهما الحكم والصفة نفسيهما.",
+          "truth": false,
+          "translation": "",
+          "explanation": "القصر تقليل الرباعية، والجمع ضم صلاتين وفق شروطهما."
+        }
       },
       {
         "no": "8",
@@ -5682,7 +6814,18 @@
           "أي صلاة تتعلق بطلب نزول المطر؟",
           "صلاة الاستسقاء.",
           "اسمها يدل على طلب السقيا."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي صلاة ترتبط بحدوث الكسوف أو الخسوف؟",
+          "options": [
+            "صلاة الكسوف والخسوف",
+            "صلاة الجنازة",
+            "صلاة الاستسقاء",
+            "صلاة التراويح"
+          ],
+          "translation": "",
+          "explanation": "الكسوف والخسوف لهما صلاة مرتبطة بسببهما، والاستسقاء لطلب السقيا، والتراويح في رمضان. راجع الصفات والشروط والسنن من المصدر."
+        }
       },
       {
         "no": "9",
@@ -5721,7 +6864,18 @@
           "هل تشتمل صلاة الجنازة على ركوع وسجود؟",
           "لا.",
           "هي صلاة قائمة ذات تكبيرات وأذكار ودعاء."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي من الأعمال التالية يتعلق بالصلاة على الميت؟",
+          "options": [
+            "صلاة الجنازة",
+            "صلاة العيد",
+            "صلاة الكسوف",
+            "صلاة الاستسقاء"
+          ],
+          "translation": "",
+          "explanation": "باب الجنائز يفرق بين غسل الميت وتكفينه والصلاة عليه ودفنه. لكل عمل حكم وصفة وأحكام خاصة، ولا تنقل صفة الصلاة المعتادة إلى صلاة الجنازة."
+        }
       },
       {
         "no": "10",
@@ -5765,7 +6919,24 @@
           "ما الأركان الثلاثة للبيوع المذكورة في المقرر؟",
           "العاقدان والصيغة والمعقود عليه.",
           "يعرض الكتاب كل ركن وشروطه بالتفصيل."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "في عقد البيع، ما المقصود بالمعقود عليه؟",
+          "options": [
+            "المبيع والثمن",
+            "البائع وحده",
+            "المشتري وحده",
+            "الإيجاب وحده"
+          ],
+          "translation": "",
+          "explanation": "أركان البيع كما يعرضها الكتاب: العاقدان والصيغة والمعقود عليه. المبيع والثمن محل العقد وتترتب عليهما شروط مستقلة عن شروط العاقدين والصيغة."
+        },
+        "trueFalse": {
+          "prompt": "العاقدان والصيغة والمعقود عليه من أركان البيع كما يعرضها الكتاب.",
+          "truth": true,
+          "translation": "",
+          "explanation": "هذه الأركان الثلاثة لها شروط مفصلة."
+        }
       },
       {
         "no": "11",
@@ -5809,7 +6980,18 @@
           "لماذا لا يكفي النظر إلى مقدار المال وحده لمعرفة حكم الصرف؟",
           "لأن الجنس والتماثل والتقابض وشروط العقد تؤثر في الحكم.",
           "ينبغي دراسة باب الصرف والربا معًا؛ المثال تعليمي وليس فتوى لصفقة فعلية."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي مصطلح يرتبط ببيع شيء موصوف في الذمة مع تعجيل رأس المال وفق شروطه؟",
+          "options": [
+            "السلم",
+            "الإجارة",
+            "الهبة",
+            "الجعالة"
+          ],
+          "translation": "",
+          "explanation": "السلم عقد له شروط، ويختلف عن البيع الحاضر والإجارة. الربا والصرف لهما أحكام متعلقة بنوع المال والتقابض والتفاضل؛ لا تعمم حكمًا واحدًا على جميع صور المعاملات."
+        }
       },
       {
         "no": "12",
@@ -5848,7 +7030,18 @@
           "ما الفرق الأساسي بين الهبة والقرض؟",
           "الهبة تمليك دون عوض، والقرض يرد بدله.",
           "لكل عقد أركان وشروط وآثار مختلفة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي عقد يقصد به تمليك مال بلا عوض حال الحياة؟",
+          "options": [
+            "الهبة",
+            "القرض",
+            "الإجارة",
+            "الصرف"
+          ],
+          "translation": "",
+          "explanation": "الهبة تمليك دون عوض، بينما القرض يرتبط برد البدل، والإجارة بالمنفعة مقابل عوض. هذه الأبواب موجودة في الملف؛ نطاق الامتحان الرسمي غير مؤكد."
+        }
       },
       {
         "no": "13",
@@ -5882,7 +7075,18 @@
           "ما الفرق بين البيع والإجارة من حيث موضوع العقد؟",
           "البيع يتعلق بتمليك العين أو المال، والإجارة بتمليك المنفعة بعوض.",
           "الفرق جوهري في آثار العقد وشروطه."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي عقد يتعلق باستحقاق عوض مقابل تحقيق عمل أو نتيجة معينة على الوصف المذكور في الكتاب؟",
+          "options": [
+            "الجعالة",
+            "الهبة",
+            "الصرف",
+            "القرض"
+          ],
+          "translation": "",
+          "explanation": "الجعالة تختلف عن الإجارة في طبيعة الالتزام والعمل، والصلح يعالج نزاعًا، والحوالة تتعلق بنقل الدين. راجع الشروط التفصيلية من أبواب المعاملات، ونطاق الامتحان غير مؤكد."
+        }
       }
     ]
   },
@@ -5939,7 +7143,18 @@
           "اذكر مصدرين أساسيين للسيرة.",
           "القرآن الكريم والسنة النبوية.",
           "ويعرض الكتاب أيضًا كتب السيرة والتاريخ والشعر المعاصر."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي مما يأتي من مصادر دراسة السيرة النبوية؟",
+          "options": [
+            "القرآن الكريم والسنة",
+            "التخمين المجرد",
+            "الروايات غير الموثقة دون تمييز",
+            "الأحداث المعاصرة وحدها"
+          ],
+          "translation": "",
+          "explanation": "يعرض المدخل مصادر السيرة: القرآن والسنة وكتب السيرة والتاريخ والشعر المعاصر لعهد الرسالة. ويبين مميزاتها وأهمية دراسة أحداثها والشمائل."
+        }
       },
       {
         "no": "1",
@@ -5983,7 +7198,18 @@
           "من كفله بعد وفاة جده؟",
           "عمه أبو طالب.",
           "انتقلت كفالته من جده إلى عمه."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "من كفل النبي ﷺ بعد وفاة جده عبد المطلب؟",
+          "options": [
+            "أبو طالب",
+            "ورقة بن نوفل",
+            "أبو سفيان",
+            "النجاشي"
+          ],
+          "translation": "",
+          "explanation": "ترتيب أحداث الطفولة مهم: المولد والرضاعة ووفاة الأم والكفالة ثم كفالة العم. راجع الحكم والمعاني المستفادة في كل قصة لا أسماء الأشخاص فقط."
+        }
       },
       {
         "no": "2",
@@ -6022,7 +7248,24 @@
           "ما القيمة الرئيسية في حلف الفضول؟",
           "نصرة المظلوم وإقامة العدل.",
           "يربط الكتاب الحدث بقيمة التعاون في الخير."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي حدث في شباب النبي ﷺ ارتبط بنصرة المظلوم؟",
+          "options": [
+            "حلف الفضول",
+            "بيعة العقبة الأولى",
+            "الهجرة إلى المدينة",
+            "صلح الحديبية"
+          ],
+          "translation": "",
+          "explanation": "حلف الفضول سابق للبعثة؛ يذكر الكتاب مشاركته ﷺ فيه. وتضم الوحدة رحلة الشام والتجارة والزواج من خديجة وبناء الكعبة."
+        },
+        "trueFalse": {
+          "prompt": "حلف الفضول وقع بعد الهجرة إلى المدينة.",
+          "truth": false,
+          "translation": "",
+          "explanation": "ذكره الكتاب ضمن أحداث شباب النبي ﷺ قبل البعثة."
+        }
       },
       {
         "no": "3",
@@ -6066,7 +7309,18 @@
           "بماذا بدأ الوحي في غار حراء؟",
           "بأول آيات سورة العلق: اقرأ باسم ربك الذي خلق.",
           "تناقش الوحدة بداية الوحي ومراحل الدعوة."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي حدث سبق مرحلة الجهر بالدعوة؟",
+          "options": [
+            "الدعوة السرية",
+            "الهجرة إلى المدينة",
+            "حجة الوداع",
+            "فتح مكة"
+          ],
+          "translation": "",
+          "explanation": "تتبع الوحدة الخلوة في غار حراء وبدء الوحي وفترة الوحي ثم الدعوة السرية والجهر. ركز على الترابط الزمني والحكم المستفادة."
+        }
       },
       {
         "no": "4a",
@@ -6105,7 +7359,18 @@
           "لماذا اختيرت الحبشة للهجرة؟",
           "لوجود ملك عادل لا يُظلم عنده أحد بحسب الرواية.",
           "كان مقصد الهجرة حفظ الدين والنفس من الأذى."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "لماذا كانت الحبشة مقصدًا للهجرة في المرحلة المكية؟",
+          "options": [
+            "طلب الأمان من الاضطهاد",
+            "لأداء حجة الوداع",
+            "لبناء المسجد النبوي",
+            "لعقد صلح الحديبية"
+          ],
+          "translation": "",
+          "explanation": "يعرض الكتاب الهجرة إلى الحبشة في سياق الإيذاء والاضطهاد. ادرس كذلك سياسة المقاطعة والمفاوضات وموقف النجاشي والحوار."
+        }
       },
       {
         "no": "4b",
@@ -6144,7 +7409,18 @@
           "ما الفرق بين الإسراء والمعراج؟",
           "الإسراء من المسجد الحرام إلى الأقصى، والمعراج العروج إلى السماوات.",
           "هما مرحلتان في المعجزة كما يعرضها الكتاب."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي حدث يرتبط بالمسجد الأقصى في هذه الوحدة؟",
+          "options": [
+            "الإسراء",
+            "حلف الفضول",
+            "الهجرة إلى الحبشة",
+            "بيعة العقبة الأولى"
+          ],
+          "translation": "",
+          "explanation": "الإسراء مرتبط بالمسجد الحرام والمسجد الأقصى، والمعراج بالصعود. تدرس الوحدة أيضًا عام الحزن والطائف والحكم والمعاني المستفادة."
+        }
       },
       {
         "no": "4c",
@@ -6183,7 +7459,24 @@
           "من المبعوث لتعليم أهل المدينة بعد العقبة الأولى؟",
           "مصعب بن عمير.",
           "ارتبطت مهمته بالدعوة والتعليم."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي بيعة سبقت بيعة العقبة الثانية؟",
+          "options": [
+            "بيعة العقبة الأولى",
+            "بيعة الرضوان",
+            "حجة الوداع",
+            "فتح مكة"
+          ],
+          "translation": "",
+          "explanation": "يدرس الكتاب عرض الدعوة على القبائل وبدء إسلام الأنصار ثم العقبة الأولى والثانية. قارن سياق البيعتين وطبيعة الالتزامات الواردة في النص."
+        },
+        "trueFalse": {
+          "prompt": "بيعة العقبة الأولى تسبق الثانية.",
+          "truth": true,
+          "translation": "",
+          "explanation": "رتب الكتاب البيعتين ضمن مراحل الدعوة قبل الهجرة."
+        }
       },
       {
         "no": "5",
@@ -6222,7 +7515,18 @@
           "ما المعنى الذي تجمعه قصة الهجرة بين التوكل والعمل؟",
           "الأخذ بالأسباب لا ينافي التوكل.",
           "يبرز الكتاب الجمع بين حسن التخطيط والثقة بالله."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "إلى أين كانت هجرة النبي ﷺ التي يدرسها هذا الباب؟",
+          "options": [
+            "المدينة المنورة",
+            "الحبشة",
+            "الطائف",
+            "الشام"
+          ],
+          "translation": "",
+          "explanation": "هذه الوحدة عن الهجرة إلى المدينة، وتربط التخطيط والأخذ بالأسباب والتوكل وبناء المجتمع الجديد. لا تخلطها بالهجرة السابقة إلى الحبشة."
+        }
       },
       {
         "no": "6",
@@ -6261,7 +7565,18 @@
           "اذكر ثلاثة أسس يناقشها الكتاب في بناء مجتمع المدينة.",
           "بناء المسجد، المؤاخاة، والوثيقة الدستورية.",
           "تمثل أسسًا دينية واجتماعية وتنظيمية."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي مفهوم يرتبط بتقوية العلاقة بين المهاجرين والأنصار؟",
+          "options": [
+            "المؤاخاة",
+            "المقاطعة الشاملة",
+            "حلف الفضول",
+            "الهجرة إلى الحبشة"
+          ],
+          "translation": "",
+          "explanation": "تضم الوحدة بناء المسجد والمؤاخاة وتنظيم العلاقات في المدينة. افصل بين البعد الاجتماعي للمؤاخاة ودور المسجد والوثيقة المنظمة للعلاقات."
+        }
       },
       {
         "no": "7a",
@@ -6295,7 +7610,18 @@
           "ما القيمة المتعلقة باتخاذ القرار في الغزوتين؟",
           "الشورى.",
           "تؤكد أحداث الوحدة أهمية التشاور والمسؤولية."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي مبدأ تربوي يركز عليه الدرس في أحداث بدر وأحد؟",
+          "options": [
+            "الشورى والثبات",
+            "إلغاء المسؤولية الفردية",
+            "رفض الالتزام",
+            "ترك الأخذ بالأسباب"
+          ],
+          "translation": "",
+          "explanation": "تدرس السيرة أحداث بدر وأحد والعبر والمعاني المستفادة منها، ومنها الشورى والثبات وأهمية الالتزام. تميّز بين سرد الحدث والدروس المستفادة كما يوردها الكتاب."
+        }
       },
       {
         "no": "7b",
@@ -6329,7 +7655,18 @@
           "ما الحدث الذي يمثل مثالًا للتفاوض والصلح مع قريش؟",
           "الحديبية.",
           "تتناول الوحدة قيمة العهد والنظر إلى النتائج بعيدة المدى."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي حدث كان صلحًا بين المسلمين وقريش قبل فتح مكة؟",
+          "options": [
+            "صلح الحديبية",
+            "بيعة العقبة",
+            "حلف الفضول",
+            "الهجرة إلى الحبشة"
+          ],
+          "translation": "",
+          "explanation": "الحديبية تسبق فتح مكة. تضم الوحدة أحداث الأحزاب والحديبية والفتح ومكاتبة الملوك؛ ينبغي حفظ ترتيبها ومقاصدها والدروس المذكورة في المرجع."
+        }
       },
       {
         "no": "8",
@@ -6363,7 +7700,18 @@
           "كيف ينبغي دراسة أحداث الصراع في السيرة؟",
           "من خلال سياقها التاريخي وأطرافها وأسبابها المحددة.",
           "لا يصح تعميم أفعال أطراف تاريخية على أناس في الحاضر."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي مفهوم ينبغي مراعاته عند دراسة العلاقات بين الجماعات في المدينة؟",
+          "options": [
+            "العهود والالتزامات وسياقها",
+            "تعميم الأفعال على كل جماعة دينية",
+            "إغفال السياق التاريخي",
+            "خلط الأحداث مع المرحلة المكية"
+          ],
+          "translation": "",
+          "explanation": "يعرض الكتاب وقائع تاريخية مع جماعات محددة في المدينة، ودور العهود والالتزامات. لا يصح تعميم أفعال جماعة في واقعة تاريخية على جميع أتباع دين أو قوم."
+        }
       },
       {
         "no": "9",
@@ -6402,7 +7750,18 @@
           "ما الدرس المرتبط بحادثة الإفك عند تداول الأخبار؟",
           "وجوب التثبت وعدم نقل الاتهامات بلا دليل.",
           "يناقش الكتاب خطورة نشر الباطل وآثاره الاجتماعية."
-        ]
+        ],
+        "deepStudy": {
+          "prompt": "أي حدث يرتبط بأواخر حياة النبي ﷺ؟",
+          "options": [
+            "حجة الوداع",
+            "حلف الفضول",
+            "بدء الوحي",
+            "الرضاعة"
+          ],
+          "translation": "",
+          "explanation": "حجة الوداع من أحداث أواخر حياته ﷺ. تتناول الوحدة أيضًا النفاق وحادثة الإفك؛ اقرأ كل حدث في سياقه، وميز بين الوقائع والمعاني المستفادة."
+        }
       }
     ]
   }
