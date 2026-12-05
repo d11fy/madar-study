@@ -70,3 +70,50 @@ Additional visual concept maps: 10; simulated render verification: 450 lesson vi
   }
 ]
 121 unique source pages have preliminary original Arabic notes linked to lessons. They are draft notes, not exhaustive explanation. All lessons expose page ranges with explicit missing-page states. Source register includes covers and supplementary pages, and excludes duplicate biochemistry handouts and additional slide decks. No textbook originals distributed. Simulated render checks: 90/90 lesson views. Full academic verification remains incomplete.
+
+## V5 – source inspection and expansion
+[
+  {
+    "id": "bio",
+    "total": 50,
+    "notes": 50,
+    "index": 0
+  },
+  {
+    "id": "micro",
+    "total": 288,
+    "notes": 35,
+    "index": 0
+  },
+  {
+    "id": "med",
+    "total": 139,
+    "notes": 26,
+    "index": 4
+  },
+  {
+    "id": "psy",
+    "total": 257,
+    "notes": 39,
+    "index": 0
+  },
+  {
+    "id": "quran",
+    "total": 247,
+    "notes": 30,
+    "index": 1
+  },
+  {
+    "id": "fiqh",
+    "total": 472,
+    "notes": 18,
+    "index": 0
+  },
+  {
+    "id": "sira",
+    "total": 175,
+    "notes": 21,
+    "index": 1
+  }
+]
+104 inspected source pages added (including index/decorative pages). 41 additional source-linked questions. Corrected biochemistry page mapping to avoid duplicate lecture ranges, Quran vocabulary ranges, and actual Tajweed PDF page count (176). Notes are original teaching explanations, not line-by-line exhaustive or independently academically verified. Source-based theoretical discussion excludes unnecessary real-world violence details. No original books or images published. Tests: {"rendered":90,"questions":828,"tested":1656,"failures":[],"failureCount":0,"sourcePage":true}.
