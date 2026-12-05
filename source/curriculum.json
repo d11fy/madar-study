@@ -1,0 +1,6409 @@
+[
+  {
+    "id": "bio",
+    "title": "الكيمياء الحيوية",
+    "en": "Biochemistry",
+    "code": "NURS 1310",
+    "date": "2027-01-02",
+    "time": "13:30–14:30",
+    "desc": "كيمياء الجزيئات والسوائل والاتزان الداخلي",
+    "icon": "🧪",
+    "color": "#087d88",
+    "lessons": [
+      {
+        "no": "1",
+        "title": "مدخل إلى الكيمياء الحيوية",
+        "en": "Why Does a Nurse Need Biochemistry?",
+        "source": "مجمع المحاضرات 1–8، ص 1–6",
+        "tag": "mid",
+        "facts": [
+          [
+            "الكيمياء الحيوية (Biochemistry)",
+            "دراسة الجزيئات والعمليات الكيميائية في الكائنات الحية.",
+            "تربط النتائج المخبرية والأعراض بما يحدث داخل الخلايا بدل التعامل مع الأرقام وحدها."
+          ],
+          [
+            "مستويات التنظيم",
+            "إنسان ← عضو ← نسيج ← خلية ← جزيء ← ذرة.",
+            "اختلال صغير على مستوى الجزيء قد يظهر بوصفه تغيرًا في وظيفة عضو كامل."
+          ],
+          [
+            "الذرة (Atom)",
+            "الوحدة الأساسية للعنصر.",
+            "الهيدروجين والأكسجين والكربون عناصر تدخل في بناء جزيئات الجسم."
+          ],
+          [
+            "الجزيء (Molecule)",
+            "ذرتان أو أكثر مرتبطتان كيميائيًا.",
+            "الماء والجلوكوز مثالان لجزيئات؛ الجلوكوز يرتبط بإنتاج الطاقة."
+          ],
+          [
+            "الأيون (Ion)",
+            "ذرة أو مجموعة ذرات ذات شحنة كهربائية.",
+            "Na⁺ وK⁺ مثالان مهمان في سوائل الجسم ونتائج المختبر."
+          ],
+          [
+            "الأيض (Metabolism)",
+            "مجموع العمليات الكيميائية التي تجري في الجسم.",
+            "يشمل تفكيك المغذيات وبناء الجزيئات وتوفير الطاقة للخلايا."
+          ],
+          [
+            "الاتزان الداخلي (Homeostasis)",
+            "الحفاظ على ظروف داخلية مستقرة نسبيًا.",
+            "ينظم الجسم الجلوكوز والسوائل ودرجة الحموضة ضمن مجالات مناسبة لوظائفه."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين قراءة قيمة مخبرية وفهمها كيميائيًا؟",
+          "القراءة تعرف الرقم، والفهم يربط الرقم بالمادة الكيميائية ووظيفتها وتأثير تغيرها.",
+          "المحاضرة تربط المريض بالجزيء ثم تعود إلى المريض دون تشخيص الحالة من رقم واحد."
+        ],
+        "english": [
+          [
+            "Biochemistry",
+            "Study of molecules and chemical processes in living systems."
+          ],
+          [
+            "Levels of organization",
+            "Human → organ → tissue → cell → molecule → atom."
+          ],
+          [
+            "Atom",
+            "Basic unit of an element."
+          ],
+          [
+            "Molecule",
+            "Two or more atoms chemically joined."
+          ],
+          [
+            "Ion",
+            "An atom or group of atoms with an electrical charge."
+          ],
+          [
+            "Metabolism",
+            "All chemical processes taking place in the body."
+          ],
+          [
+            "Homeostasis",
+            "Maintenance of relatively stable internal conditions."
+          ]
+        ],
+        "applyEnglish": [
+          "What is the difference between reading a laboratory value and understanding it chemically?",
+          "Reading identifies the number; understanding links it to the substance, its function and the effects of changes."
+        ]
+      },
+      {
+        "no": "2",
+        "title": "الذرات والعناصر والجزيئات والأيونات",
+        "en": "Atoms, Elements, Molecules & Ions",
+        "source": "مجمع 1–8، ص 7–12",
+        "tag": "mid",
+        "facts": [
+          [
+            "البروتون (Proton)",
+            "جسيم موجب (+1) موجود في النواة.",
+            "عدد البروتونات يحدد هوية العنصر."
+          ],
+          [
+            "النيوترون (Neutron)",
+            "جسيم متعادل الشحنة في النواة.",
+            "لا يغير صافي الشحنة الكهربائية."
+          ],
+          [
+            "الإلكترون (Electron)",
+            "جسيم سالب (−1) يوجد حول النواة.",
+            "فقده أو اكتسابه يغير شحنة الذرة."
+          ],
+          [
+            "الذرة المتعادلة",
+            "يتساوى فيها عدد البروتونات والإلكترونات.",
+            "11 بروتونًا و11 إلكترونًا تعطي شحنة كلية صفرًا."
+          ],
+          [
+            "الكاتيون (Cation)",
+            "أيون موجب ناتج عن فقد إلكترونات.",
+            "Na⁺ فقد إلكترونًا، وCa²⁺ فقد إلكترونين."
+          ],
+          [
+            "الأنيون (Anion)",
+            "أيون سالب ناتج عن اكتساب إلكترونات.",
+            "Cl⁻ مثال على أيون اكتسب إلكترونًا."
+          ],
+          [
+            "العنصر (Element)",
+            "مادة نقية من نوع واحد من الذرات.",
+            "O₂ جزيء من عنصر واحد؛ لا يعد مركبًا من عناصر مختلفة."
+          ],
+          [
+            "المركب (Compound)",
+            "مادة تتكون من عناصر مختلفة مرتبطة كيميائيًا.",
+            "H₂O مركب، بينما المحلول الملحي خليط."
+          ]
+        ],
+        "apply": [
+          "ذرة لها 11 بروتونًا و10 إلكترونات: ما الشحنة؟",
+          "+1",
+          "الشحنة الصافية = 11 − 10؛ فقد إلكترون يجعل الذرة موجبة."
+        ],
+        "english": [
+          [
+            "Proton",
+            "A positively charged (+1) particle in the nucleus."
+          ],
+          [
+            "Neutron",
+            "An electrically neutral particle in the nucleus."
+          ],
+          [
+            "Electron",
+            "A negatively charged (−1) particle around the nucleus."
+          ],
+          [
+            "Neutral atom",
+            "An atom with equal numbers of protons and electrons."
+          ],
+          [
+            "Cation",
+            "A positive ion formed by loss of electrons."
+          ],
+          [
+            "Anion",
+            "A negative ion formed by gain of electrons."
+          ],
+          [
+            "Element",
+            "A pure substance made of one type of atom."
+          ],
+          [
+            "Compound",
+            "A substance made of different elements chemically bonded."
+          ]
+        ],
+        "applyEnglish": [
+          "An atom has 11 protons and 10 electrons. What is its net charge?",
+          "+1."
+        ]
+      },
+      {
+        "no": "3",
+        "title": "الروابط الكيميائية",
+        "en": "Chemical Bonds",
+        "source": "مجمع 1–8، ص 13–18",
+        "tag": "mid",
+        "facts": [
+          [
+            "الرابطة الأيونية (Ionic)",
+            "تجاذب بين أيونات مختلفة الشحنة.",
+            "انتقال الإلكترون من Na إلى Cl ينشئ الأيونين، ثم يحدث التجاذب."
+          ],
+          [
+            "الرابطة التساهمية (Covalent)",
+            "ارتباط ينتج عن مشاركة الإلكترونات بين الذرات.",
+            "رابطة O–H في الماء من هذا النوع."
+          ],
+          [
+            "التساهمية غير القطبية",
+            "مشاركة متقاربة في توزيع الإلكترونات.",
+            "في O₂ لا توجد نهايتان دائمتان بشحنات جزئية مختلفة."
+          ],
+          [
+            "التساهمية القطبية",
+            "مشاركة غير متساوية للإلكترونات.",
+            "الأكسجين يجذب الإلكترونات في الماء أكثر من الهيدروجين، فتظهر شحنات جزئية."
+          ],
+          [
+            "الرابطة الهيدروجينية (Hydrogen bond)",
+            "تجاذب بين مناطق قطبية مناسبة.",
+            "بين جزيئات الماء؛ تختلف عن رابطة O–H داخل الجزيء."
+          ],
+          [
+            "ذوبان NaCl",
+            "الماء يحيط بالأيونات ويساعد على فصلها.",
+            "أطراف الماء السالبة جزئيًا تتجه نحو Na⁺ والموجبة جزئيًا نحو Cl⁻."
+          ]
+        ],
+        "apply": [
+          "هل δ− على الأكسجين في الماء تعني أنه أيون O²⁻؟",
+          "لا، هي شحنة جزئية.",
+          "التشارك غير المتساوي ليس انتقالًا كاملًا للإلكترونات."
+        ],
+        "english": [
+          [
+            "Ionic bond",
+            "Attraction between oppositely charged ions."
+          ],
+          [
+            "Covalent bond",
+            "A bond formed by sharing electrons between atoms."
+          ],
+          [
+            "Nonpolar covalent bond",
+            "A bond with approximately equal sharing of electrons."
+          ],
+          [
+            "Polar covalent bond",
+            "A bond with unequal sharing of electrons."
+          ],
+          [
+            "Hydrogen bond",
+            "Attraction between suitable polar regions."
+          ],
+          [
+            "NaCl dissolution",
+            "Water surrounds ions and helps separate them."
+          ]
+        ],
+        "applyEnglish": [
+          "Does δ− on oxygen in water mean that it is an O²⁻ ion?",
+          "No. It is a partial charge."
+        ]
+      },
+      {
+        "no": "4",
+        "title": "الماء وسوائل الجسم",
+        "en": "Water: The Molecule of Life",
+        "source": "مجمع 1–8، ص 19–25",
+        "tag": "mid",
+        "facts": [
+          [
+            "قطبية الماء",
+            "توزيع غير متساوٍ للشحنة داخل H₂O.",
+            "تفسر قدرته على إحاطة الأيونات وإذابة كثير من المواد القطبية."
+          ],
+          [
+            "Hydrophilic",
+            "مواد تتفاعل مع الماء بسهولة.",
+            "تنجذب الأيونات والجزيئات القطبية إلى الماء."
+          ],
+          [
+            "Hydrophobic",
+            "مواد لا تتفاعل جيدًا مع الماء.",
+            "الجزيئات غير القطبية تميل إلى التجمع بدل الانتشار في الماء."
+          ],
+          [
+            "الحرارة",
+            "يمتص الماء الحرارة ويساعد في تنظيمها.",
+            "تبخر العرق يحتاج إلى طاقة حرارية؛ لذلك يدعم التبريد."
+          ],
+          [
+            "ICF",
+            "السائل داخل الخلايا.",
+            "يمثل البيئة المباشرة لمعظم العمليات الخلوية."
+          ],
+          [
+            "ECF",
+            "السائل خارج الخلايا.",
+            "يشمل البلازما والسائل الخلالي؛ ينقل المواد بين الأنسجة."
+          ],
+          [
+            "فقد السوائل",
+            "خروج الماء وقد يصاحبه فقد إلكتروليتات.",
+            "القيء والإسهال قد يؤثران في الدوران وكمية البول."
+          ]
+        ],
+        "apply": [
+          "ما سبب تبريد الجلد عند تبخر العرق؟",
+          "يتطلب التبخر طاقة حرارية.",
+          "تسحب عملية التبخر جزءًا من الحرارة من سطح الجلد."
+        ],
+        "english": [
+          [
+            "Water polarity",
+            "Unequal distribution of charge within H₂O."
+          ],
+          [
+            "Hydrophilic",
+            "Substances that interact readily with water."
+          ],
+          [
+            "Hydrophobic",
+            "Substances that interact poorly with water."
+          ],
+          [
+            "Temperature regulation",
+            "Water absorbs heat and helps regulate body temperature."
+          ],
+          [
+            "ICF (intracellular fluid)",
+            "Fluid inside cells."
+          ],
+          [
+            "ECF (extracellular fluid)",
+            "Fluid outside cells."
+          ],
+          [
+            "Fluid loss",
+            "Loss of water, sometimes accompanied by electrolyte loss."
+          ]
+        ],
+        "applyEnglish": [
+          "Why does evaporation of sweat cool the skin?",
+          "Evaporation requires heat energy."
+        ]
+      },
+      {
+        "no": "5",
+        "title": "المحاليل والتركيز والأسموزية",
+        "en": "Solutions, Concentration & Osmosis",
+        "source": "مجمع 1–8، ص 26–31",
+        "tag": "mid",
+        "facts": [
+          [
+            "المذيب (Solvent)",
+            "المادة التي تذيب المذاب.",
+            "الماء هو المذيب الرئيسي في المحلول الملحي."
+          ],
+          [
+            "المذاب (Solute)",
+            "المادة الذائبة في المذيب.",
+            "NaCl أو الجلوكوز مثالان."
+          ],
+          [
+            "التركيز",
+            "كمية المذاب بالنسبة إلى كمية من المحلول.",
+            "0.9% NaCl تعني 0.9 g لكل 100 mL من المحلول في هذا السياق."
+          ],
+          [
+            "الأسموزية (Osmosis)",
+            "صافي انتقال الماء عبر غشاء انتقائي النفاذية.",
+            "يتجه الماء نحو الجانب الأعلى في التركيز الفعال للمواد غير النافذة."
+          ],
+          [
+            "Isotonic",
+            "محلول لا يسبب تغيرًا صافيًا في حجم الخلية.",
+            "يبقى حجم كرية الدم الحمراء مستقرًا."
+          ],
+          [
+            "Hypotonic",
+            "محلول ذو تركيز فعال أقل خارج الخلية.",
+            "يدخل الماء إلى الخلية فتنتفخ وقد تتحلل."
+          ],
+          [
+            "Hypertonic",
+            "محلول ذو تركيز فعال أعلى خارج الخلية.",
+            "يخرج الماء فتنكمش الخلية."
+          ]
+        ],
+        "apply": [
+          "ماذا يحدث لكرية دم في محلول مفرط التوتر؟",
+          "تنكمش لأن الماء يغادرها.",
+          "التركيز الفعال خارج الخلية أعلى، فيكون صافي انتقال الماء إلى الخارج."
+        ],
+        "english": [
+          [
+            "Solvent",
+            "The substance that dissolves a solute."
+          ],
+          [
+            "Solute",
+            "The substance dissolved in a solvent."
+          ],
+          [
+            "Concentration",
+            "Amount of solute relative to a given amount of solution."
+          ],
+          [
+            "Osmosis",
+            "Net movement of water across a selectively permeable membrane."
+          ],
+          [
+            "Isotonic",
+            "A solution that causes no net change in cell volume."
+          ],
+          [
+            "Hypotonic",
+            "A solution with a lower effective solute concentration outside the cell."
+          ],
+          [
+            "Hypertonic",
+            "A solution with a higher effective solute concentration outside the cell."
+          ]
+        ],
+        "applyEnglish": [
+          "What happens to a red blood cell in a hypertonic solution?",
+          "It shrinks as water leaves the cell."
+        ]
+      },
+      {
+        "no": "6",
+        "title": "الإلكتروليتات واتزان السوائل",
+        "en": "Electrolytes & Fluid Balance",
+        "source": "مجمع 1–8، ص 32–37",
+        "tag": "optional",
+        "facts": [
+          [
+            "Electrolyte",
+            "مادة تنتج أيونات في المحلول وتساهم في التوصيل الكهربائي.",
+            "تؤثر الأيونات في اتزان السوائل والنشاط العصبي والعضلي."
+          ],
+          [
+            "Sodium (Na⁺)",
+            "الكاتيون الرئيسي في السائل خارج الخلايا.",
+            "تركيزه يعكس العلاقة بين الصوديوم والماء؛ ليس دائمًا دليلًا على مخزون الصوديوم الكلي."
+          ],
+          [
+            "Potassium (K⁺)",
+            "الكاتيون الرئيسي داخل الخلايا.",
+            "مهم في النشاط الكهربائي للعضلات والأعصاب والقلب."
+          ],
+          [
+            "Chloride (Cl⁻)",
+            "أنيون رئيسي خارج الخلايا.",
+            "يسهم في الاتزان الكهربائي والسوائل."
+          ],
+          [
+            "Calcium (Ca²⁺)",
+            "أيون له أدوار في العضلات والتخثر والإشارات.",
+            "معظم الكالسيوم في العظام؛ الجزء المتداول مهم وظيفيًا."
+          ],
+          [
+            "Bicarbonate (HCO₃⁻)",
+            "أنيون مهم لتنظيم التوازن الحمضي القاعدي.",
+            "يتصل بنظام البيكربونات المنظم لدرجة حموضة الدم."
+          ]
+        ],
+        "apply": [
+          "هل انخفاض تركيز Na⁺ يعني دائمًا نقصان مجموع صوديوم الجسم؟",
+          "لا.",
+          "التركيز يعتمد أيضًا على كمية الماء، وليس على المخزون الكلي وحده."
+        ],
+        "english": [
+          [
+            "Electrolyte",
+            "A substance that produces ions in solution and contributes to electrical conduction."
+          ],
+          [
+            "Sodium (Na⁺)",
+            "The major extracellular cation."
+          ],
+          [
+            "Potassium (K⁺)",
+            "The major intracellular cation."
+          ],
+          [
+            "Chloride (Cl⁻)",
+            "A major extracellular anion."
+          ],
+          [
+            "Calcium (Ca²⁺)",
+            "An ion involved in muscle function, coagulation and signaling."
+          ],
+          [
+            "Bicarbonate (HCO₃⁻)",
+            "An important anion in acid–base balance."
+          ]
+        ],
+        "applyEnglish": [
+          "Does low Na⁺ concentration always mean that total body sodium is low?",
+          "No. Concentration also depends on the amount of water."
+        ]
+      },
+      {
+        "no": "7",
+        "title": "الأحماض والقواعد ودرجة الحموضة",
+        "en": "Acids, Bases & pH",
+        "source": "07.pdf ص 1–6؛ مجمع 1–8 ص 38–43",
+        "tag": "study",
+        "facts": [
+          [
+            "الحمض (Acid)",
+            "مادة تمنح H⁺.",
+            "HCl مثال: يزيد توافر أيونات الهيدروجين في المحلول."
+          ],
+          [
+            "القاعدة (Base)",
+            "مادة تستقبل H⁺.",
+            "تقلل توافر H⁺؛ وبعض القواعد توفر OH⁻."
+          ],
+          [
+            "pH",
+            "مقياس يرتبط بنشاط أيونات الهيدروجين.",
+            "انخفاضه يعني زيادة نشاط H⁺؛ ارتفاعه يعني انخفاضه."
+          ],
+          [
+            "المقياس اللوغاريتمي",
+            "فرق وحدة pH يمثل تغيرًا بنحو عشرة أضعاف في نشاط H⁺.",
+            "pH 5 يعني نشاط H⁺ أعلى 100 مرة من pH 7."
+          ],
+          [
+            "المجال الطبيعي للدم الشرياني",
+            "pH 7.35–7.45.",
+            "الدم الطبيعي قلوي قليلًا وليس متعادلًا."
+          ],
+          [
+            "Acidemia",
+            "انخفاض pH الدم عن 7.35.",
+            "pH 7.28 مثال، لكن الرقم وحده لا يحدد السبب."
+          ],
+          [
+            "Alkalemia",
+            "ارتفاع pH الدم عن 7.45.",
+            "التقييم يتطلب معرفة CO₂ وHCO₃⁻ والسياق."
+          ],
+          [
+            "CO₂",
+            "يتصل كيميائيًا بتكوين H⁺ في نظام البيكربونات.",
+            "ارتفاع CO₂ يميل إلى خفض pH عند ثبات العوامل الأخرى."
+          ]
+        ],
+        "apply": [
+          "محلول pH 6 مقارنة بمحلول pH 7: ما الفرق في نشاط H⁺؟",
+          "أعلى بنحو عشرة أضعاف.",
+          "المقياس لوغاريتمي؛ انخفاض وحدة واحدة يرفع نشاط H⁺ عشرة أضعاف."
+        ],
+        "english": [
+          [
+            "Acid",
+            "A substance that donates H⁺."
+          ],
+          [
+            "Base",
+            "A substance that accepts H⁺."
+          ],
+          [
+            "pH",
+            "A measure related to hydrogen ion activity."
+          ],
+          [
+            "Logarithmic scale",
+            "A one-unit difference in pH corresponds to a tenfold change in H⁺ activity."
+          ],
+          [
+            "Normal arterial blood pH",
+            "7.35–7.45."
+          ],
+          [
+            "Acidemia",
+            "Blood pH below 7.35."
+          ],
+          [
+            "Alkalemia",
+            "Blood pH above 7.45."
+          ],
+          [
+            "Carbon dioxide (CO₂)",
+            "Chemically linked to H⁺ formation in the bicarbonate system."
+          ]
+        ],
+        "applyEnglish": [
+          "How does H⁺ activity at pH 6 compare with pH 7?",
+          "Approximately ten times higher."
+        ]
+      },
+      {
+        "no": "8",
+        "title": "المحاليل المنظمة والاتزان الحمضي القاعدي",
+        "en": "Buffers & Acid–Base Balance",
+        "source": "08.pdf ص 1–7؛ مجمع 1–8 ص 44–50",
+        "tag": "study",
+        "facts": [
+          [
+            "Buffer",
+            "نظام يقاوم التغير المفاجئ في pH.",
+            "يرتبط ببعض H⁺ الزائد أو يحرره عند انخفاضه؛ لا يثبت pH بصورة مطلقة."
+          ],
+          [
+            "Bicarbonate system",
+            "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻.",
+            "تقبل البيكربونات جزءًا من الحمض، ويتحول بعضه إلى CO₂ وماء."
+          ],
+          [
+            "خط الدفاع الكيميائي",
+            "المحاليل المنظمة تعمل خلال ثوانٍ.",
+            "تخفف التغير قبل استجابة الرئتين والكليتين."
+          ],
+          [
+            "الرئتان",
+            "تضبطان طرح CO₂ خلال دقائق.",
+            "زيادة التهوية تميل إلى خفض CO₂ ورفع pH، والعكس صحيح."
+          ],
+          [
+            "الكليتان",
+            "تضبطان H⁺ وHCO₃⁻ خلال ساعات إلى أيام.",
+            "تؤثران في مستوى البيكربونات وطرح الحمض."
+          ],
+          [
+            "Respiratory acidosis",
+            "اضطراب أولي بارتفاع PaCO₂ يميل إلى خفض pH.",
+            "يرتبط بتراكم CO₂، لا بنقص HCO₃⁻ الأولي."
+          ],
+          [
+            "Respiratory alkalosis",
+            "اضطراب أولي بانخفاض PaCO₂ يميل إلى رفع pH.",
+            "قد ينتج عن زيادة التهوية."
+          ],
+          [
+            "Metabolic acidosis",
+            "اضطراب أولي بانخفاض HCO₃⁻ يميل إلى خفض pH.",
+            "قد تعوض الرئتان بخفض CO₂."
+          ],
+          [
+            "Metabolic alkalosis",
+            "اضطراب أولي بارتفاع HCO₃⁻ يميل إلى رفع pH.",
+            "التعويض ليس مرادفًا لزوال السبب."
+          ]
+        ],
+        "apply": [
+          "في سياق تعليمي بسيط: pH منخفض وHCO₃⁻ منخفض، ما الاضطراب الأولي المحتمل؟",
+          "حماض أيضي (Metabolic acidosis).",
+          "انخفاض البيكربونات يتفق مع الاتجاه الحمضي؛ يلزم بقية البيانات لتقييم الحالة الحقيقية."
+        ],
+        "english": [
+          [
+            "Buffer",
+            "A chemical system that resists sudden pH changes."
+          ],
+          [
+            "Bicarbonate system",
+            "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻."
+          ],
+          [
+            "Chemical defense",
+            "Buffers act within seconds."
+          ],
+          [
+            "Lungs",
+            "Regulate CO₂ removal within minutes."
+          ],
+          [
+            "Kidneys",
+            "Regulate H⁺ and HCO₃⁻ over hours to days."
+          ],
+          [
+            "Respiratory acidosis",
+            "A primary rise in PaCO₂ that tends to lower pH."
+          ],
+          [
+            "Respiratory alkalosis",
+            "A primary fall in PaCO₂ that tends to raise pH."
+          ],
+          [
+            "Metabolic acidosis",
+            "A primary fall in HCO₃⁻ that tends to lower pH."
+          ],
+          [
+            "Metabolic alkalosis",
+            "A primary rise in HCO₃⁻ that tends to raise pH."
+          ]
+        ],
+        "applyEnglish": [
+          "In a simplified example, pH and HCO₃⁻ are low. What primary disturbance is suggested?",
+          "Metabolic acidosis."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro",
+    "title": "الأحياء الدقيقة",
+    "en": "Microbiology",
+    "code": "NURS 1303",
+    "date": "2027-01-06",
+    "time": "10:30–11:30",
+    "desc": "الكائنات الدقيقة والعدوى ومبادئ السيطرة عليها",
+    "icon": "🔬",
+    "color": "#6253af",
+    "lessons": [
+      {
+        "no": "3a",
+        "title": "المجاهر ودراسة الكائنات الدقيقة",
+        "en": "Chapter 3 · Microscopy",
+        "source": "مجمع الأحياء ص 1–12",
+        "tag": "mid",
+        "facts": [
+          [
+            "التكبير (Magnification)",
+            "زيادة الحجم الظاهري للصورة.",
+            "في المجهر المركب يضرب تكبير العدسة العينية في تكبير العدسة الشيئية."
+          ],
+          [
+            "القدرة التفريقية (Resolution)",
+            "التمييز بين نقطتين متقاربتين.",
+            "تكبير الصورة لا يعني بالضرورة زيادة التفاصيل الممكن تمييزها."
+          ],
+          [
+            "معامل الانكسار",
+            "مقدار انحناء الضوء عند مروره في وسط.",
+            "زيت الغمر يقلل انكسار الضوء غير المرغوب عند استعمال العدسة المناسبة."
+          ],
+          [
+            "المجهر الضوئي المركب",
+            "يستعمل مجموعة عدسات وضوءًا مرئيًا.",
+            "يتيح مشاهدة خلايا دقيقة بعد تحضير العينة."
+          ],
+          [
+            "تثبيت المسحة (Fixation)",
+            "إلصاق المسحة بالشريحة وتحضيرها للصبغ.",
+            "يساعد على بقاء الخلايا عند غسل الصبغة."
+          ]
+        ],
+        "apply": [
+          "إذا كانت العينية 10× والشيئية 100×، فما التكبير الكلي؟",
+          "1000×",
+          "نضرب تكبير العدستين."
+        ],
+        "english": [
+          [
+            "Magnification",
+            "Increase in the apparent size of an image."
+          ],
+          [
+            "Resolution",
+            "Ability to distinguish two closely spaced points."
+          ],
+          [
+            "Refractive index",
+            "A measure related to the bending of light as it passes through a medium."
+          ],
+          [
+            "Compound light microscope",
+            "Uses multiple lenses and visible light."
+          ],
+          [
+            "Fixation",
+            "Attaches the smear to the slide and prepares it for staining."
+          ]
+        ],
+        "applyEnglish": [
+          "An ocular lens magnifies 10× and the objective 100×. What is the total magnification?",
+          "1000×."
+        ]
+      },
+      {
+        "no": "3b",
+        "title": "الصبغات البكتيرية",
+        "en": "Chapter 3 · Staining",
+        "source": "مجمع الأحياء ص 13–35",
+        "tag": "mid",
+        "facts": [
+          [
+            "Simple staining",
+            "استخدام صبغة واحدة لرؤية الخلايا وأشكالها.",
+            "لا يميز وحده مجموعات الجدار مثل صبغة غرام."
+          ],
+          [
+            "Gram positive",
+            "بكتيريا تظهر بنفسجية في صبغة غرام.",
+            "تحتفظ بمركب الصبغة الأولية بعد إزالة اللون بسبب خصائص جدارها."
+          ],
+          [
+            "Gram negative",
+            "بكتيريا تظهر وردية أو حمراء بعد الصبغة المقابلة.",
+            "تفقد الصبغة الأولية عند إزالة اللون ثم تأخذ الصبغة المقابلة."
+          ],
+          [
+            "Acid-fast stain",
+            "صبغة تفريقية للكائنات المقاومة لإزالة اللون بالحمض.",
+            "ترتبط بالمكونات الشمعية في جدار المتفطرات."
+          ],
+          [
+            "Negative staining",
+            "صبغ الخلفية بدل الخلية نفسها.",
+            "يفيد في إظهار حدود الخلايا وبعض التراكيب الخارجية."
+          ],
+          [
+            "Endospore stain",
+            "طريقة لإظهار الأبواغ الداخلية.",
+            "الأبواغ لا تتلون بسهولة بالطرق المعتادة."
+          ],
+          [
+            "Flagella stain",
+            "صبغة تساعد على إظهار الأسواط.",
+            "الأسواط رفيعة جدًا ويصعب رؤيتها مباشرة بالضوء."
+          ]
+        ],
+        "apply": [
+          "ماذا يعني ظهور البكتيريا وردية بعد غرام؟",
+          "سالبة الغرام.",
+          "تأخذ الصبغة المقابلة بعد فقد اللون الأولي عند إزالة اللون."
+        ],
+        "english": [
+          [
+            "Simple staining",
+            "Use of a single dye to observe cells and their shapes."
+          ],
+          [
+            "Gram-positive bacteria",
+            "Bacteria that appear purple after Gram staining."
+          ],
+          [
+            "Gram-negative bacteria",
+            "Bacteria that appear pink or red after counterstaining."
+          ],
+          [
+            "Acid-fast stain",
+            "A differential stain for organisms that resist acid decolorization."
+          ],
+          [
+            "Negative staining",
+            "Staining the background rather than the cell."
+          ],
+          [
+            "Endospore stain",
+            "A technique used to visualize endospores."
+          ],
+          [
+            "Flagella stain",
+            "A technique used to visualize flagella."
+          ]
+        ],
+        "applyEnglish": [
+          "What does a pink appearance after Gram staining indicate?",
+          "Gram-negative bacteria."
+        ]
+      },
+      {
+        "no": "4a",
+        "title": "أشكال البكتيريا وتراكيبها الخارجية",
+        "en": "Chapter 4 · Cell morphology",
+        "source": "مجمع الأحياء ص 36–66",
+        "tag": "mid",
+        "facts": [
+          [
+            "Coccus",
+            "شكل بكتيري كروي.",
+            "قد يظهر منفردًا أو في أزواج أو سلاسل أو عناقيد."
+          ],
+          [
+            "Bacillus",
+            "شكل عصوي.",
+            "الشكل وحده لا يكفي لتعيين النوع."
+          ],
+          [
+            "Spiral forms",
+            "أشكال منحنية أو حلزونية.",
+            "تختلف عن الشكل الكروي والعصوي."
+          ],
+          [
+            "Glycocalyx",
+            "غلاف خارجي قد يظهر ككبسولة أو طبقة مخاطية.",
+            "يساعد بعض البكتيريا على الالتصاق والحماية."
+          ],
+          [
+            "Flagellum",
+            "تركيب للحركة.",
+            "تساعد طريقة توزيع الأسواط على وصف البكتيريا."
+          ],
+          [
+            "Fimbriae",
+            "زوائد دقيقة تساعد على الالتصاق.",
+            "تختلف وظيفيًا عن الأسواط المتخصصة بالحركة."
+          ],
+          [
+            "Pili",
+            "زوائد قد ترتبط بنقل المادة الوراثية بين الخلايا.",
+            "ليست كل الزوائد السطحية أسواطًا."
+          ]
+        ],
+        "apply": [
+          "أي تركيب يرتبط بالالتصاق أكثر من الحركة؟",
+          "Fimbriae.",
+          "وظيفتها المعروضة في المحاضرة تسهيل التصاق البكتيريا."
+        ],
+        "english": [
+          [
+            "Coccus",
+            "A spherical bacterial shape."
+          ],
+          [
+            "Bacillus",
+            "A rod-shaped bacterium."
+          ],
+          [
+            "Spiral forms",
+            "Curved or spiral bacterial shapes."
+          ],
+          [
+            "Glycocalyx",
+            "An external coating that may form a capsule or slime layer."
+          ],
+          [
+            "Flagellum",
+            "A structure used for motility."
+          ],
+          [
+            "Fimbriae",
+            "Fine appendages that assist attachment."
+          ],
+          [
+            "Pili",
+            "Appendages that may be involved in genetic material transfer between cells."
+          ]
+        ],
+        "applyEnglish": [
+          "Which structure is associated with attachment rather than motility?",
+          "Fimbriae."
+        ]
+      },
+      {
+        "no": "4b",
+        "title": "الجدار والغشاء والتراكيب الداخلية",
+        "en": "Chapter 4 · Cell structure",
+        "source": "مجمع الأحياء ص 67–105",
+        "tag": "mid",
+        "facts": [
+          [
+            "Peptidoglycan",
+            "مكون أساسي في الجدار البكتيري.",
+            "يوفر دعمًا ومقاومة للضغط الأسموزي؛ يختلف سمكه بين مجموعتي غرام."
+          ],
+          [
+            "الغشاء الخارجي",
+            "تركيب في الجدار السالب لغرام يحوي LPS.",
+            "يختلف عن الجدار الموجب الذي يمتاز بطبقة ببتيدوغليكان سميكة."
+          ],
+          [
+            "Plasma membrane",
+            "غشاء انتقائي ينظم مرور المواد.",
+            "له دور في النقل والعمليات الخلوية."
+          ],
+          [
+            "Active transport",
+            "انتقال يعتمد على طاقة وبروتين ناقل.",
+            "يمكن أن ينقل مواد عكس تدرج التركيز."
+          ],
+          [
+            "Nucleoid",
+            "منطقة المادة الوراثية في الخلية بدائية النواة.",
+            "لا تحيط بها نواة غشائية حقيقية."
+          ],
+          [
+            "Ribosomes",
+            "مواقع بناء البروتين.",
+            "تختلف ريبوسومات بدائيات النواة عن ريبوسومات حقيقيات النواة السيتوبلازمية."
+          ],
+          [
+            "Inclusions",
+            "مواد مخزنة داخل الخلية.",
+            "منها حبيبات تخزن مركبات مختلفة مثل الكبريت."
+          ],
+          [
+            "Endospore",
+            "تركيب مقاوم يسمح لبعض البكتيريا بالبقاء عند الظروف غير الملائمة.",
+            "ليس وسيلة للتكاثر؛ ينتج عن عملية التبوغ."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين النقل النشط والانتشار البسيط؟",
+          "النقل النشط يحتاج طاقة ويمكن أن يعمل عكس التدرج.",
+          "الانتشار البسيط يعتمد على التدرج ولا يتطلب طاقة مباشرة."
+        ],
+        "english": [
+          [
+            "Peptidoglycan",
+            "A major component of the bacterial cell wall."
+          ],
+          [
+            "Outer membrane",
+            "A Gram-negative cell envelope structure containing LPS."
+          ],
+          [
+            "Plasma membrane",
+            "A selective barrier that regulates passage of substances."
+          ],
+          [
+            "Active transport",
+            "Movement requiring energy and a transport protein."
+          ],
+          [
+            "Nucleoid",
+            "The region containing genetic material in a prokaryotic cell."
+          ],
+          [
+            "Ribosomes",
+            "Sites of protein synthesis."
+          ],
+          [
+            "Inclusions",
+            "Materials stored within a cell."
+          ],
+          [
+            "Endospore",
+            "A resistant structure allowing some bacteria to survive unfavorable conditions."
+          ]
+        ],
+        "applyEnglish": [
+          "How does active transport differ from simple diffusion?",
+          "Active transport requires energy and can move substances against a gradient."
+        ]
+      },
+      {
+        "no": "6a",
+        "title": "متطلبات النمو والبيئات الزراعية",
+        "en": "Chapter 6 · Microbial Growth",
+        "source": "مجمع الأحياء ص 106–133",
+        "tag": "study",
+        "facts": [
+          [
+            "Psychrophiles",
+            "كائنات تفضل درجات الحرارة الباردة.",
+            "تصنيف الحرارة يرتبط بنطاق النمو ودرجة الحرارة المثلى."
+          ],
+          [
+            "Mesophiles",
+            "كائنات تنمو أفضل في درجات حرارة معتدلة.",
+            "تشمل كثيرًا من الكائنات المرتبطة بالإنسان."
+          ],
+          [
+            "Thermophiles",
+            "كائنات تفضل درجات حرارة مرتفعة.",
+            "تختلف متطلبات الحرارة باختلاف الكائن."
+          ],
+          [
+            "Obligate aerobes",
+            "تحتاج الأكسجين للنمو.",
+            "تختلف عن اللاهوائيات التي لا تتحمل الأكسجين أو لا تحتاجه."
+          ],
+          [
+            "Facultative anaerobes",
+            "تستطيع النمو مع الأكسجين أو دونه.",
+            "تغير نمط الأيض وفق الظروف."
+          ],
+          [
+            "Agar",
+            "مادة عديدة السكريات تستخدم لتصليب وسط الزرع.",
+            "ليست وحدها مصدر الغذاء الأساسي في الوسط."
+          ],
+          [
+            "Selective medium",
+            "وسط يثبط بعض الكائنات ويفضل نمو أخرى.",
+            "يختلف عن الوسط التفريقي الذي يكشف اختلافًا ظاهرًا بين الكائنات."
+          ],
+          [
+            "Differential medium",
+            "وسط يسمح بتمييز الكائنات وفق خصائص ظاهرة.",
+            "مثل اختلاف المظهر نتيجة تفاعل كيميائي."
+          ]
+        ],
+        "apply": [
+          "ما وظيفة الوسط الانتقائي؟",
+          "تثبيط نمو بعض الكائنات والسماح لأخرى بالنمو.",
+          "وظيفته الانتقاء لا مجرد إظهار الفروق."
+        ],
+        "english": [
+          [
+            "Psychrophiles",
+            "Organisms that prefer cold temperatures."
+          ],
+          [
+            "Mesophiles",
+            "Organisms that grow best at moderate temperatures."
+          ],
+          [
+            "Thermophiles",
+            "Organisms that prefer high temperatures."
+          ],
+          [
+            "Obligate aerobes",
+            "Organisms requiring oxygen for growth."
+          ],
+          [
+            "Facultative anaerobes",
+            "Organisms able to grow with or without oxygen."
+          ],
+          [
+            "Agar",
+            "A polysaccharide used to solidify culture media."
+          ],
+          [
+            "Selective medium",
+            "A medium that inhibits some organisms and favors others."
+          ],
+          [
+            "Differential medium",
+            "A medium that distinguishes organisms by visible characteristics."
+          ]
+        ],
+        "applyEnglish": [
+          "What is the function of a selective medium?",
+          "It inhibits some organisms while allowing others to grow."
+        ]
+      },
+      {
+        "no": "6b",
+        "title": "قياس النمو وتكاثر البكتيريا",
+        "en": "Chapter 6 · Growth measurement",
+        "source": "مجمع الأحياء ص 134–149",
+        "tag": "study",
+        "facts": [
+          [
+            "Streak plate",
+            "تخطيط العينة على الآغار للحصول على مستعمرات منفردة.",
+            "يفصل الخلايا تدريجيًا عبر سطح الوسط."
+          ],
+          [
+            "Binary fission",
+            "انقسام خلية إلى خليتين.",
+            "يزيد عدد الخلايا عند توفر ظروف ملائمة."
+          ],
+          [
+            "Lag phase",
+            "مرحلة التكيف قبل النمو السريع.",
+            "تتهيأ الخلايا للبيئة الجديدة."
+          ],
+          [
+            "Log phase",
+            "مرحلة النمو الأسي.",
+            "تزداد أعداد الخلايا بسرعة منتظمة نسبيًا."
+          ],
+          [
+            "Stationary phase",
+            "مرحلة يتقارب فيها النمو والموت.",
+            "تحد المغذيات والفضلات من الزيادة الصافية."
+          ],
+          [
+            "Death phase",
+            "مرحلة تناقص عدد الخلايا القابلة للحياة.",
+            "تغلب خسارة الخلايا على تكاثرها."
+          ],
+          [
+            "Plate count",
+            "تقدير العدد من المستعمرات القابلة للنمو.",
+            "يعبر عن CFU؛ قد تمثل المستعمرة أكثر من خلية."
+          ]
+        ],
+        "apply": [
+          "في أي مرحلة يكون تضاعف البكتيريا الأسي واضحًا؟",
+          "Log phase.",
+          "تسمى أيضًا المرحلة اللوغاريتمية."
+        ],
+        "english": [
+          [
+            "Streak plate",
+            "Spreading a sample over agar to obtain isolated colonies."
+          ],
+          [
+            "Binary fission",
+            "Division of one cell into two cells."
+          ],
+          [
+            "Lag phase",
+            "An adaptation period before rapid growth."
+          ],
+          [
+            "Log phase",
+            "The phase of exponential growth."
+          ],
+          [
+            "Stationary phase",
+            "A phase in which cell growth and death approximately balance."
+          ],
+          [
+            "Death phase",
+            "A phase in which the number of viable cells decreases."
+          ],
+          [
+            "Plate count",
+            "Estimation of viable cell numbers from colonies that grow."
+          ]
+        ],
+        "applyEnglish": [
+          "During which phase does exponential bacterial multiplication occur?",
+          "Log phase."
+        ]
+      },
+      {
+        "no": "7a",
+        "title": "مصطلحات السيطرة والطرق الفيزيائية",
+        "en": "Chapter 7 · Microbial Control",
+        "source": "مجمع الأحياء ص 150–188",
+        "tag": "study",
+        "facts": [
+          [
+            "Sterilization",
+            "القضاء على جميع أشكال الحياة الميكروبية بما فيها الأبواغ.",
+            "لا يساوي التطهير المعتاد."
+          ],
+          [
+            "Disinfection",
+            "خفض أو إزالة الممرضات على الأسطح غير الحية.",
+            "لا يضمن إزالة الأبواغ دائمًا."
+          ],
+          [
+            "Antisepsis",
+            "تقليل الميكروبات على الأنسجة الحية.",
+            "تختلف عن التطهير على السطوح الجامدة."
+          ],
+          [
+            "Moist heat",
+            "الحرارة الرطبة تؤثر في البروتينات.",
+            "الأوتوكلاف يستخدم بخارًا تحت ضغط لتحقيق التعقيم عند شروط مناسبة."
+          ],
+          [
+            "Pasteurization",
+            "معالجة حرارية تقلل الممرضات في بعض السوائل.",
+            "ليست تعقيمًا كاملًا."
+          ],
+          [
+            "Filtration",
+            "إزالة الميكروبات ماديًا بمرشح.",
+            "مفيدة لبعض المواد الحساسة للحرارة."
+          ],
+          [
+            "Osmotic pressure",
+            "ارتفاع تركيز المذاب يمكن أن يسحب الماء من الخلايا.",
+            "يدعم حفظ بعض الأغذية بالملح أو السكر."
+          ],
+          [
+            "Radiation",
+            "قد تتلف المادة الوراثية.",
+            "الأشعة فوق البنفسجية محدودة الاختراق، وتختلف عن الإشعاع المؤين."
+          ]
+        ],
+        "apply": [
+          "لماذا لا نعتبر البسترة تعقيمًا؟",
+          "لأنها تقلل الأعداد ولا تزيل بالضرورة كل الأشكال الميكروبية.",
+          "التعقيم معيار أشمل من خفض الممرضات."
+        ],
+        "english": [
+          [
+            "Sterilization",
+            "Elimination of all forms of microbial life, including spores."
+          ],
+          [
+            "Disinfection",
+            "Reduction or elimination of pathogens on inanimate surfaces."
+          ],
+          [
+            "Antisepsis",
+            "Reduction of microorganisms on living tissue."
+          ],
+          [
+            "Moist heat",
+            "Heat in the presence of moisture that affects proteins."
+          ],
+          [
+            "Pasteurization",
+            "Heat treatment that reduces pathogens in certain liquids."
+          ],
+          [
+            "Filtration",
+            "Physical removal of microorganisms using a filter."
+          ],
+          [
+            "Osmotic pressure",
+            "High solute concentrations can draw water out of cells."
+          ],
+          [
+            "Radiation",
+            "A form of microbial control that can damage genetic material."
+          ]
+        ],
+        "applyEnglish": [
+          "Why is pasteurization not considered sterilization?",
+          "It reduces microbial numbers without necessarily eliminating all microbial forms."
+        ]
+      },
+      {
+        "no": "7b",
+        "title": "المطهرات الكيميائية",
+        "en": "Chapter 7 · Chemical Control",
+        "source": "مجمع الأحياء ص 189–202",
+        "tag": "study",
+        "facts": [
+          [
+            "فعالية المطهر",
+            "تتأثر بالتركيز والمواد العضوية وزمن التلامس.",
+            "اختيار المادة وحده لا يكفي لضمان الفعالية."
+          ],
+          [
+            "Phenolics",
+            "مواد تؤثر في تراكيب الخلية.",
+            "تعرض المحاضرة الفينول ومشتقاته ضمن المطهرات."
+          ],
+          [
+            "Chlorhexidine",
+            "من البيغوانيدات التي تؤثر في الغشاء.",
+            "يستعمل في سياقات تطهير مناسبة بحسب الإرشادات المعتمدة."
+          ],
+          [
+            "Halogens",
+            "تشمل اليود والكلور وتعمل بالأكسدة.",
+            "تتأثر فعاليتها بالظروف والمواد العضوية."
+          ],
+          [
+            "Alcohols",
+            "تشمل الإيثانول والأيزوبروبانول.",
+            "تؤثر في البروتينات والأغشية، ولا تعقم الأبواغ عادة."
+          ],
+          [
+            "Aldehydes",
+            "مواد تعطل البروتينات بربط المجموعات الوظيفية.",
+            "منها الغلوتارالدهيد والفورمالدهيد في المحاضرة."
+          ],
+          [
+            "Peroxygens",
+            "مواد مؤكسدة مثل فوق أكسيد الهيدروجين.",
+            "تتلف تراكيب الميكروبات بآليات أكسدة."
+          ]
+        ],
+        "apply": [
+          "أي عامل غير نوع المطهر يؤثر في فعاليته؟",
+          "زمن التلامس أو التركيز أو وجود مواد عضوية.",
+          "هذه عوامل مذكورة في المحاضرة، ويجب اتباع بروتوكول الاستخدام الفعلي."
+        ],
+        "english": [
+          [
+            "Disinfectant effectiveness",
+            "Affected by concentration, organic matter and contact time."
+          ],
+          [
+            "Phenolics",
+            "Agents that affect cellular structures."
+          ],
+          [
+            "Chlorhexidine",
+            "A biguanide that acts on cell membranes."
+          ],
+          [
+            "Halogens",
+            "Agents such as iodine and chlorine that act by oxidation."
+          ],
+          [
+            "Alcohols",
+            "Agents including ethanol and isopropanol."
+          ],
+          [
+            "Aldehydes",
+            "Agents that inactivate proteins by reacting with functional groups."
+          ],
+          [
+            "Peroxygens",
+            "Oxidizing agents such as hydrogen peroxide."
+          ]
+        ],
+        "applyEnglish": [
+          "What factors besides disinfectant type influence effectiveness?",
+          "Contact time, concentration and the presence of organic matter."
+        ]
+      },
+      {
+        "no": "12",
+        "title": "الفطريات والأوليات والديدان",
+        "en": "Chapter 12 · Eukaryotes",
+        "source": "مجمع الأحياء ص 203–233",
+        "tag": "study",
+        "facts": [
+          [
+            "Fungi",
+            "كائنات حقيقية النواة غيرية التغذية.",
+            "تشمل العفن والخمائر؛ تدرسها Mycology."
+          ],
+          [
+            "Hyphae / Mycelium",
+            "الخيوط الفطرية ومجموعها الغزلي.",
+            "تكوّن بنية العفن."
+          ],
+          [
+            "Yeast",
+            "فطر وحيد الخلية.",
+            "قد يتكاثر بالتبرعم أو الانقسام حسب النوع."
+          ],
+          [
+            "Dimorphism",
+            "ظهور شكلين للكائن وفق الظروف.",
+            "تعرض المحاضرة فطريات ممرضة ثنائية الشكل."
+          ],
+          [
+            "Trophozoite",
+            "الطور الخضري النشط للأوليات.",
+            "يختلف عن الطور الكيسي الذي يساعد بعض الأنواع على البقاء."
+          ],
+          [
+            "Protozoa",
+            "كائنات وحيدة الخلية حقيقية النواة.",
+            "منها Giardia وEntamoeba وPlasmodium."
+          ],
+          [
+            "Helminths",
+            "ديدان طفيلية متعددة الخلايا.",
+            "تشمل مجموعات مختلفة مثل الديدان المفلطحة والأسطوانية."
+          ],
+          [
+            "Vector",
+            "ناقل ينقل عاملًا ممرضًا إلى مضيف.",
+            "البعوض مثال لناقل بعض الطفيليات مثل Plasmodium."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين الخمائر والعفن من حيث البنية؟",
+          "الخمائر وحيدة الخلية والعفن يتكون من خيوط فطرية.",
+          "تسمى كتلة الخيوط Mycelium."
+        ],
+        "english": [
+          [
+            "Fungi",
+            "Heterotrophic eukaryotic organisms."
+          ],
+          [
+            "Hyphae / Mycelium",
+            "Fungal filaments and their collective network."
+          ],
+          [
+            "Yeast",
+            "A unicellular fungus."
+          ],
+          [
+            "Dimorphism",
+            "Occurrence of two forms of an organism depending on conditions."
+          ],
+          [
+            "Trophozoite",
+            "The active vegetative stage of a protozoan."
+          ],
+          [
+            "Protozoa",
+            "Unicellular eukaryotic organisms."
+          ],
+          [
+            "Helminths",
+            "Multicellular parasitic worms."
+          ],
+          [
+            "Vector",
+            "An agent that carries a pathogen to a host."
+          ]
+        ],
+        "applyEnglish": [
+          "How do yeasts and molds differ in structure?",
+          "Yeasts are unicellular; molds consist of fungal filaments."
+        ]
+      },
+      {
+        "no": "14a",
+        "title": "مبادئ المرض والوبائيات",
+        "en": "Chapter 14 · Disease & epidemiology",
+        "source": "مجمع الأحياء ص 234–249",
+        "tag": "study",
+        "facts": [
+          [
+            "Normal microbiota",
+            "كائنات تستوطن الجسم عادةً.",
+            "قد تمنع بعض الممرضات بالمنافسة؛ وقد تسبب مرضًا عند تغير الظروف."
+          ],
+          [
+            "Commensalism",
+            "يستفيد كائن دون تأثير ملحوظ في الآخر.",
+            "يختلف عن Mutualism حيث يستفيد الطرفان."
+          ],
+          [
+            "Parasitism",
+            "يستفيد كائن على حساب الآخر.",
+            "ترتبط العلاقة بالضرر للمضيف."
+          ],
+          [
+            "Symptom",
+            "ما يشعر به المريض ذاتيًا.",
+            "يختلف عن Sign الذي يمكن ملاحظته أو قياسه."
+          ],
+          [
+            "Incidence",
+            "الحالات الجديدة خلال فترة في مجتمع محدد.",
+            "يختلف عن Prevalence الذي يصف الحالات الموجودة."
+          ],
+          [
+            "Local infection",
+            "عدوى محدودة في موضع معين.",
+            "في العدوى الجهازية ينتشر العامل أو تأثيره في الجسم."
+          ],
+          [
+            "Acute / Chronic",
+            "المرض الحاد سريع التطور، والمزمن يمتد مدة أطول.",
+            "لا يساوي التصنيف مكان العدوى أو طريق انتقالها."
+          ]
+        ],
+        "apply": [
+          "إذا أردنا قياس الحالات الجديدة خلال شهر، أي مصطلح نستخدم؟",
+          "Incidence.",
+          "المقياس يتعلق بظهور الحالات الجديدة خلال فترة محددة."
+        ],
+        "english": [
+          [
+            "Normal microbiota",
+            "Microorganisms that normally inhabit the body."
+          ],
+          [
+            "Commensalism",
+            "One organism benefits while the other is not noticeably affected."
+          ],
+          [
+            "Parasitism",
+            "One organism benefits at the expense of another."
+          ],
+          [
+            "Symptom",
+            "A subjective experience reported by the patient."
+          ],
+          [
+            "Incidence",
+            "New cases in a defined population over a period of time."
+          ],
+          [
+            "Local infection",
+            "An infection limited to a particular site."
+          ],
+          [
+            "Acute / Chronic",
+            "Rapidly developing disease versus disease lasting a longer time."
+          ]
+        ],
+        "applyEnglish": [
+          "Which term describes the number of new cases during a month?",
+          "Incidence."
+        ]
+      },
+      {
+        "no": "14b",
+        "title": "انتقال العدوى وعدوى المستشفيات",
+        "en": "Chapter 14 · Transmission",
+        "source": "مجمع الأحياء ص 250–262",
+        "tag": "study",
+        "facts": [
+          [
+            "Reservoir",
+            "مصدر مستمر للعامل الممرض.",
+            "قد يكون إنسانًا أو حيوانًا أو مصدرًا بيئيًا."
+          ],
+          [
+            "Carrier",
+            "شخص يحمل العامل الممرض وقد لا تظهر عليه الأعراض.",
+            "قد يسهم في استمرار سلسلة الانتقال."
+          ],
+          [
+            "Direct contact",
+            "انتقال عبر تماس مباشر مع مضيف أو مصدر.",
+            "يختلف عن الانتقال غير المباشر عبر وسائط ملوثة."
+          ],
+          [
+            "Vehicle transmission",
+            "انتقال عبر وسيط غير حي مثل الطعام أو الماء.",
+            "يختلف عن ناقل حي كالمفصليات."
+          ],
+          [
+            "Nosocomial infection",
+            "عدوى مكتسبة أثناء الرعاية في المستشفى.",
+            "مصادرها قد تتضمن المعدات أو الأيدي أو البيئة."
+          ],
+          [
+            "Inoculation",
+            "دخول عامل ممرض عبر حقن أو إصابة أو مواد ملوثة.",
+            "تشمل أمثلة المحاضرة الانتقال المرتبط بالدم ومشتقاته."
+          ],
+          [
+            "Emerging disease",
+            "مرض جديد أو متزايد الحدوث أو مرشح للزيادة.",
+            "قد تتأثر نشأته بالتغيرات البيئية والسفر والتطور الميكروبي."
+          ]
+        ],
+        "apply": [
+          "هل وجود ناقل بشري بلا أعراض يستبعد انتقال العدوى؟",
+          "لا.",
+          "يمكن للحامل أن ينقل العامل رغم غياب الأعراض."
+        ],
+        "english": [
+          [
+            "Reservoir",
+            "A persistent source of a pathogen."
+          ],
+          [
+            "Carrier",
+            "A person harboring a pathogen who may show no symptoms."
+          ],
+          [
+            "Direct contact",
+            "Transmission by direct contact with a host or source."
+          ],
+          [
+            "Vehicle transmission",
+            "Transmission through an inanimate medium such as food or water."
+          ],
+          [
+            "Nosocomial infection",
+            "An infection acquired during hospital care."
+          ],
+          [
+            "Inoculation",
+            "Entry of a pathogen through injection, injury or contaminated material."
+          ],
+          [
+            "Emerging disease",
+            "A new disease or one with increasing or potentially increasing incidence."
+          ]
+        ],
+        "applyEnglish": [
+          "Does an asymptomatic human carrier rule out transmission?",
+          "No. A carrier can transmit the pathogen without symptoms."
+        ]
+      },
+      {
+        "no": "15",
+        "title": "آليات إحداث المرض",
+        "en": "Chapter 15 · Pathogenicity",
+        "source": "مجمع الأحياء ص 263–288",
+        "tag": "study",
+        "facts": [
+          [
+            "Pathogenicity",
+            "قدرة الكائن على إحداث المرض.",
+            "Virulence تصف درجة هذه القدرة."
+          ],
+          [
+            "Portal of entry",
+            "طريق دخول العامل إلى المضيف.",
+            "منها الأغشية المخاطية والجلد والطريق خارج القناة الهضمية."
+          ],
+          [
+            "ID50",
+            "جرعة معدية لـ50% من مجموعة الاختبار.",
+            "يختلف عن LD50 الذي يتعلق بالجرعة القاتلة."
+          ],
+          [
+            "Adhesins",
+            "جزيئات تساعد الكائن على الالتصاق بمستقبلات المضيف.",
+            "قد ترتبط بالأهداب أو تراكيب سطحية."
+          ],
+          [
+            "Coagulase",
+            "إنزيم يسهم في تخثر الدم.",
+            "تذكره المحاضرة ضمن عوامل تساعد بعض الميكروبات في التفاعل مع المضيف."
+          ],
+          [
+            "Exotoxin",
+            "ذيفان بروتيني تنتجه بعض البكتيريا.",
+            "له آليات متنوعة مثل تعطيل الغشاء أو التأثير في الاستجابة المناعية."
+          ],
+          [
+            "Endotoxin",
+            "مرتبط بـLPS في الغشاء الخارجي للبكتيريا سالبة غرام.",
+            "يختلف بنيويًا عن الذيفانات البروتينية الخارجية."
+          ],
+          [
+            "Portal of exit",
+            "طريق خروج العامل من المضيف.",
+            "مثل الجهاز التنفسي أو الهضمي بحسب العامل."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين ID50 وLD50؟",
+          "الأول يتعلق بإحداث العدوى في نصف المجموعة والثاني بالموت في نصفها.",
+          "هما مقياسان مختلفان ولا يصح استعمالهما بالتبادل."
+        ],
+        "english": [
+          [
+            "Pathogenicity",
+            "The ability of an organism to cause disease."
+          ],
+          [
+            "Portal of entry",
+            "The route by which an agent enters a host."
+          ],
+          [
+            "ID50",
+            "The infectious dose for 50% of a test population."
+          ],
+          [
+            "Adhesins",
+            "Molecules that help an organism attach to host receptors."
+          ],
+          [
+            "Coagulase",
+            "An enzyme that contributes to blood clotting."
+          ],
+          [
+            "Exotoxin",
+            "A protein toxin produced by certain bacteria."
+          ],
+          [
+            "Endotoxin",
+            "A toxin associated with LPS in the outer membrane of Gram-negative bacteria."
+          ],
+          [
+            "Portal of exit",
+            "The route by which an agent leaves a host."
+          ]
+        ],
+        "applyEnglish": [
+          "What is the difference between ID50 and LD50?",
+          "ID50 relates to infection in half of the test population; LD50 to death in half."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "med",
+    "title": "المصطلحات الطبية",
+    "en": "Medical Terminology",
+    "code": "NURS 1202",
+    "date": "2027-01-09",
+    "time": "10:30–11:30",
+    "desc": "فهم لغة الطب وبناء المصطلحات",
+    "icon": "✚",
+    "color": "#2478b4",
+    "lessons": [
+      {
+        "no": "1",
+        "title": "أساسيات المصطلحات الطبية",
+        "en": "Lecture 1 · Word parts",
+        "source": "إجمالي محاضرات مصطلحات 2026، ص 2–16",
+        "tag": "mid",
+        "facts": [
+          [
+            "Word root",
+            "الجذر الذي يحمل المعنى الأساسي للمصطلح، غالبًا عضو أو نسيج.",
+            "cardi يعني القلب؛ derm يعني الجلد."
+          ],
+          [
+            "Prefix",
+            "بادئة تسبق الجذر لتعديل المعنى.",
+            "ab- يدل على الابتعاد؛ قد تحدد البادئة الموقع أو العدد أو الزمن."
+          ],
+          [
+            "Suffix",
+            "لاحقة تأتي في آخر المصطلح وتحدد معناه الإضافي.",
+            "-itis يدل على الالتهاب."
+          ],
+          [
+            "Combining form",
+            "جذر مضاف إليه حرف وصل، غالبًا o.",
+            "cardi/o يسهل ربط الجذر بجذر أو لاحقة مناسبة."
+          ],
+          [
+            "Diarrhea",
+            "الإسهال؛ يرتبط المصطلح بالمرور أو السيلان.",
+            "تحليل المكونات يساعد في فهم اللفظ بدل حفظه وحده."
+          ],
+          [
+            "Tracheotomy",
+            "شق جراحي في الرغامى.",
+            "trachea الرغامى، و-tomy الشق."
+          ]
+        ],
+        "apply": [
+          "أي جزء يقع في نهاية المصطلح؟",
+          "Suffix.",
+          "اللاحقة تتصل بنهاية الجذر أو صيغة الوصل."
+        ],
+        "english": [
+          [
+            "Word root",
+            "The part carrying the basic meaning, often an organ or tissue."
+          ],
+          [
+            "Prefix",
+            "A word part before the root that modifies meaning."
+          ],
+          [
+            "Suffix",
+            "A word part at the end that adds meaning."
+          ],
+          [
+            "Combining form",
+            "A root plus a combining vowel, usually o."
+          ],
+          [
+            "Diarrhea",
+            "Abnormally frequent loose or watery stools"
+          ],
+          [
+            "Tracheotomy",
+            "A surgical incision into the trachea."
+          ]
+        ],
+        "applyEnglish": [
+          "Which word part is located at the end of a medical term?",
+          "Suffix."
+        ]
+      },
+      {
+        "no": "2",
+        "title": "تركيب الكلمات وقواعد الوصل",
+        "en": "Lecture 2 · Word formation",
+        "source": "إجمالي المصطلحات ص 17–32",
+        "tag": "mid",
+        "facts": [
+          [
+            "Combining vowel",
+            "حرف وصل يساعد على النطق، ويكون عادة o.",
+            "لا يمثل بالضرورة معنى طبيًا مستقلًا."
+          ],
+          [
+            "لاحقة تبدأ بصامت",
+            "يستعمل حرف الوصل عادة قبلها.",
+            "cardi/o/logy."
+          ],
+          [
+            "لاحقة تبدأ بحركة",
+            "يحذف حرف الوصل عادة عند اتصال الجذر بها.",
+            "hepat/itis بدل hepat/o/itis."
+          ],
+          [
+            "جذران متتاليان",
+            "يستعمل حرف الوصل بين الجذرين حتى لو بدأ الثاني بحركة.",
+            "يُراعى الشكل الاصطلاحي المعتمد للكلمة."
+          ],
+          [
+            "Cardiac",
+            "متعلق بالقلب.",
+            "cardi جذر، و-ac لاحقة صفة."
+          ],
+          [
+            "Peptic",
+            "متعلق بالهضم.",
+            "اللاحقة الصفتية تغير الوظيفة اللغوية للكلمة."
+          ]
+        ],
+        "apply": [
+          "لماذا نكتب Hepatitis دون o قبل itis؟",
+          "لأن اللاحقة -itis تبدأ بحركة.",
+          "قاعدة الوصل تفرق بين اللاحقات التي تبدأ بحركة أو بصامت."
+        ],
+        "english": [
+          [
+            "Combining vowel",
+            "A vowel, usually o, that helps pronunciation."
+          ],
+          [
+            "Suffix beginning with a consonant",
+            "Usually requires a combining vowel before it."
+          ],
+          [
+            "Suffix beginning with a vowel",
+            "Usually does not require the root's combining vowel."
+          ],
+          [
+            "Two consecutive roots",
+            "Use a combining vowel between roots even if the second begins with a vowel."
+          ],
+          [
+            "Cardiac",
+            "Pertaining to the heart."
+          ],
+          [
+            "Peptic",
+            "Pertaining to digestion."
+          ]
+        ],
+        "applyEnglish": [
+          "Why is hepatitis written without o before -itis?",
+          "Because the suffix begins with a vowel."
+        ]
+      },
+      {
+        "no": "3",
+        "title": "النطق والإملاء والمفرد والجمع",
+        "en": "Lecture 3 · Pronunciation & plurals",
+        "source": "إجمالي المصطلحات ص 33–44",
+        "tag": "mid",
+        "facts": [
+          [
+            "Singular / Plural",
+            "المفرد والجمع في اللغة الطبية.",
+            "قد يتغير آخر المصطلح بحسب أصله اللغوي؛ لا يكفي إلحاق s دائمًا."
+          ],
+          [
+            "Vertebra / Vertebrae",
+            "فقرة / فقرات.",
+            "مثال على جمع لاتيني ينتهي بـae."
+          ],
+          [
+            "Bacterium / Bacteria",
+            "بكتيريا مفردة / بكتيريا جمع.",
+            "يتغير الطرف -um إلى -a في هذا المثال."
+          ],
+          [
+            "Ph",
+            "يُنطق عادة مثل f في المصطلحات اليونانية الأصل.",
+            "مثل pharynx."
+          ],
+          [
+            "C وG",
+            "تتأثر طريقة نطقهما بالحرف التالي.",
+            "يتناول الدرس حالات النطق المختلفة مع الأمثلة."
+          ],
+          [
+            "ae وoe",
+            "قد تنطقان بصوت ee في مصطلحات طبية.",
+            "راجع نطق اللفظ كما يعرضه ملف المحاضرة."
+          ]
+        ],
+        "apply": [
+          "لماذا يجب الانتباه إلى الإملاء الطبي؟",
+          "لأن اختلاف حرف أو جزء قد يغير المعنى الطبي.",
+          "الدقة اللغوية جزء من التواصل السريري الآمن."
+        ],
+        "english": [
+          [
+            "Singular / Plural",
+            "Forms indicating one or more than one in medical language."
+          ],
+          [
+            "Vertebra / Vertebrae",
+            "One spinal bone / multiple spinal bones."
+          ],
+          [
+            "Bacterium / Bacteria",
+            "Singular / plural forms for bacterial organisms."
+          ],
+          [
+            "Ph",
+            "Usually pronounced like f in terms of Greek origin."
+          ],
+          [
+            "C and G",
+            "Pronunciation depends on the following letter."
+          ],
+          [
+            "ae and oe",
+            "May be pronounced like ee in medical terms."
+          ]
+        ],
+        "applyEnglish": [
+          "Why is accurate spelling important in medical terminology?",
+          "A different letter or word part can change the medical meaning."
+        ]
+      },
+      {
+        "no": "4",
+        "title": "اللواحق الطبية",
+        "en": "Lecture 4 · Suffixes",
+        "source": "إجمالي المصطلحات ص 45–53",
+        "tag": "mid",
+        "facts": [
+          [
+            "Anatomy",
+            "علم البنية والتركيب.",
+            "يقابل Physiology الذي يدرس الوظائف."
+          ],
+          [
+            "Pathology",
+            "دراسة المرض وما يصاحبه من تغيرات بنيوية ووظيفية.",
+            "ليس مرادفًا لعلم التشريح."
+          ],
+          [
+            "-blast",
+            "مرحلة خلوية غير ناضجة.",
+            "Myoblast خلية سلفية لتكوين العضلة."
+          ],
+          [
+            "-cyte",
+            "خلية.",
+            "Leukocyte كرية دم بيضاء."
+          ],
+          [
+            "-genesis",
+            "تكوين أو نشوء.",
+            "Myogenesis تكوين النسيج العضلي."
+          ],
+          [
+            "-genic",
+            "مسبب أو مولّد.",
+            "Carcinogenic مسبب للسرطان."
+          ],
+          [
+            "-itis",
+            "التهاب.",
+            "Hepatitis التهاب الكبد."
+          ],
+          [
+            "-ectomy",
+            "استئصال جراحي.",
+            "Gastrectomy استئصال المعدة أو جزء منها."
+          ],
+          [
+            "-tomy",
+            "شق جراحي.",
+            "لا يعني الاستئصال."
+          ],
+          [
+            "-algia",
+            "ألم.",
+            "Arthralgia ألم المفصل."
+          ]
+        ],
+        "apply": [
+          "أي لاحقة تدل على الاستئصال وليس الشق؟",
+          "-ectomy.",
+          "تختلف عن -tomy التي تعني إجراء شق."
+        ],
+        "english": [
+          [
+            "Anatomy",
+            "Study of structure."
+          ],
+          [
+            "Pathology",
+            "Study of disease and associated structural and functional changes."
+          ],
+          [
+            "-blast",
+            "An immature cell."
+          ],
+          [
+            "-cyte",
+            "Cell."
+          ],
+          [
+            "-genesis",
+            "Formation or origin."
+          ],
+          [
+            "-genic",
+            "Producing or causing."
+          ],
+          [
+            "-itis",
+            "Inflammation."
+          ],
+          [
+            "-ectomy",
+            "Surgical removal."
+          ],
+          [
+            "-tomy",
+            "Surgical incision."
+          ],
+          [
+            "-algia",
+            "Pain."
+          ]
+        ],
+        "applyEnglish": [
+          "Which suffix indicates surgical removal rather than an incision?",
+          "-ectomy."
+        ]
+      },
+      {
+        "no": "5a",
+        "title": "جذور أعضاء الجسم: الجزء الأول",
+        "en": "Lecture 5 · Roots I",
+        "source": "إجمالي المصطلحات ص 54–58",
+        "tag": "mid",
+        "facts": [
+          [
+            "aden/o",
+            "غدة.",
+            "Adenoid يشبه الغدة في المظهر."
+          ],
+          [
+            "angi/o",
+            "وعاء.",
+            "Angiotomy شق في وعاء."
+          ],
+          [
+            "arter/i/o",
+            "شريان.",
+            "Arteriosclerosis تصلب الشرايين."
+          ],
+          [
+            "arthr/o",
+            "مفصل.",
+            "Arthralgia ألم مفصلي."
+          ],
+          [
+            "cardi/o",
+            "قلب.",
+            "يستخدم في المصطلحات القلبية."
+          ],
+          [
+            "cerebr/o",
+            "المخ.",
+            "Cerebropathy اضطراب يصيب المخ."
+          ],
+          [
+            "chondr/o",
+            "غضروف.",
+            "Chondrocyte خلية غضروفية."
+          ],
+          [
+            "crani/o",
+            "جمجمة.",
+            "Craniometer أداة قياس الجمجمة."
+          ],
+          [
+            "derm/o, dermat/o",
+            "جلد.",
+            "Dermomycosis إصابة جلدية فطرية."
+          ],
+          [
+            "enter/o",
+            "أمعاء.",
+            "Enterospasm تشنج معوي."
+          ],
+          [
+            "gastr/o",
+            "معدة.",
+            "Gastrectomy استئصال المعدة."
+          ],
+          [
+            "hem/o, hemat/o",
+            "دم.",
+            "Hemocyte خلية دموية."
+          ],
+          [
+            "hepat/o",
+            "كبد.",
+            "Hepatitis التهاب الكبد."
+          ],
+          [
+            "hyster/o",
+            "رحم.",
+            "Hysterectomy استئصال الرحم."
+          ]
+        ],
+        "apply": [
+          "حلل Hepatitis.",
+          "hepat = الكبد، وitis = التهاب.",
+          "المعنى الكلي التهاب الكبد."
+        ],
+        "english": [
+          [
+            "aden/o",
+            "Gland."
+          ],
+          [
+            "angi/o",
+            "Vessel."
+          ],
+          [
+            "arter/i/o",
+            "Artery."
+          ],
+          [
+            "arthr/o",
+            "Joint."
+          ],
+          [
+            "cardi/o",
+            "Heart."
+          ],
+          [
+            "cerebr/o",
+            "Cerebrum."
+          ],
+          [
+            "chondr/o",
+            "Cartilage."
+          ],
+          [
+            "crani/o",
+            "Skull."
+          ],
+          [
+            "derm/o, dermat/o",
+            "Skin."
+          ],
+          [
+            "enter/o",
+            "Intestine."
+          ],
+          [
+            "gastr/o",
+            "Stomach."
+          ],
+          [
+            "hem/o, hemat/o",
+            "Blood."
+          ],
+          [
+            "hepat/o",
+            "Liver."
+          ],
+          [
+            "hyster/o",
+            "Uterus."
+          ]
+        ],
+        "applyEnglish": [
+          "Break down the term hepatitis.",
+          "hepat = liver; -itis = inflammation."
+        ]
+      },
+      {
+        "no": "5b",
+        "title": "جذور أعضاء الجسم: الجزء الثاني",
+        "en": "Lecture 5 · Roots II",
+        "source": "إجمالي المصطلحات ص 59–63",
+        "tag": "mid",
+        "facts": [
+          [
+            "my/o",
+            "عضلة.",
+            "Myoatrophy ضمور عضلي."
+          ],
+          [
+            "nas/o",
+            "أنف.",
+            "Nasogastric متعلق بالأنف والمعدة."
+          ],
+          [
+            "nephr/o, ren/o",
+            "كلية.",
+            "Nephroptosis هبوط الكلية."
+          ],
+          [
+            "neur/o",
+            "عصب.",
+            "Neurectomy استئصال جزء من عصب أو كله."
+          ],
+          [
+            "ocul/o, ophthalm/o",
+            "عين.",
+            "Oculogyric متعلق بحركات العين."
+          ],
+          [
+            "or/o, stomat/o",
+            "فم.",
+            "Stomatitis التهاب الفم."
+          ],
+          [
+            "pneum/o",
+            "رئة أو هواء بحسب السياق.",
+            "Pneumectomy استئصال رئة أو جزء منها."
+          ],
+          [
+            "ot/o",
+            "أذن.",
+            "Otalgia ألم الأذن."
+          ],
+          [
+            "pharyng/o",
+            "بلعوم.",
+            "Pharyngeal متعلق بالبلعوم."
+          ],
+          [
+            "phleb/o",
+            "وريد.",
+            "Phlebostenosis تضيق وريد."
+          ],
+          [
+            "proct/o, rect/o",
+            "مستقيم.",
+            "Proctocele فتق في مخاطية المستقيم."
+          ],
+          [
+            "ureter/o",
+            "حالب.",
+            "Ureterography تصوير الحالب."
+          ],
+          [
+            "urethr/o",
+            "إحليل.",
+            "Urethritis التهاب الإحليل."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين Ureter وUrethra؟",
+          "الحالب ينقل البول من الكلية للمثانة، والإحليل يخرج البول من المثانة.",
+          "اللفظان متشابهان لكنهما تركيبان مختلفان."
+        ],
+        "english": [
+          [
+            "my/o",
+            "Muscle."
+          ],
+          [
+            "nas/o",
+            "Nose."
+          ],
+          [
+            "nephr/o, ren/o",
+            "Kidney."
+          ],
+          [
+            "neur/o",
+            "Nerve."
+          ],
+          [
+            "ocul/o, ophthalm/o",
+            "Eye."
+          ],
+          [
+            "or/o, stomat/o",
+            "Mouth."
+          ],
+          [
+            "pneum/o",
+            "Lung or air, depending on context."
+          ],
+          [
+            "ot/o",
+            "Ear."
+          ],
+          [
+            "pharyng/o",
+            "Pharynx."
+          ],
+          [
+            "phleb/o",
+            "Vein."
+          ],
+          [
+            "proct/o, rect/o",
+            "Rectum."
+          ],
+          [
+            "ureter/o",
+            "Ureter."
+          ],
+          [
+            "urethr/o",
+            "Urethra."
+          ]
+        ],
+        "applyEnglish": [
+          "What is the difference between the ureter and urethra?",
+          "The ureter carries urine from kidney to bladder; the urethra carries it out of the bladder."
+        ]
+      },
+      {
+        "no": "6",
+        "title": "البادئات الشائعة",
+        "en": "Lecture 6 · Prefixes",
+        "source": "إجمالي المصطلحات ص 64–71",
+        "tag": "study",
+        "facts": [
+          [
+            "a-, an-",
+            "انعدام أو غياب.",
+            "Amastia عدم تطور الثدي."
+          ],
+          [
+            "ab-",
+            "بعيدًا عن.",
+            "Aboral بعيد عن الفم."
+          ],
+          [
+            "ad-",
+            "نحو أو قريب من.",
+            "Adduction حركة باتجاه الخط الناصف."
+          ],
+          [
+            "bi-",
+            "اثنان أو مزدوج.",
+            "Bicuspid ذو شرفتين."
+          ],
+          [
+            "auto-",
+            "ذاتي.",
+            "Autogenesis نشوء ذاتي."
+          ],
+          [
+            "dys-",
+            "صعوبة أو خلل أو ألم.",
+            "Dysphasia اضطراب الكلام."
+          ],
+          [
+            "endo-",
+            "داخل.",
+            "Endocardial داخل القلب."
+          ],
+          [
+            "epi-",
+            "فوق أو على.",
+            "Epiotic يقع فوق الأذن."
+          ],
+          [
+            "hyper-",
+            "زيادة أو فوق الطبيعي.",
+            "Hypertension ارتفاع ضغط الدم."
+          ],
+          [
+            "hypo-",
+            "نقص أو دون الطبيعي.",
+            "يقابل hyper-."
+          ],
+          [
+            "inter-",
+            "بين.",
+            "Intercostal بين الأضلاع."
+          ],
+          [
+            "intra-",
+            "داخل.",
+            "Intralobar داخل الفص."
+          ],
+          [
+            "peri-",
+            "حول.",
+            "Perisplenic حول الطحال."
+          ],
+          [
+            "post-",
+            "بعد.",
+            "Postprandial بعد تناول الطعام."
+          ],
+          [
+            "sub-",
+            "تحت.",
+            "Subjacent يقع أسفل."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين inter- وintra-؟",
+          "inter بين أجزاء؛ intra داخل الجزء.",
+          "Intercostal بين الأضلاع؛ Intralobar داخل الفص."
+        ],
+        "english": [
+          [
+            "a-, an-",
+            "Absence or lack of."
+          ],
+          [
+            "ab-",
+            "Away from."
+          ],
+          [
+            "ad-",
+            "Toward or near."
+          ],
+          [
+            "bi-",
+            "Two or double."
+          ],
+          [
+            "auto-",
+            "Self."
+          ],
+          [
+            "dys-",
+            "Difficulty, dysfunction or pain."
+          ],
+          [
+            "endo-",
+            "Within."
+          ],
+          [
+            "epi-",
+            "Above or upon."
+          ],
+          [
+            "hyper-",
+            "Excessive or above normal."
+          ],
+          [
+            "hypo-",
+            "Deficient or below normal."
+          ],
+          [
+            "inter-",
+            "Between."
+          ],
+          [
+            "intra-",
+            "Within."
+          ],
+          [
+            "peri-",
+            "Around."
+          ],
+          [
+            "post-",
+            "After."
+          ],
+          [
+            "sub-",
+            "Under."
+          ]
+        ],
+        "applyEnglish": [
+          "What is the difference between inter- and intra-?",
+          "Inter- means between; intra- means within."
+        ]
+      },
+      {
+        "no": "7",
+        "title": "بنية الجسم والاتجاهات",
+        "en": "Lecture 7 · Body organization",
+        "source": "إجمالي المصطلحات ص 72–88",
+        "tag": "study",
+        "facts": [
+          [
+            "Cell",
+            "الوحدة البنيوية والوظيفية الأساسية.",
+            "تنتظم الخلايا في أنسجة."
+          ],
+          [
+            "Tissue",
+            "مجموعة خلايا وبنى تقوم بوظيفة مشتركة.",
+            "الأنسجة الرئيسية: الظهارية والضامة والعضلية والعصبية."
+          ],
+          [
+            "Organ",
+            "تركيب يجمع أنواعًا من الأنسجة.",
+            "الكلى مثال لعضو."
+          ],
+          [
+            "Sagittal plane",
+            "مستوى يفصل الجسم إلى يمين ويسار.",
+            "الناصف يقسمه إلى نصفين متساويين."
+          ],
+          [
+            "Coronal plane",
+            "مستوى يفصل الأمام عن الخلف.",
+            "يسمى المستوى الجبهي."
+          ],
+          [
+            "Transverse plane",
+            "مستوى يفصل الأعلى عن الأسفل.",
+            "يستخدم لوصف المقاطع العرضية."
+          ],
+          [
+            "Anatomical position",
+            "الجسم منتصب والوجه للأمام والذراعان جانبيًا والكفان للأمام.",
+            "مرجع وصف الاتجاهات."
+          ],
+          [
+            "Medial / Lateral",
+            "قريب من الخط الناصف / بعيد عنه.",
+            "لا يعني proximal أو distal."
+          ],
+          [
+            "Proximal / Distal",
+            "أقرب إلى نقطة منشأ الطرف / أبعد عنها.",
+            "المرفق أقرب إلى الجذع من الرسغ."
+          ],
+          [
+            "Supine / Prone",
+            "استلقاء على الظهر / البطن.",
+            "أوضاع جسمية لا اتجاهات تشريحية."
+          ]
+        ],
+        "apply": [
+          "أي مستوى يقسم الجسم إلى أمام وخلف؟",
+          "Coronal.",
+          "المستوى الجبهي يفصل الجزأين الأمامي والخلفي."
+        ],
+        "english": [
+          [
+            "Cell",
+            "The basic structural and functional unit."
+          ],
+          [
+            "Tissue",
+            "A group of cells and structures performing a shared function."
+          ],
+          [
+            "Organ",
+            "A structure composed of different tissue types."
+          ],
+          [
+            "Sagittal plane",
+            "A plane dividing the body into right and left portions."
+          ],
+          [
+            "Coronal plane",
+            "A plane dividing the body into anterior and posterior portions."
+          ],
+          [
+            "Transverse plane",
+            "A plane dividing the body into superior and inferior portions."
+          ],
+          [
+            "Anatomical position",
+            "Standing upright, facing forward, arms at sides and palms facing forward."
+          ],
+          [
+            "Medial / Lateral",
+            "Nearer to / farther from the midline."
+          ],
+          [
+            "Proximal / Distal",
+            "Nearer to / farther from the origin of a limb."
+          ],
+          [
+            "Supine / Prone",
+            "Lying face up / lying face down."
+          ]
+        ],
+        "applyEnglish": [
+          "Which anatomical plane divides the body into anterior and posterior portions?",
+          "Coronal plane."
+        ]
+      },
+      {
+        "no": "8",
+        "title": "الحركات والتغيرات التشريحية",
+        "en": "Lecture 8 · Body motions",
+        "source": "إجمالي المصطلحات ص 89–98",
+        "tag": "study",
+        "facts": [
+          [
+            "Abduction",
+            "حركة بعيدًا عن الخط الناصف.",
+            "تقابل Adduction."
+          ],
+          [
+            "Adduction",
+            "حركة باتجاه الخط الناصف.",
+            "إعادة الذراع من الجانب نحو الجسم مثال."
+          ],
+          [
+            "Flexion",
+            "ثني يؤدي إلى تقليل زاوية المفصل غالبًا.",
+            "يقابل Extension."
+          ],
+          [
+            "Extension",
+            "بسط يزيد زاوية المفصل غالبًا.",
+            "فرط البسط Hyperextension."
+          ],
+          [
+            "RUQ / LUQ",
+            "الربع العلوي الأيمن / الأيسر للبطن.",
+            "RLQ وLLQ الربعان السفليان."
+          ],
+          [
+            "Atrophy",
+            "نقص أو ضمور في حجم نسيج كان طبيعيًا.",
+            "يختلف عن Aplasia (عدم التطور الطبيعي)."
+          ],
+          [
+            "Hyperplasia",
+            "زيادة عدد الخلايا.",
+            "تؤدي إلى زيادة حجم النسيج."
+          ],
+          [
+            "Hypertrophy",
+            "زيادة حجم الخلايا.",
+            "تختلف عن زيادة عددها."
+          ],
+          [
+            "Mitosis",
+            "انقسام خلوي يرتبط بالنمو والتجدد.",
+            "Meiosis الانقسام الاختزالي لتكوين الأمشاج."
+          ]
+        ],
+        "apply": [
+          "زيادة حجم العضلة بسبب ازدياد حجم خلاياها تسمى ماذا؟",
+          "Hypertrophy.",
+          "أما Hyperplasia فتعني زيادة عدد الخلايا."
+        ],
+        "english": [
+          [
+            "Abduction",
+            "Movement away from the midline."
+          ],
+          [
+            "Adduction",
+            "Movement toward the midline."
+          ],
+          [
+            "Flexion",
+            "Bending that usually decreases a joint angle."
+          ],
+          [
+            "Extension",
+            "Straightening that usually increases a joint angle."
+          ],
+          [
+            "RUQ / LUQ",
+            "Right / left upper quadrant of the abdomen."
+          ],
+          [
+            "Atrophy",
+            "Decrease in size of previously normal tissue."
+          ],
+          [
+            "Hyperplasia",
+            "Increase in cell number."
+          ],
+          [
+            "Hypertrophy",
+            "Increase in cell size."
+          ],
+          [
+            "Mitosis",
+            "Cell division associated with growth and renewal."
+          ]
+        ],
+        "applyEnglish": [
+          "What is enlargement of muscle due to increased cell size called?",
+          "Hypertrophy."
+        ]
+      },
+      {
+        "no": "9a",
+        "title": "مصطلحات الجلد والألوان",
+        "en": "Lecture 9 · Integumentary terms",
+        "source": "إجمالي المصطلحات ص 99–108",
+        "tag": "study",
+        "facts": [
+          [
+            "Erythr/o",
+            "أحمر.",
+            "Erythema احمرار الجلد."
+          ],
+          [
+            "Leuk/o",
+            "أبيض.",
+            "يظهر في Leukocyte."
+          ],
+          [
+            "Melan/o",
+            "أسود أو صباغ داكن.",
+            "يظهر في مصطلحات الميلانين."
+          ],
+          [
+            "Myc/o",
+            "فطر.",
+            "يستخدم في مصطلحات العدوى الفطرية."
+          ],
+          [
+            "Onych/o",
+            "ظفر.",
+            "جذر متعلق بالأظافر."
+          ],
+          [
+            "Diaphoresis",
+            "تعرق غزير.",
+            "علامة يمكن وصفها دون افتراض السبب."
+          ],
+          [
+            "Pallor",
+            "شحوب الجلد.",
+            "يختلف عن Erythema."
+          ],
+          [
+            "Keloid",
+            "ندبة مرتفعة غير منتظمة بعد إصابة أو جراحة.",
+            "تختلف عن الجرح المفتوح."
+          ],
+          [
+            "Alopecia",
+            "فقدان الشعر في مواضع وجوده الطبيعي.",
+            "ليست التهابًا جلديًا بالضرورة."
+          ],
+          [
+            "Dermatitis",
+            "التهاب الجلد.",
+            "-itis التهاب."
+          ],
+          [
+            "Ecchymosis",
+            "كدمة أو تغير لوني مرتبط بنزف تحت الجلد.",
+            "تختلف عن الاحمرار وحده."
+          ]
+        ],
+        "apply": [
+          "أي مصطلح يعني شحوب الجلد؟",
+          "Pallor.",
+          "Erythema يعني احمرارًا."
+        ],
+        "english": [
+          [
+            "Erythr/o",
+            "Red."
+          ],
+          [
+            "Leuk/o",
+            "White."
+          ],
+          [
+            "Melan/o",
+            "Black or dark pigment."
+          ],
+          [
+            "Myc/o",
+            "Fungus."
+          ],
+          [
+            "Onych/o",
+            "Nail."
+          ],
+          [
+            "Diaphoresis",
+            "Profuse sweating."
+          ],
+          [
+            "Pallor",
+            "Paleness of the skin."
+          ],
+          [
+            "Keloid",
+            "A raised irregular scar after injury or surgery."
+          ],
+          [
+            "Alopecia",
+            "Loss of hair in areas where it normally grows."
+          ],
+          [
+            "Dermatitis",
+            "Inflammation of the skin."
+          ],
+          [
+            "Ecchymosis",
+            "Bruising or discoloration from bleeding beneath the skin."
+          ]
+        ],
+        "applyEnglish": [
+          "Which term means paleness of the skin?",
+          "Pallor."
+        ]
+      },
+      {
+        "no": "9b",
+        "title": "العلامات والأعراض العامة",
+        "en": "Lecture 9 · Signs & symptoms",
+        "source": "إجمالي المصطلحات ص 109–117",
+        "tag": "study",
+        "facts": [
+          [
+            "Afebrile",
+            "دون حمى.",
+            "Febrile تعني وجود حمى."
+          ],
+          [
+            "Asthenia",
+            "ضعف.",
+            "لا تحدد سبب الضعف."
+          ],
+          [
+            "Coma",
+            "حالة فقدان وعي.",
+            "تختلف عن الإغماء المؤقت."
+          ],
+          [
+            "Syncope",
+            "فقد مؤقت للوعي (إغماء).",
+            "يختلف عن الغيبوبة المستمرة."
+          ],
+          [
+            "Emaciation",
+            "هزال ونحافة شديدة.",
+            "يختلف عن التعب Fatigue."
+          ],
+          [
+            "Idiopathic",
+            "مجهول السبب.",
+            "لا يعني أن المرض وراثي."
+          ],
+          [
+            "Ipsilateral",
+            "على الجانب نفسه.",
+            "يستخدم لتحديد موضع أو تأثير."
+          ],
+          [
+            "Lethargy",
+            "خمول ونعاس.",
+            "مصطلح وصفي وليس تشخيصًا بذاته."
+          ],
+          [
+            "Nausea",
+            "غثيان.",
+            "قد يسبق القيء."
+          ],
+          [
+            "Palpitation",
+            "إحساس واضح أو ملحوظ بضربات القلب.",
+            "لا يساوي تلقائيًا اضطراب نظم مؤكد."
+          ],
+          [
+            "Sign",
+            "دليل موضوعي يمكن ملاحظته.",
+            "Symptom خبرة ذاتية يشعر بها المريض."
+          ]
+        ],
+        "apply": [
+          "شكوى المريض من الغثيان تُصنف Sign أم Symptom؟",
+          "Symptom.",
+          "الغثيان خبرة يشعر بها المريض ويبلغ عنها."
+        ],
+        "english": [
+          [
+            "Afebrile",
+            "Without fever."
+          ],
+          [
+            "Asthenia",
+            "Weakness."
+          ],
+          [
+            "Coma",
+            "A state of unconsciousness."
+          ],
+          [
+            "Syncope",
+            "Temporary loss of consciousness (fainting)."
+          ],
+          [
+            "Emaciation",
+            "Severe wasting or thinness."
+          ],
+          [
+            "Idiopathic",
+            "Of unknown cause."
+          ],
+          [
+            "Ipsilateral",
+            "On the same side."
+          ],
+          [
+            "Lethargy",
+            "Sluggishness and drowsiness."
+          ],
+          [
+            "Nausea",
+            "A sensation of wanting to vomit."
+          ],
+          [
+            "Palpitation",
+            "A noticeable sensation of the heartbeat."
+          ],
+          [
+            "Sign",
+            "Objective evidence that can be observed."
+          ]
+        ],
+        "applyEnglish": [
+          "Is a patient's report of nausea a sign or a symptom?",
+          "Symptom."
+        ]
+      },
+      {
+        "no": "10",
+        "title": "الفحص والعلاج",
+        "en": "Lecture 10 · Examination & treatment",
+        "source": "إجمالي المصطلحات ص 118–126",
+        "tag": "study",
+        "facts": [
+          [
+            "Abrasion",
+            "سحج أو كشط سطحي بسبب رض.",
+            "يختلف عن خراج."
+          ],
+          [
+            "Abscess",
+            "تجمع موضعي للقيح.",
+            "مصطلح يصف التجمع لا أي التهاب."
+          ],
+          [
+            "Analgesia",
+            "تسكين أو غياب إحساس الألم دون فقد الوعي بالضرورة.",
+            "يختلف عن التخدير العام."
+          ],
+          [
+            "Antidote",
+            "مادة تعاكس أثر سم معين.",
+            "تختلف عن المضاد الميكروبي."
+          ],
+          [
+            "Antiseptic",
+            "مادة تستخدم لمكافحة الميكروبات في سياق التطهير المناسب.",
+            "ليست كل المطهرات صالحة للأنسجة الحية."
+          ],
+          [
+            "Auscultation",
+            "الإصغاء لأصوات الجسم.",
+            "غالبًا باستعمال السماعة."
+          ],
+          [
+            "Percussion",
+            "القرع لتقييم الصوت الناتج.",
+            "يختلف عن الإصغاء والجس."
+          ],
+          [
+            "Ligation",
+            "ربط تركيب مثل وعاء دموي.",
+            "يستعمل المصطلح جراحيًا."
+          ],
+          [
+            "Lumen",
+            "التجويف الداخلي لتركيب أنبوبي.",
+            "Patent يصف كونه مفتوحًا وغير مسدود."
+          ],
+          [
+            "Prophylaxis",
+            "إجراء وقائي.",
+            "يهدف إلى منع مرض أو حالة."
+          ],
+          [
+            "Prosthesis",
+            "جزء اصطناعي بديل.",
+            "مثل طرف اصطناعي."
+          ]
+        ],
+        "apply": [
+          "أي مصطلح يعني الإصغاء لأصوات الجسم؟",
+          "Auscultation.",
+          "Percussion هو القرع، وPalpation هو الجس."
+        ],
+        "english": [
+          [
+            "Abrasion",
+            "A superficial scraping injury."
+          ],
+          [
+            "Abscess",
+            "A localized collection of pus."
+          ],
+          [
+            "Analgesia",
+            "Relief or absence of pain without necessarily losing consciousness."
+          ],
+          [
+            "Antidote",
+            "A substance that counteracts a particular poison."
+          ],
+          [
+            "Antiseptic",
+            "An agent used to control microorganisms in appropriate antisepsis."
+          ],
+          [
+            "Auscultation",
+            "Listening to body sounds."
+          ],
+          [
+            "Percussion",
+            "Tapping to assess the resulting sound."
+          ],
+          [
+            "Ligation",
+            "Tying off a structure such as a blood vessel."
+          ],
+          [
+            "Lumen",
+            "The internal space of a tubular structure."
+          ],
+          [
+            "Prophylaxis",
+            "A preventive measure."
+          ],
+          [
+            "Prosthesis",
+            "An artificial replacement body part."
+          ]
+        ],
+        "applyEnglish": [
+          "Which term means listening to body sounds?",
+          "Auscultation."
+        ]
+      },
+      {
+        "no": "11",
+        "title": "التشخيص وحالات المرض",
+        "en": "Lecture 11 · Diagnosis & conditions",
+        "source": "إجمالي المصطلحات ص 127–139",
+        "tag": "study",
+        "facts": [
+          [
+            "Aspiration",
+            "سحب سائل أو غاز بالشفط في هذا السياق.",
+            "يجب فهم المصطلح بحسب استعماله."
+          ],
+          [
+            "Biopsy",
+            "أخذ جزء من نسيج للفحص والتشخيص.",
+            "تختلف عن Autopsy، فحص الجثمان بعد الوفاة."
+          ],
+          [
+            "Diagnosis",
+            "تحديد طبيعة المرض أو الاضطراب.",
+            "يعتمد على التقييم والأدلة."
+          ],
+          [
+            "Infusion",
+            "إدخال سائل إلى الجسم بالتسريب.",
+            "Instillation إدخال سائل في تجويف أو جرح غالبًا على هيئة قطرات."
+          ],
+          [
+            "Palpation",
+            "الجس لتقييم التراكيب تحت سطح الجسم.",
+            "يختلف عن Auscultation."
+          ],
+          [
+            "Specimen",
+            "عينة لأغراض تشخيصية.",
+            "يمكن أن تكون عينة نسيج أو سائل."
+          ],
+          [
+            "Benign",
+            "حميد غير خبيث.",
+            "لا يعني أنه لا يحتاج تقييمًا طبيًا."
+          ],
+          [
+            "Endemic",
+            "موجود باستمرار في مجتمع محدد.",
+            "يختلف عن التفشي المفاجئ."
+          ],
+          [
+            "Exacerbation",
+            "تفاقم مرض أو أعراضه.",
+            "Remission انخفاض الأعراض أو توقفها."
+          ],
+          [
+            "Mortality",
+            "الوفاة أو معدل الوفيات في مجتمع.",
+            "ليست نسبة حدوث المرض."
+          ],
+          [
+            "Neoplasm",
+            "نمو جديد غير طبيعي للأنسجة.",
+            "قد يكون حميدًا أو خبيثًا."
+          ],
+          [
+            "Virulence",
+            "درجة القدرة على إحداث المرض.",
+            "تختلف عن مجرد وجود الكائن."
+          ]
+        ],
+        "apply": [
+          "ماذا تعني Remission مقارنة بـExacerbation؟",
+          "هدأة الأعراض مقابل تفاقمها.",
+          "المصطلحان يصفان اتجاهين مختلفين في مسار المرض."
+        ],
+        "english": [
+          [
+            "Aspiration",
+            "Removal of fluid or gas by suction in this context."
+          ],
+          [
+            "Biopsy",
+            "Removal of tissue for examination and diagnosis."
+          ],
+          [
+            "Diagnosis",
+            "Identification of the nature of a disease or disorder."
+          ],
+          [
+            "Infusion",
+            "Administration of fluid into the body by infusion."
+          ],
+          [
+            "Palpation",
+            "Examination by touch to assess structures beneath the surface."
+          ],
+          [
+            "Specimen",
+            "A sample for diagnostic purposes."
+          ],
+          [
+            "Benign",
+            "Nonmalignant."
+          ],
+          [
+            "Endemic",
+            "Continuously present in a defined population."
+          ],
+          [
+            "Exacerbation",
+            "Worsening of a disease or its symptoms."
+          ],
+          [
+            "Mortality",
+            "Death or the death rate in a population."
+          ],
+          [
+            "Neoplasm",
+            "An abnormal new growth of tissue."
+          ],
+          [
+            "Virulence",
+            "Degree of disease-causing ability."
+          ]
+        ],
+        "applyEnglish": [
+          "How does remission differ from exacerbation?",
+          "Reduction or subsidence of symptoms versus worsening of symptoms."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "psy",
+    "title": "علم النفس",
+    "en": "Psychology",
+    "code": "NURS 1325",
+    "date": "2027-01-14",
+    "time": "12:00–13:00",
+    "desc": "السلوك والتعلم والذاكرة والانفعالات والتكيف",
+    "icon": "◉",
+    "color": "#b56578",
+    "lessons": [
+      {
+        "no": "1a",
+        "title": "مدخل علم النفس وأهدافه",
+        "en": "Chapter 1 · Dimensions",
+        "source": "ملف علم النفس 2026 ص 3–12، 28–41",
+        "tag": "mid",
+        "facts": [
+          [
+            "Psychology",
+            "علم يدرس السلوك والعمليات العقلية.",
+            "يهتم بما يفعله الإنسان وكيف يفكر ويشعر."
+          ],
+          [
+            "Description",
+            "وصف السلوك والعمليات العقلية.",
+            "يجيب عن ماذا يحدث وكيف يظهر."
+          ],
+          [
+            "Explanation",
+            "تفسير أسباب السلوك.",
+            "يبحث عن العلاقات والآليات المحتملة."
+          ],
+          [
+            "Prediction",
+            "توقع ما قد يحدث في ظروف معينة.",
+            "يستند إلى المعرفة والملاحظة المنظمة."
+          ],
+          [
+            "Basic science",
+            "بحث يهدف إلى فهم الظواهر حتى دون تطبيق فوري.",
+            "يمهد لفهم العمليات العقلية والانفعالات."
+          ],
+          [
+            "Applied science",
+            "استخدام نتائج البحث لحل مشكلات وتحسين الحياة.",
+            "مثل تحسين التعليم أو الرعاية."
+          ],
+          [
+            "Wundt",
+            "أنشأ مختبرًا لعلم النفس سنة 1879.",
+            "يذكره الملف ضمن نشأة علم النفس المستقل."
+          ],
+          [
+            "Developmental psychology",
+            "يدرس التغيرات على امتداد دورة الحياة.",
+            "يميزه موضوع النمو عن علم النفس الصناعي أو الجنائي."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين العلم الأساسي والتطبيقي؟",
+          "الأول يهدف للفهم، والثاني يوظف المعرفة لحل المشكلات.",
+          "كلاهما مترابط؛ التطبيق يستفيد من الفهم النظري."
+        ],
+        "english": [
+          [
+            "Psychology",
+            "The study of behavior and mental processes."
+          ],
+          [
+            "Description",
+            "Describing behavior and mental processes."
+          ],
+          [
+            "Explanation",
+            "Identifying why behavior occurs."
+          ],
+          [
+            "Prediction",
+            "Anticipating what may occur under specific conditions."
+          ],
+          [
+            "Basic science",
+            "Research aimed at understanding phenomena without requiring immediate application."
+          ],
+          [
+            "Applied science",
+            "Use of research findings to solve problems and improve life."
+          ],
+          [
+            "Wundt",
+            "Established a psychology laboratory in 1879."
+          ],
+          [
+            "Developmental psychology",
+            "Study of changes across the lifespan."
+          ]
+        ],
+        "applyEnglish": [
+          "What is the difference between basic and applied science?",
+          "Basic science aims to understand phenomena; applied science uses knowledge to solve problems."
+        ]
+      },
+      {
+        "no": "1b",
+        "title": "المنظورات النفسية الحديثة",
+        "en": "Chapter 1 · Perspectives",
+        "source": "ملف علم النفس ص 13–27",
+        "tag": "mid",
+        "facts": [
+          [
+            "Neurobiological perspective",
+            "يفسر السلوك بالعمليات الفسيولوجية والعصبية.",
+            "يربط وظائف الجهاز العصبي بالسلوك."
+          ],
+          [
+            "Psychoanalytic perspective",
+            "يركز على العمليات غير الواعية والصراعات.",
+            "يعرض الملف نظرية فرويد ضمنه."
+          ],
+          [
+            "Behaviorist perspective",
+            "يركز على السلوك الملاحظ وتأثير التعلم والبيئة.",
+            "يهتم بالمثيرات والعواقب والتعزيز."
+          ],
+          [
+            "Cognitive perspective",
+            "يدرس التفكير والاستدلال ومعالجة المعلومات.",
+            "يفسر اختلاف السلوك باختلاف تفسير الشخص للموقف."
+          ],
+          [
+            "Humanistic perspective",
+            "يركز على الذات وإمكانات النمو وتحقيقها.",
+            "يعرض الملف أفكار ماسلو وأهمية الخبرة الشخصية."
+          ]
+        ],
+        "apply": [
+          "أي منظور يهتم أساسًا بالمثيرات والتعزيز؟",
+          "Behaviorist perspective.",
+          "السلوكيون يدرسون أثر البيئة والتعلم في السلوك الملاحظ."
+        ],
+        "english": [
+          [
+            "Neurobiological perspective",
+            "Explains behavior through physiological and neural processes."
+          ],
+          [
+            "Psychoanalytic perspective",
+            "Emphasizes unconscious processes and conflicts."
+          ],
+          [
+            "Behaviorist perspective",
+            "Emphasizes observable behavior, learning and environmental influences."
+          ],
+          [
+            "Cognitive perspective",
+            "Studies thinking, reasoning and information processing."
+          ],
+          [
+            "Humanistic perspective",
+            "Emphasizes the self and the realization of human potential."
+          ]
+        ],
+        "applyEnglish": [
+          "Which perspective emphasizes stimuli and reinforcement?",
+          "Behaviorist perspective."
+        ]
+      },
+      {
+        "no": "2",
+        "title": "الأسس البيولوجية للسلوك",
+        "en": "Chapter 2 · Biological Foundations",
+        "source": "ملف علم النفس ص 42–57",
+        "tag": "mid",
+        "facts": [
+          [
+            "CNS",
+            "الجهاز العصبي المركزي: الدماغ والحبل الشوكي.",
+            "مركز معالجة الإشارات وتنظيمها."
+          ],
+          [
+            "PNS",
+            "الجهاز العصبي المحيطي.",
+            "يصل الجهاز المركزي بأجزاء الجسم."
+          ],
+          [
+            "Somatic nervous system",
+            "الجهاز الجسدي المرتبط بالحركة الإرادية.",
+            "يختلف عن الجهاز الذاتي المنظم لوظائف لا إرادية."
+          ],
+          [
+            "Sympathetic",
+            "فرع ذاتي ينشط في الطوارئ والتحديات.",
+            "يمهد لاستجابة المواجهة أو الهروب."
+          ],
+          [
+            "Parasympathetic",
+            "فرع ذاتي يسود نسبيًا في الراحة.",
+            "يساعد في حفظ الطاقة ووظائف الهضم."
+          ],
+          [
+            "Dendrites",
+            "تفرعات تستقبل الإشارات العصبية.",
+            "المحور العصبي ينقل الإشارة بعيدًا عن جسم الخلية."
+          ],
+          [
+            "Sensory neurons",
+            "تنقل معلومات حسية إلى الجهاز المركزي.",
+            "Motor neurons تنقل أوامر إلى الأعضاء المستجيبة."
+          ],
+          [
+            "Cerebellum",
+            "المخيخ يرتبط بتنسيق الحركة والتوازن.",
+            "يختلف عن جذع الدماغ ذي الوظائف الحيوية."
+          ],
+          [
+            "Neurotransmission",
+            "اتصال الخلايا العصبية بإشارات كهروكيميائية.",
+            "النواقل العصبية تشمل الدوبامين والسيروتونين والنورأدرينالين وGABA كما في الملف."
+          ]
+        ],
+        "apply": [
+          "أي فرع من الجهاز الذاتي يسود أثناء الراحة والهضم؟",
+          "Parasympathetic.",
+          "يقابل الاستجابة الودية المرتبطة بالطوارئ."
+        ],
+        "english": [
+          [
+            "CNS (central nervous system)",
+            "The brain and spinal cord."
+          ],
+          [
+            "PNS (peripheral nervous system)",
+            "The nervous system outside the brain and spinal cord."
+          ],
+          [
+            "Somatic nervous system",
+            "The system associated with voluntary movement."
+          ],
+          [
+            "Sympathetic nervous system",
+            "Autonomic branch activated in emergencies and challenges."
+          ],
+          [
+            "Parasympathetic nervous system",
+            "Autonomic branch relatively dominant during rest."
+          ],
+          [
+            "Dendrites",
+            "Branches that receive neural signals."
+          ],
+          [
+            "Sensory neurons",
+            "Carry sensory information toward the central nervous system."
+          ],
+          [
+            "Cerebellum",
+            "Associated with coordination of movement and balance."
+          ],
+          [
+            "Neurotransmission",
+            "Communication between neurons through electrochemical signals."
+          ]
+        ],
+        "applyEnglish": [
+          "Which autonomic branch is relatively dominant during rest and digestion?",
+          "Parasympathetic nervous system."
+        ]
+      },
+      {
+        "no": "3",
+        "title": "الإحساس والإدراك",
+        "en": "Chapter 3 · Sensation & Perception",
+        "source": "ملف علم النفس ص 58–69",
+        "tag": "mid",
+        "facts": [
+          [
+            "Sensation",
+            "استقبال المثيرات وتحويلها إلى إشارات عصبية.",
+            "يبدأ بتنبيه المستقبلات الحسية."
+          ],
+          [
+            "Perception",
+            "تنظيم وتفسير المعلومات الحسية.",
+            "يضيف المعنى لما تستقبله الحواس."
+          ],
+          [
+            "Stimulus",
+            "طاقة أو مؤثر يستجيب له الكائن.",
+            "مثل الضوء أو الصوت أو الضغط."
+          ],
+          [
+            "Empiricist view",
+            "يشدد على الخبرة والتعلم في تطور الإدراك.",
+            "يختلف عن التفسير الفطري المحض."
+          ],
+          [
+            "Nativist view",
+            "يرى أن بعض عمليات الإدراك تنشأ من طبيعة النظام الحسي.",
+            "لا يفترض أن كل العمليات متعلمة."
+          ],
+          [
+            "Interactionism",
+            "تفاعل العوامل البيولوجية والخبرة.",
+            "يجمع بين دور الفطرة والتجربة."
+          ],
+          [
+            "Perceptual set",
+            "تهيؤ ذهني لتفسير المثير بطريقة معينة.",
+            "قد تؤثر التوقعات السابقة في تفسير ما نراه."
+          ],
+          [
+            "Perceptual schema",
+            "تمثيل عقلي للأشياء والأحداث.",
+            "تُقارن به المعلومات الجديدة عند تفسيرها."
+          ]
+        ],
+        "apply": [
+          "استقبال صوت ثم تفسيره كجرس: أي جزء إدراك؟",
+          "التفسير بأنه جرس.",
+          "الإحساس يستقبل الإشارة، والإدراك يعطيها معنى."
+        ],
+        "english": [
+          [
+            "Sensation",
+            "Detection of stimuli and conversion into neural signals."
+          ],
+          [
+            "Perception",
+            "Organization and interpretation of sensory information."
+          ],
+          [
+            "Stimulus",
+            "Energy or an event to which an organism responds."
+          ],
+          [
+            "Empiricist view",
+            "Emphasizes experience and learning in perceptual development."
+          ],
+          [
+            "Nativist view",
+            "Emphasizes the inherent nature of the sensory system in some perceptual processes."
+          ],
+          [
+            "Interactionism",
+            "Interaction between biological factors and experience."
+          ],
+          [
+            "Perceptual set",
+            "Mental readiness to interpret a stimulus in a particular way."
+          ],
+          [
+            "Perceptual schema",
+            "A mental representation of objects and events."
+          ]
+        ],
+        "applyEnglish": [
+          "A sound is detected and then identified as a bell. Which part is perception?",
+          "Identifying the sound as a bell."
+        ]
+      },
+      {
+        "no": "4",
+        "title": "الانتباه ووظائفه",
+        "en": "Chapter 4 · Attention",
+        "source": "ملف علم النفس ص 70–89",
+        "tag": "mid",
+        "facts": [
+          [
+            "Attention",
+            "توجيه الجهد العقلي إلى جزء من الخبرة أو النشاط.",
+            "ينظم الإدراك والعمليات المعرفية."
+          ],
+          [
+            "Selective attention",
+            "اختيار مثير والتركيز عليه مع تصفية مثيرات أخرى.",
+            "مثل متابعة المحاضرة رغم الضجيج."
+          ],
+          [
+            "Divided attention",
+            "توزيع الانتباه على أكثر من مهمة.",
+            "تتأثر القدرة بتعقيد المهمات وكونها آلية بالتدريب."
+          ],
+          [
+            "Vigilance",
+            "استمرار الانتباه خلال مدة طويلة.",
+            "مهم للمراقبة المتواصلة."
+          ],
+          [
+            "Voluntary attention",
+            "انتباه يوجهه الفرد بإرادته نحو هدف.",
+            "مقابل الانتباه غير الإرادي للمثيرات اللافتة."
+          ],
+          [
+            "Automaticity",
+            "أداء مهمة معتادة بجهد انتباهي أقل.",
+            "التدريب قد يجعل بعض أجزاء المهمة أكثر آلية."
+          ]
+        ],
+        "apply": [
+          "مراقبة شاشة لفترة طويلة تحتاج أي وظيفة؟",
+          "Vigilance أو الانتباه المستدام.",
+          "المطلوب استمرار التركيز لا مجرد انتقاء مثير لحظي."
+        ],
+        "english": [
+          [
+            "Attention",
+            "Direction of mental effort toward part of an experience or activity."
+          ],
+          [
+            "Selective attention",
+            "Focusing on a selected stimulus while filtering others."
+          ],
+          [
+            "Divided attention",
+            "Distributing attention across more than one task."
+          ],
+          [
+            "Vigilance",
+            "Sustaining attention over an extended period."
+          ],
+          [
+            "Voluntary attention",
+            "Attention intentionally directed toward a goal."
+          ],
+          [
+            "Automaticity",
+            "Performing a familiar task with reduced attentional effort."
+          ]
+        ],
+        "applyEnglish": [
+          "Which attentional function is required to monitor a screen for a long period?",
+          "Vigilance (sustained attention)."
+        ]
+      },
+      {
+        "no": "5",
+        "title": "الوعي والنوم",
+        "en": "Chapter 5 · Consciousness",
+        "source": "ملف علم النفس ص 90–114",
+        "tag": "mid",
+        "facts": [
+          [
+            "Consciousness",
+            "الوعي بالذات والمحيط والخبرات.",
+            "يتغير عبر اليقظة والنوم وحالات أخرى."
+          ],
+          [
+            "NREM sleep",
+            "مراحل نوم غير حركة العين السريعة.",
+            "يتغير عمق النوم خلالها."
+          ],
+          [
+            "REM sleep",
+            "مرحلة نوم تتميز بحركات عين سريعة.",
+            "ترتبط بأحلام واضحة في كثير من الحالات."
+          ],
+          [
+            "Insomnia",
+            "صعوبة في بدء النوم أو استمراره.",
+            "يبحث الدرس وسائل التعامل معه؛ لا يعتمد العلاج على الملخص وحده."
+          ],
+          [
+            "Daydreaming",
+            "تتابع أفكار أثناء اليقظة.",
+            "يختلف عن النوم الحقيقي."
+          ],
+          [
+            "Depressants / Stimulants",
+            "مواد تخفض النشاط العصبي أو تزيد الاستثارة.",
+            "تدرس المحاضرة تأثيرها في حالات الوعي دون أن تكون توصية باستعمالها."
+          ],
+          [
+            "Hypnosis",
+            "حالة تركيز واسترخاء وقابلية للإيحاء بحسب عرض المحاضرة.",
+            "ليست مرادفًا للنوم الطبيعي."
+          ]
+        ],
+        "apply": [
+          "ماذا يرمز REM؟",
+          "Rapid Eye Movement.",
+          "هي مرحلة ترتبط بحركة العين السريعة أثناء النوم."
+        ],
+        "english": [
+          [
+            "Consciousness",
+            "Awareness of oneself, surroundings and experiences."
+          ],
+          [
+            "NREM sleep",
+            "Stages of sleep without rapid eye movement."
+          ],
+          [
+            "REM sleep",
+            "A sleep stage characterized by rapid eye movements."
+          ],
+          [
+            "Insomnia",
+            "Difficulty initiating or maintaining sleep."
+          ],
+          [
+            "Daydreaming",
+            "A stream of thoughts during wakefulness."
+          ],
+          [
+            "Depressants / Stimulants",
+            "Substances that decrease nervous system activity or increase arousal."
+          ],
+          [
+            "Hypnosis",
+            "A state of concentration, relaxation and suggestibility as presented in the course."
+          ]
+        ],
+        "applyEnglish": [
+          "What does REM stand for?",
+          "Rapid eye movement."
+        ]
+      },
+      {
+        "no": "6a",
+        "title": "التعلم الشرطي والإجرائي",
+        "en": "Chapter 6 · Behavioral learning",
+        "source": "ملف علم النفس ص 115–124",
+        "tag": "study",
+        "facts": [
+          [
+            "Learning",
+            "تغير نسبي مستمر في السلوك أو المعرفة نتيجة الخبرة.",
+            "يختلف عن التغير المؤقت بسبب التعب مثلًا."
+          ],
+          [
+            "Classical conditioning",
+            "ارتباط مثير بمثير آخر حتى يثير استجابة متعلمة.",
+            "تجربة بافلوف توضح العلاقة بين المثيرات والاستجابة."
+          ],
+          [
+            "Unconditioned stimulus",
+            "مثير ينتج استجابة غير متعلمة.",
+            "الطعام في نموذج بافلوف."
+          ],
+          [
+            "Conditioned stimulus",
+            "مثير اكتسب القدرة على إحداث استجابة بالتعلم.",
+            "الإشارة التي اقترنت بالطعام في النموذج."
+          ],
+          [
+            "Operant conditioning",
+            "تعلم يرتبط بنتائج السلوك.",
+            "تؤثر العواقب في احتمالية تكراره."
+          ],
+          [
+            "Reinforcement",
+            "نتيجة تزيد احتمال حدوث السلوك مستقبلًا.",
+            "قد يكون التعزيز بإضافة شيء مرغوب أو إزالة شيء منفّر."
+          ],
+          [
+            "Punishment",
+            "نتيجة تقلل احتمال تكرار السلوك.",
+            "لا يساوي التعزيز السلبي الذي يزيد السلوك."
+          ]
+        ],
+        "apply": [
+          "إذا زاد سلوك بسبب إزالة مثير مزعج، فما نوع التعلم؟",
+          "تعزيز سلبي.",
+          "إزالة المثير المنفر زادت السلوك؛ ليست عقابًا."
+        ],
+        "english": [
+          [
+            "Learning",
+            "A relatively lasting change in behavior or knowledge due to experience."
+          ],
+          [
+            "Classical conditioning",
+            "Association between stimuli leading to a learned response."
+          ],
+          [
+            "Unconditioned stimulus",
+            "A stimulus that produces an unlearned response."
+          ],
+          [
+            "Conditioned stimulus",
+            "A stimulus that acquires the ability to elicit a learned response."
+          ],
+          [
+            "Operant conditioning",
+            "Learning associated with the consequences of behavior."
+          ],
+          [
+            "Reinforcement",
+            "A consequence that increases the future likelihood of a behavior."
+          ],
+          [
+            "Punishment",
+            "A consequence that decreases the likelihood of a behavior recurring."
+          ]
+        ],
+        "applyEnglish": [
+          "A behavior increases after removal of an unpleasant stimulus. What is this process?",
+          "Negative reinforcement."
+        ]
+      },
+      {
+        "no": "6b",
+        "title": "التعلم المعرفي والاجتماعي والنمو",
+        "en": "Chapter 6 · Cognitive learning",
+        "source": "ملف علم النفس ص 125–135",
+        "tag": "study",
+        "facts": [
+          [
+            "Latent learning",
+            "تعلم قد لا يظهر أثره مباشرة حتى تتوافر فرصة مناسبة.",
+            "يدل على إمكان اكتساب معرفة دون إظهارها فورًا."
+          ],
+          [
+            "Observational learning",
+            "تعلم من خلال مشاهدة الآخرين.",
+            "ترتبط به النمذجة في النظرية المعرفية الاجتماعية."
+          ],
+          [
+            "Social cognitive theory",
+            "يربط السلوك والتفكير والبيئة.",
+            "يناقش الملف الأهداف والتوقعات والنقد الموجه للنظرية."
+          ],
+          [
+            "Sensorimotor stage",
+            "مرحلة بياجيه الأولى القائمة على الحس والحركة.",
+            "يبني الطفل معرفته من التفاعل المباشر."
+          ],
+          [
+            "Preoperational stage",
+            "مرحلة يتطور فيها التمثيل الرمزي قبل العمليات المنطقية المكتملة.",
+            "تتميز بتغير استعمال اللغة والرموز."
+          ],
+          [
+            "Concrete operations",
+            "مرحلة استعمال المنطق مع الأشياء والمواقف الملموسة.",
+            "في الملف تقريبًا 6–12 سنة."
+          ],
+          [
+            "Formal operations",
+            "مرحلة التفكير المجرد والافتراضي.",
+            "تتجاوز الاعتماد على الأمثلة الحسية فقط."
+          ]
+        ],
+        "apply": [
+          "طالب تعلم مهارة من مشاهدة زميله. أي نوع؟",
+          "Observational learning.",
+          "اكتسب السلوك من الملاحظة والنمذجة."
+        ],
+        "english": [
+          [
+            "Latent learning",
+            "Learning that may not become evident until an appropriate opportunity arises."
+          ],
+          [
+            "Observational learning",
+            "Learning by watching others."
+          ],
+          [
+            "Social cognitive theory",
+            "Relates behavior, cognition and environment."
+          ],
+          [
+            "Sensorimotor stage",
+            "Piaget's first stage, based on sensation and movement."
+          ],
+          [
+            "Preoperational stage",
+            "Development of symbolic representation before full logical operations."
+          ],
+          [
+            "Concrete operations",
+            "Use of logic with concrete objects and situations."
+          ],
+          [
+            "Formal operations",
+            "Abstract and hypothetical thinking."
+          ]
+        ],
+        "applyEnglish": [
+          "A student learns a skill by watching a classmate. What type of learning is this?",
+          "Observational learning."
+        ]
+      },
+      {
+        "no": "7",
+        "title": "الذاكرة والنسيان",
+        "en": "Chapter 7 · Memory & Forgetting",
+        "source": "ملف علم النفس ص 136–155",
+        "tag": "study",
+        "facts": [
+          [
+            "Sensory memory",
+            "احتفاظ بالغ القصر بآثار المعلومات الحسية.",
+            "تمثل محطة أولية قبل المعالجة والانتباه."
+          ],
+          [
+            "Short-term memory",
+            "احتفاظ مؤقت بكمية محدودة من المعلومات.",
+            "يمكن أن يدعم التكرار استمرارها ونقلها."
+          ],
+          [
+            "Long-term memory",
+            "تخزين أطول أمدًا للمعلومات والخبرات.",
+            "لا يعني أن الاسترجاع مضمون دائمًا."
+          ],
+          [
+            "Encoding",
+            "تحويل الخبرة إلى تمثيل قابل للتخزين.",
+            "تنظيم المعنى يسهل التعلم."
+          ],
+          [
+            "Retrieval",
+            "استدعاء المعلومات المخزنة.",
+            "قد يفشل رغم وجود التعلم السابق."
+          ],
+          [
+            "Interference",
+            "تداخل معلومات سابقة أو لاحقة في الاسترجاع.",
+            "قد تتنافس المعلومات المتشابهة."
+          ],
+          [
+            "Decay",
+            "تفسير يربط النسيان بضعف أثر الذاكرة مع الزمن.",
+            "يناقش الملف أدلة ونقدًا لهذا التفسير."
+          ],
+          [
+            "Mental imagery",
+            "ربط المعلومات بصور ذهنية.",
+            "إحدى طرق تحسين الذاكرة المذكورة."
+          ]
+        ],
+        "apply": [
+          "طالب يفهم المادة لكن لا يتذكرها وقت الاختبار. ما العملية المتأثرة مباشرة؟",
+          "Retrieval.",
+          "الفهم والتخزين لا يضمنان نجاح الاسترجاع في كل ظرف."
+        ],
+        "english": [
+          [
+            "Sensory memory",
+            "Very brief retention of sensory information."
+          ],
+          [
+            "Short-term memory",
+            "Temporary retention of a limited amount of information."
+          ],
+          [
+            "Long-term memory",
+            "Longer-lasting storage of information and experiences."
+          ],
+          [
+            "Encoding",
+            "Converting experience into a representation that can be stored."
+          ],
+          [
+            "Retrieval",
+            "Recalling stored information."
+          ],
+          [
+            "Interference",
+            "Disruption of recall by earlier or later information."
+          ],
+          [
+            "Decay",
+            "A theory linking forgetting to weakening memory traces over time."
+          ],
+          [
+            "Mental imagery",
+            "Associating information with mental images."
+          ]
+        ],
+        "applyEnglish": [
+          "A student understands material but cannot recall it during an exam. Which process is affected?",
+          "Retrieval."
+        ]
+      },
+      {
+        "no": "8a",
+        "title": "الشخصية ونظرية فرويد",
+        "en": "Chapter 8 · Personality",
+        "source": "ملف علم النفس ص 156–172",
+        "tag": "study",
+        "facts": [
+          [
+            "Personality",
+            "نمط مميز ومستقر نسبيًا من التفكير والسلوك والانفعال.",
+            "تعرض المحاضرة نظريات لتفسير بنيتها وتطورها."
+          ],
+          [
+            "Conscious",
+            "ما يكون الفرد واعيًا به في اللحظة الراهنة.",
+            "في النموذج النفسي التحليلي يختلف عن ما قبل الوعي واللاوعي."
+          ],
+          [
+            "Preconscious",
+            "معلومات ليست في بؤرة الوعي ويمكن استحضارها.",
+            "تقع بين الوعي الراهن واللاوعي في النموذج."
+          ],
+          [
+            "Unconscious",
+            "عمليات ودوافع لا يدركها الفرد مباشرة بحسب النظرية.",
+            "جزء محوري في التفسير الفرويدي."
+          ],
+          [
+            "Id",
+            "جانب الدوافع والرغبات في نظرية فرويد.",
+            "يرتبط بمبدأ اللذة."
+          ],
+          [
+            "Ego",
+            "جانب يتعامل مع الواقع والتوازن بين المطالب.",
+            "يرتبط بمبدأ الواقع."
+          ],
+          [
+            "Superego",
+            "جانب المعايير والقيم الأخلاقية في النظرية.",
+            "يختلف عن Id المرتبط بالدوافع."
+          ],
+          [
+            "Psychosexual stages",
+            "مراحل تطور الشخصية وفق النظرية الفرويدية.",
+            "تقدم المحاضرة النظرية تاريخيًا؛ لا تعاملها كحقيقة تجريبية مطلقة."
+          ]
+        ],
+        "apply": [
+          "أي جزء من نموذج فرويد يرتبط بالتعامل مع الواقع؟",
+          "Ego.",
+          "الأنا تتوسط بين مطالب الدوافع والمعايير والواقع."
+        ],
+        "english": [
+          [
+            "Personality",
+            "A distinctive, relatively stable pattern of thinking, behavior and emotion."
+          ],
+          [
+            "Conscious",
+            "What a person is aware of at the present moment."
+          ],
+          [
+            "Preconscious",
+            "Information outside current awareness that can be recalled."
+          ],
+          [
+            "Unconscious",
+            "Processes and motives outside direct awareness in the theory."
+          ],
+          [
+            "Id",
+            "The aspect of drives and desires in Freud's theory."
+          ],
+          [
+            "Ego",
+            "The aspect dealing with reality and balancing demands."
+          ],
+          [
+            "Superego",
+            "The aspect representing moral standards and values."
+          ],
+          [
+            "Psychosexual stages",
+            "Stages of personality development according to Freudian theory."
+          ]
+        ],
+        "applyEnglish": [
+          "Which component of Freud's model deals with reality?",
+          "Ego."
+        ]
+      },
+      {
+        "no": "8b",
+        "title": "آليات الدفاع النفسي",
+        "en": "Chapter 8 · Defense mechanisms",
+        "source": "ملف علم النفس ص 173–193",
+        "tag": "study",
+        "facts": [
+          [
+            "Repression",
+            "إبعاد محتوى مزعج عن الوعي دون قصد واعٍ في النموذج النفسي.",
+            "يختلف عن Suppression الواعي."
+          ],
+          [
+            "Projection",
+            "نسب مشاعر أو دوافع ذاتية غير مقبولة إلى الآخرين.",
+            "مثال تعليمي: ينسب الفرد غضبه إلى شخص آخر."
+          ],
+          [
+            "Displacement",
+            "نقل الانفعال من هدفه الأصلي إلى هدف بديل أقل تهديدًا.",
+            "يختلف عن نسب المشاعر إلى الآخرين."
+          ],
+          [
+            "Rationalization",
+            "تقديم تبرير يبدو منطقيًا للسلوك أو الشعور.",
+            "قد يحجب الدافع الحقيقي بحسب النظرية."
+          ],
+          [
+            "Intellectualization",
+            "التركيز على التجريد أو التفكير لتجنب الانفعال.",
+            "يستخدم المعرفة بدل مواجهة الشعور مباشرة."
+          ],
+          [
+            "Reaction formation",
+            "تحويل دافع غير مقبول إلى سلوك معاكس له.",
+            "يتجاوز مجرد إخفاء الانفعال."
+          ],
+          [
+            "Suppression",
+            "تأجيل التفكير في أمر بقرار واعٍ.",
+            "لا يساوي الكبت غير الواعي."
+          ],
+          [
+            "Dissociation",
+            "فصل بعض الخبرات عن الإحساس المعتاد بالذات أو الوعي بحسب عرض الملف.",
+            "لا يجوز تشخيص شخص من مثال تعليمي واحد."
+          ]
+        ],
+        "apply": [
+          "شخص يؤجل عمدًا التفكير في مشكلة إلى ما بعد الامتحان. ما الآلية الأقرب؟",
+          "Suppression.",
+          "القرار واعٍ، بخلاف Repression في النموذج."
+        ],
+        "english": [
+          [
+            "Repression",
+            "Unconsciously excluding distressing content from awareness in the psychoanalytic model."
+          ],
+          [
+            "Projection",
+            "Attributing unacceptable personal feelings or motives to others."
+          ],
+          [
+            "Displacement",
+            "Redirecting emotion from its original target to a less threatening substitute."
+          ],
+          [
+            "Rationalization",
+            "Providing an apparently logical justification for behavior or feeling."
+          ],
+          [
+            "Intellectualization",
+            "Focusing on abstract thought to avoid emotion."
+          ],
+          [
+            "Reaction formation",
+            "Expressing behavior opposite to an unacceptable impulse."
+          ],
+          [
+            "Suppression",
+            "Consciously postponing thoughts about something."
+          ],
+          [
+            "Dissociation",
+            "Separation of some experiences from ordinary awareness or sense of self as presented in the course."
+          ]
+        ],
+        "applyEnglish": [
+          "A person consciously postpones thinking about a problem until after an exam. Which defense mechanism is this?",
+          "Suppression."
+        ]
+      },
+      {
+        "no": "9",
+        "title": "إريكسون والدافعية وحاجات الإنسان",
+        "en": "Chapter 9 · Psychosocial development",
+        "source": "ملف علم النفس ص 194–212",
+        "tag": "study",
+        "facts": [
+          [
+            "Trust vs Mistrust",
+            "الصراع المبكر بين الثقة وعدم الثقة في نظرية إريكسون.",
+            "ترتبط الثقة بتلبية الحاجات والرعاية."
+          ],
+          [
+            "Autonomy vs Shame and Doubt",
+            "مرحلة الاستقلال مقابل الخجل والشك.",
+            "يبرز السعي إلى التحكم والاستقلال في الطفولة المبكرة."
+          ],
+          [
+            "Initiative vs Guilt",
+            "المبادرة مقابل الشعور بالذنب.",
+            "تتصل بتجربة أدوار وأفعال جديدة."
+          ],
+          [
+            "Industry vs Inferiority",
+            "الإنجاز والكفاءة مقابل الشعور بالنقص.",
+            "يتطور الإحساس بالقدرة من المهمات المدرسية والاجتماعية."
+          ],
+          [
+            "Identity vs Role confusion",
+            "الهوية مقابل اضطراب الدور.",
+            "تظهر في مرحلة البحث عن الذات."
+          ],
+          [
+            "Intimacy vs Isolation",
+            "الألفة مقابل العزلة.",
+            "ترتبط بالعلاقات القريبة في الرشد المبكر."
+          ],
+          [
+            "Generativity vs Stagnation",
+            "العطاء والإنتاجية مقابل الركود.",
+            "يهتم الفرد بالمساهمة والأجيال التالية."
+          ],
+          [
+            "Integrity vs Despair",
+            "تكامل الأنا مقابل اليأس.",
+            "ترتبط بمراجعة الحياة في الشيخوخة."
+          ],
+          [
+            "Motivation",
+            "حالة داخلية تدفع السلوك وتوجهه.",
+            "تتأثر بالحاجات والدوافع والخبرة."
+          ],
+          [
+            "Maslow hierarchy",
+            "هرم يبدأ بالحاجات الفسيولوجية ثم الأمان والانتماء والتقدير وتحقيق الذات.",
+            "تقدم النظرية تدرجًا للحاجات لا قاعدة مطلقة لكل إنسان."
+          ]
+        ],
+        "apply": [
+          "ما المرحلة التي ترتبط بالبحث عن الهوية؟",
+          "Identity vs Role confusion.",
+          "تمثل مرحلة محورية في النمو النفسي الاجتماعي."
+        ],
+        "english": [
+          [
+            "Trust vs Mistrust",
+            "Erikson's early conflict involving confidence in care versus lack of it."
+          ],
+          [
+            "Autonomy vs Shame and Doubt",
+            "The stage involving independence versus embarrassment and uncertainty."
+          ],
+          [
+            "Initiative vs Guilt",
+            "Taking initiative versus experiencing guilt."
+          ],
+          [
+            "Industry vs Inferiority",
+            "Competence and achievement versus feelings of inadequacy."
+          ],
+          [
+            "Identity vs Role confusion",
+            "Establishing a sense of self versus uncertainty about one's role."
+          ],
+          [
+            "Intimacy vs Isolation",
+            "Close relationships versus social isolation."
+          ],
+          [
+            "Generativity vs Stagnation",
+            "Productivity and contribution versus lack of growth."
+          ],
+          [
+            "Integrity vs Despair",
+            "Acceptance of one's life versus despair."
+          ],
+          [
+            "Motivation",
+            "An internal state that drives and directs behavior."
+          ],
+          [
+            "Maslow hierarchy",
+            "A hierarchy progressing from physiological needs to safety, belonging, esteem and self-actualization."
+          ]
+        ],
+        "applyEnglish": [
+          "Which stage is associated with the search for personal identity?",
+          "Identity vs Role confusion."
+        ]
+      },
+      {
+        "no": "10",
+        "title": "الانفعالات والوجدان والمزاج",
+        "en": "Chapter 10 · Emotions",
+        "source": "ملف علم النفس ص 213–225",
+        "tag": "study",
+        "facts": [
+          [
+            "Emotion",
+            "استجابة انفعالية تشمل تغيرات نفسية وجسدية وسلوكية.",
+            "قد تهيئ الجسم للتعامل مع التحديات."
+          ],
+          [
+            "Sympathetic activation",
+            "تنشيط الجهاز الودي أثناء بعض الانفعالات.",
+            "قد يترافق مع تغير النبض والتنفس."
+          ],
+          [
+            "Affect",
+            "التعبير الظاهر عن الحالة الانفعالية.",
+            "يلاحظه الآخر في الوجه والكلام والسلوك."
+          ],
+          [
+            "Appropriate affect",
+            "تعبير انفعالي ملائم للموقف.",
+            "يقارن بالموقف والسياق لا بالتعبير وحده."
+          ],
+          [
+            "Labile affect",
+            "تغير سريع أو مفاجئ في التعبير الانفعالي.",
+            "مصطلح وصفي ضمن تقييم الحالة النفسية."
+          ],
+          [
+            "Mood",
+            "حالة انفعالية داخلية ذاتية أكثر استمرارًا.",
+            "تختلف عن Affect المرصود."
+          ],
+          [
+            "Euthymic",
+            "مزاج ضمن المجال الطبيعي في السياق السريري.",
+            "يقابل أوصافًا للمزاج المرتفع أو المنخفض."
+          ],
+          [
+            "Fear",
+            "انفعال مرتبط بتهديد معروف.",
+            "يميزه الملف عن القلق الذي قد يكون أقل تحديدًا."
+          ]
+        ],
+        "apply": [
+          "أي مفهوم يصف التعبير الخارجي الذي يلاحظه الفاحص؟",
+          "Affect.",
+          "Mood يصف الحالة الذاتية المستمرة نسبيًا."
+        ],
+        "english": [
+          [
+            "Emotion",
+            "An emotional response involving psychological, bodily and behavioral changes."
+          ],
+          [
+            "Sympathetic activation",
+            "Activation of the sympathetic nervous system during certain emotions."
+          ],
+          [
+            "Affect",
+            "Observable expression of an emotional state."
+          ],
+          [
+            "Appropriate affect",
+            "Emotional expression suited to the situation."
+          ],
+          [
+            "Labile affect",
+            "Rapid or sudden changes in emotional expression."
+          ],
+          [
+            "Mood",
+            "A more sustained, subjective internal emotional state."
+          ],
+          [
+            "Euthymic",
+            "A mood within the normal range in a clinical context."
+          ],
+          [
+            "Fear",
+            "An emotion associated with an identified threat."
+          ]
+        ],
+        "applyEnglish": [
+          "Which concept describes observable emotional expression?",
+          "Affect."
+        ]
+      },
+      {
+        "no": "11",
+        "title": "الضغط النفسي والتكيف",
+        "en": "Chapter 11 · Stress & Coping",
+        "source": "ملف علم النفس ص 226–257",
+        "tag": "study",
+        "facts": [
+          [
+            "Stress",
+            "استجابة أو علاقة بين الفرد ومتطلبات يُدركها ضاغطة.",
+            "يختلف تأثيرها بحسب الفرد والظرف والموارد."
+          ],
+          [
+            "Stressor",
+            "عامل يثير الضغط.",
+            "يمكن أن يكون جسديًا أو نفسيًا أو بيئيًا."
+          ],
+          [
+            "Alarm reaction",
+            "الاستجابة الأولية للطوارئ.",
+            "تليها في نموذج التكيف مراحل المقاومة ثم الإنهاك عند استمرار الضغط."
+          ],
+          [
+            "Resistance",
+            "مرحلة استمرار التكيف مع العامل الضاغط.",
+            "يحاول الجسم والفرد المحافظة على الوظيفة."
+          ],
+          [
+            "Exhaustion",
+            "مرحلة استنزاف الموارد في النموذج عند الضغط المستمر.",
+            "ليست نتيجة حتمية لكل ضغط يومي."
+          ],
+          [
+            "Problem-focused coping",
+            "محاولات مباشرة لتغيير المشكلة أو الظروف المسببة للضغط.",
+            "مثل إعادة تنظيم الجدول أو طلب معلومات."
+          ],
+          [
+            "Emotion-focused coping",
+            "محاولات تنظيم الاستجابة الانفعالية للضغط.",
+            "مثل الاسترخاء أو الدعم العاطفي في السياق المناسب."
+          ],
+          [
+            "Stress management",
+            "استراتيجيات لتعديل البيئة أو تحسين التكيف.",
+            "تتضمن المحاضرة التنظيم والدعم والاسترخاء ووسائل أخرى."
+          ]
+        ],
+        "apply": [
+          "طالب يعيد توزيع مهامه لتقليل ضغط الدراسة. ما نوع التكيف؟",
+          "Problem-focused coping.",
+          "يعدل المشكلة نفسها بدل الاقتصار على الاستجابة الانفعالية."
+        ],
+        "english": [
+          [
+            "Stress",
+            "A response or relationship involving demands perceived as stressful."
+          ],
+          [
+            "Stressor",
+            "A factor that triggers stress."
+          ],
+          [
+            "Alarm reaction",
+            "The initial emergency response."
+          ],
+          [
+            "Resistance",
+            "The stage of continued adaptation to the stressor."
+          ],
+          [
+            "Exhaustion",
+            "The stage of resource depletion in the model during prolonged stress."
+          ],
+          [
+            "Problem-focused coping",
+            "Direct efforts to change the problem or stressful circumstances."
+          ],
+          [
+            "Emotion-focused coping",
+            "Efforts to regulate the emotional response to stress."
+          ],
+          [
+            "Stress management",
+            "Strategies to modify the environment or improve adaptation."
+          ]
+        ],
+        "applyEnglish": [
+          "A student reorganizes tasks to reduce study stress. What type of coping is this?",
+          "Problem-focused coping."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quran",
+    "title": "القرآن الكريم (1)",
+    "en": "Quran & Tajweed",
+    "code": "QURN 1101",
+    "date": "2027-01-04",
+    "time": "12:00–13:00",
+    "desc": "التلاوة والتجويد ومعاني جزء تبارك",
+    "icon": "✦",
+    "color": "#24866a",
+    "lessons": [
+      {
+        "no": "t1",
+        "title": "فضل التلاوة وآدابها",
+        "en": "التجويد · الوحدة الأولى",
+        "source": "عرض قرآن كريم (1)، شرائح 2–11؛ مختصر المغني ص 5 وما بعدها",
+        "tag": "mid",
+        "facts": [
+          [
+            "فضل التلاوة",
+            "من قرأ حرفًا من كتاب الله فله حسنة والحسنة بعشر أمثالها، كما في الحديث الوارد في العرض.",
+            "يؤكد الدرس فضل التعلم والعمل بالقرآن."
+          ],
+          [
+            "الماهر بالقرآن",
+            "ورد في الحديث أنه مع السفرة الكرام البررة.",
+            "ومن يتتعتع في القرآن وهو عليه شاق له أجران."
+          ],
+          [
+            "التدبر",
+            "حضور القلب وفهم المعنى أثناء القراءة.",
+            "ليس المقصود سرعة إنهاء القراءة وحدها."
+          ],
+          [
+            "آداب القراءة",
+            "تعظيم القرآن، الطهارة، الترتيل، تحسين الصوت، وحفظ حرمة التلاوة.",
+            "الإنصات وعدم العبث من الآداب الواردة في السلايدات."
+          ],
+          [
+            "ضبط الرواية",
+            "الالتزام بوجه واحد وعدم خلط الطرق والروايات.",
+            "يُتعلم الأداء على يد مقرئ متقن."
+          ]
+        ],
+        "apply": [
+          "هل المشقة في تعلم القراءة تمنع الأجر؟",
+          "لا، ورد أن القارئ الذي يتتعتع فيه وهو عليه شاق له أجران.",
+          "يدل الحديث الوارد في العرض على فضل المجاهدة في التلاوة."
+        ]
+      },
+      {
+        "no": "t2",
+        "title": "الإمام عاصم وراوياه ومقدمات التجويد",
+        "en": "التجويد · مبادئ",
+        "source": "عرض قرآن (1)، شرائح 12–18",
+        "tag": "mid",
+        "facts": [
+          [
+            "عاصم الكوفي",
+            "أبو بكر عاصم بن أبي النجود الأسدي الكوفي.",
+            "أخذ القراءة عن أبي عبد الرحمن السلمي وزر بن حبيش، وتوفي سنة 127 هـ بحسب العرض."
+          ],
+          [
+            "حفص",
+            "حفص بن سليمان الأسدي الكوفي، أحد راويي عاصم.",
+            "توفي سنة 180 هـ كما في العرض."
+          ],
+          [
+            "شعبة",
+            "شعبة بن عياش، الراوي الآخر عن عاصم.",
+            "توفي سنة 193 هـ كما في العرض."
+          ],
+          [
+            "السند المذكور",
+            "حفص عن عاصم عن أبي عبد الرحمن السلمي عن علي بن أبي طالب عن النبي ﷺ عن الله عز وجل.",
+            "تُضبط السلسلة بالترتيب كما وردت في السلايدات."
+          ],
+          [
+            "التجويد لغة",
+            "التحسين.",
+            "واصطلاحًا إعطاء الحروف مخارجها وحقوقها ومستحقاتها من الصفات."
+          ],
+          [
+            "التجويد العلمي",
+            "معرفة القواعد النظرية.",
+            "حكمه فرض كفاية بحسب المقرر."
+          ],
+          [
+            "التجويد العملي",
+            "تطبيق الأحكام عند التلاوة.",
+            "حكمه فرض عين بحسب عرض المقرر."
+          ]
+        ],
+        "apply": [
+          "من الراويان المذكوران للإمام عاصم؟",
+          "حفص وشعبة.",
+          "هما راويان عن عاصم في المادة المقررة."
+        ]
+      },
+      {
+        "no": "t3",
+        "title": "اللحن ومراتب القراءة",
+        "en": "التجويد · الأداء",
+        "source": "عرض قرآن (1)، شرائح 19–25",
+        "tag": "mid",
+        "facts": [
+          [
+            "اللحن الجلي",
+            "خطأ ظاهر يخل بمبنى الكلمة أو عرف القراءة سواء أخل بالمعنى أم لا.",
+            "قد يقع في حرف أو حركة؛ يبين العرض حكم تعمده وحالات العذر."
+          ],
+          [
+            "اللحن الخفي",
+            "خطأ في عرف الأداء دون إخلال بمبنى الكلمة.",
+            "يعرفه المتخصصون في القراءة غالبًا."
+          ],
+          [
+            "التحقيق",
+            "قراءة بتأن وطمأنينة مع مراعاة الأحكام.",
+            "أبطأ المراتب ويؤخذ به في التعليم."
+          ],
+          [
+            "الحدر",
+            "قراءة بسرعة مع مراعاة التجويد.",
+            "السرعة لا تسوغ إسقاط الحروف أو الغنة."
+          ],
+          [
+            "التدوير",
+            "مرتبة متوسطة بين التحقيق والحدر.",
+            "لا يزول وجوب مراعاة الأحكام باختلاف المرتبة."
+          ]
+        ],
+        "apply": [
+          "ما المرتبة الأبطأ المناسبة للتعليم؟",
+          "التحقيق.",
+          "التدوير وسط، والحدر أسرع مع مراعاة الأحكام."
+        ]
+      },
+      {
+        "no": "t4",
+        "title": "الاستعاذة والبسملة",
+        "en": "التجويد · الابتداء والوصل",
+        "source": "عرض قرآن (1)، شرائح 26–36",
+        "tag": "mid",
+        "facts": [
+          [
+            "الاستعاذة",
+            "الالتجاء والاعتصام بالله من الشيطان.",
+            "الصيغة المختارة: أعوذ بالله من الشيطان الرجيم."
+          ],
+          [
+            "حكم الاستعاذة",
+            "ذكر العرض خلافًا بين الوجوب والاستحباب، والجمهور على الاستحباب.",
+            "فرق بين الحكم ومواضع الجهر والإخفاء."
+          ],
+          [
+            "البسملة",
+            "بسم الله الرحمن الرحيم.",
+            "يبدأ بها أوائل السور سوى التوبة بحسب العرض."
+          ],
+          [
+            "أوجه الابتداء",
+            "قطع الجميع أو وصل الجميع أو قطع الاستعاذة ووصل البسملة بأول السورة أو وصل الاستعاذة بالبسملة ثم القطع.",
+            "هذه أوجه الابتداء بالسور التي تبدأ بالبسملة."
+          ],
+          [
+            "بين سورتين",
+            "ثلاثة أوجه جائزة في الحالة المعتادة: قطع الجميع، وصل الجميع، قطع آخر الأولى ووصل البسملة بأول التالية.",
+            "لا يوصل آخر السورة بالبسملة ثم يقف عليها في هذه الحالة؛ كي لا توهم أنها من السورة السابقة."
+          ],
+          [
+            "سورة التوبة",
+            "لا بسملة في أولها.",
+            "تفاصيل الانتقال من الأنفال إلى التوبة وأوجه القراءة تُراجع مع المقرئ."
+          ]
+        ],
+        "apply": [
+          "ما السورة المستثناة من البسملة في بدايتها؟",
+          "التوبة.",
+          "هذا الاستثناء مذكور صراحةً في العرض."
+        ]
+      },
+      {
+        "no": "t5",
+        "title": "أحكام النون الساكنة والتنوين",
+        "en": "التجويد · الأحكام",
+        "source": "عرض قرآن (1)، شرائح 37–48",
+        "tag": "mid",
+        "facts": [
+          [
+            "النون الساكنة",
+            "نون خالية من الحركة ثابتة في الوصل والوقف.",
+            "توجد في الاسم والفعل والحرف."
+          ],
+          [
+            "التنوين",
+            "نون ساكنة زائدة تلحق آخر الاسم لفظًا عند الوصل لا خطًا.",
+            "تختلف عن النون الأصلية في الكتابة والوقف."
+          ],
+          [
+            "الإظهار الحلقي",
+            "إخراج النون أو التنوين بوضوح عند ء هـ ع ح غ خ.",
+            "مثال: منْ آمن؛ لا إدغام بين الحرفين."
+          ],
+          [
+            "الإدغام بغنة",
+            "إدغام النون الساكنة أو التنوين في ي ن م و عند تحقق شروطه.",
+            "الغنة مقدار حركتين في الأداء المعني."
+          ],
+          [
+            "الإدغام بغير غنة",
+            "إدغام النون الساكنة أو التنوين في ل أو ر.",
+            "مثال: منْ ربهم."
+          ],
+          [
+            "الإقلاب",
+            "تحويل النون أو التنوين إلى ميم مخفاة بغنة قبل الباء.",
+            "مثال: منْ بعد."
+          ],
+          [
+            "الإخفاء الحقيقي",
+            "النطق بين الإظهار والإدغام مع الغنة عند بقية الحروف الخمسة عشر.",
+            "حروفه: ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ."
+          ],
+          [
+            "الإظهار المطلق",
+            "إظهار النون عند اجتماعها بحرف إدغام في كلمة مثل دنيا وبنيان.",
+            "لا ينطبق إدغام كلمتين على هذه الأمثلة."
+          ]
+        ],
+        "apply": [
+          "ما حكم النون في «منْ بعد»؟",
+          "إقلاب.",
+          "الحرف التالي باء، فتقلب النون ميمًا مخفاة بغنة."
+        ]
+      },
+      {
+        "no": "t6",
+        "title": "الميم الساكنة والنون والميم المشددتان",
+        "en": "التجويد · أحكام إضافية",
+        "source": "عرض قرآن (1)، شرائح 49–56؛ فهرس المستوى الأول في مختصر المغني ص 4",
+        "tag": "study",
+        "facts": [
+          [
+            "الميم الساكنة",
+            "ميم خالية من الحركة ثابتة السكون وصلًا ووقفًا.",
+            "تتغير طريقة أدائها بحسب الحرف التالي."
+          ],
+          [
+            "الإدغام الشفوي",
+            "إدغام ميم ساكنة في ميم متحركة مع غنة.",
+            "مثال: لهمْ ما يشاءون."
+          ],
+          [
+            "الإخفاء الشفوي",
+            "إخفاء الميم الساكنة عند الباء مع غنة.",
+            "مثال: ربهمْ بالغيب."
+          ],
+          [
+            "الإظهار الشفوي",
+            "إظهار الميم الساكنة قبل بقية الحروف عدا الميم والباء.",
+            "ينبغي وضوحها خاصة قبل الواو والفاء."
+          ],
+          [
+            "الغنة",
+            "صوت يخرج من الخيشوم ويتعلق بالنون والميم.",
+            "تكون واضحة بمقدار حركتين في النون والميم المشددتين."
+          ]
+        ],
+        "apply": [
+          "ما حكم الميم في «لهمْ ما يشاءون»؟",
+          "إدغام شفوي بغنة.",
+          "الميم الساكنة قبل الميم المتحركة."
+        ]
+      },
+      {
+        "no": "s67",
+        "title": "سورة الملك · معاني الكلمات",
+        "en": "Surah Al-Mulk",
+        "source": "معاني كلمات تبارك ص 1–2",
+        "tag": "mid",
+        "facts": [
+          [
+            "طباقًا",
+            "بعضها فوق بعض.",
+            "الآية 3؛ وصف السماوات."
+          ],
+          [
+            "تفاوت",
+            "اختلاف أو عدم تناسب.",
+            "الآية 3."
+          ],
+          [
+            "فطور",
+            "شقوق أو خلل.",
+            "الآية 3."
+          ],
+          [
+            "خاسئًا",
+            "صاغرًا عاجزًا عن العثور على خلل.",
+            "الآية 4."
+          ],
+          [
+            "حسير",
+            "كليل من كثرة المراجعة.",
+            "الآية 4."
+          ],
+          [
+            "مناكبها",
+            "جوانب الأرض أو طرقها.",
+            "الآية 15."
+          ],
+          [
+            "تمور",
+            "تضطرب وترتج.",
+            "الآية 16."
+          ],
+          [
+            "غورًا",
+            "غائرًا في الأرض لا ينال.",
+            "الآية 30."
+          ],
+          [
+            "معين",
+            "ماء ظاهر أو جارٍ يسهل تناوله.",
+            "الآية 30."
+          ]
+        ],
+        "apply": [
+          "ما معنى «فطور»؟",
+          "شقوق أو خلل.",
+          "ترد في سياق النظر إلى خلق السماوات."
+        ]
+      },
+      {
+        "no": "s68",
+        "title": "سورة القلم · معاني الكلمات",
+        "en": "Surah Al-Qalam",
+        "source": "معاني كلمات تبارك ص 2–4",
+        "tag": "mid",
+        "facts": [
+          [
+            "غير ممنون",
+            "غير مقطوع.",
+            "الآية 3."
+          ],
+          [
+            "هماز",
+            "كثير العيب أو الاغتياب.",
+            "الآية 11."
+          ],
+          [
+            "زنيم",
+            "ملصق بقومه أو شرير وفق المعاني الواردة.",
+            "الآية 13."
+          ],
+          [
+            "ليصرمنها",
+            "ليقطعن ثمارها.",
+            "الآية 17."
+          ],
+          [
+            "كالصريم",
+            "كالليل الأسود أو البستان المقطوع الثمر.",
+            "الآية 20."
+          ],
+          [
+            "يتخافتون",
+            "يتسارون في الحديث.",
+            "الآية 23."
+          ],
+          [
+            "أوسطهم",
+            "أحسنهم رأيًا وأرجحهم عقلًا.",
+            "الآية 28."
+          ],
+          [
+            "زعيم",
+            "كفيل أو ضامن.",
+            "الآية 40."
+          ]
+        ],
+        "apply": [
+          "ما معنى «ليصرمنها»؟",
+          "ليقطعن ثمارها.",
+          "المعنى مرتبط بقصة أصحاب الجنة."
+        ]
+      },
+      {
+        "no": "s69",
+        "title": "سورة الحاقة · معاني الكلمات",
+        "en": "Surah Al-Haqqah",
+        "source": "معاني كلمات تبارك ص 4–5",
+        "tag": "mid",
+        "facts": [
+          [
+            "الحاقة",
+            "الساعة التي يتحقق فيها ما أنكره المكذبون.",
+            "الآيات 1–3."
+          ],
+          [
+            "صرصر",
+            "ريح شديدة البرد أو الصوت.",
+            "الآية 6."
+          ],
+          [
+            "عاتية",
+            "شديدة العصف.",
+            "الآية 6."
+          ],
+          [
+            "سخرها عليهم",
+            "سلطها عليهم.",
+            "الآية 7."
+          ],
+          [
+            "واهية",
+            "ضعيفة متداعية بعد الإحكام.",
+            "الآية 16."
+          ],
+          [
+            "أرجائها",
+            "جوانبها وأطرافها.",
+            "الآية 17."
+          ],
+          [
+            "قطوفها دانية",
+            "ثمارها قريبة التناول.",
+            "الآية 23."
+          ],
+          [
+            "لا يحض",
+            "لا يحث ولا يحرض.",
+            "الآية 34."
+          ]
+        ],
+        "apply": [
+          "ما معنى «دانية» في «قطوفها دانية»؟",
+          "قريبة التناول.",
+          "المعنى يتعلق بثمار الجنة."
+        ]
+      },
+      {
+        "no": "s70",
+        "title": "سورة المعارج · معاني الكلمات",
+        "en": "Surah Al-Maarij",
+        "source": "معاني كلمات تبارك ص 5–7",
+        "tag": "mid",
+        "facts": [
+          [
+            "المعارج",
+            "مصاعد السماوات التي تصعد فيها الملائكة.",
+            "الآية 3."
+          ],
+          [
+            "تعرج",
+            "تصعد.",
+            "الآية 4."
+          ],
+          [
+            "صبرًا جميلًا",
+            "صبرًا لا شكوى فيه لغير الله.",
+            "الآية 5."
+          ],
+          [
+            "المهل",
+            "كالمعدن المذاب أو دردي الزيت.",
+            "الآية 8."
+          ],
+          [
+            "العهن",
+            "الصوف المصبوغ.",
+            "الآية 9."
+          ],
+          [
+            "هلوعًا",
+            "كثير الجزع شديد الحرص.",
+            "الآية 19."
+          ],
+          [
+            "جزوعًا",
+            "كثير الجزع والأسى.",
+            "الآية 20."
+          ],
+          [
+            "منوعًا",
+            "كثير المنع والإمساك.",
+            "الآية 21."
+          ]
+        ],
+        "apply": [
+          "ما معنى «العهن»؟",
+          "الصوف المصبوغ.",
+          "تشبيه الجبال به في السورة."
+        ]
+      },
+      {
+        "no": "s71",
+        "title": "سورة نوح · معاني الكلمات",
+        "en": "Surah Nuh",
+        "source": "معاني كلمات تبارك ص 7–8",
+        "tag": "mid",
+        "facts": [
+          [
+            "فرارًا",
+            "تباعدًا ونفورًا من الإيمان.",
+            "الآية 6."
+          ],
+          [
+            "استغشوا ثيابهم",
+            "بالغوا في التغطية بها.",
+            "الآية 7."
+          ],
+          [
+            "أصروا",
+            "تمادوا في الكفر.",
+            "الآية 7."
+          ],
+          [
+            "مدرارًا",
+            "غزيرًا متتابعًا.",
+            "الآية 11."
+          ],
+          [
+            "وقارًا",
+            "عظمة لله تعالى وفق شرح الملف.",
+            "الآية 13."
+          ],
+          [
+            "أطوارًا",
+            "حالات مختلفة متدرجة.",
+            "الآية 14."
+          ],
+          [
+            "بساطًا",
+            "فراشًا مبسوطًا للاستقرار عليه.",
+            "الآية 19."
+          ]
+        ],
+        "apply": [
+          "ما معنى «مدرارًا»؟",
+          "غزيرًا متتابعًا.",
+          "يصف إرسال المطر."
+        ]
+      },
+      {
+        "no": "s72",
+        "title": "سورة الجن · معاني الكلمات",
+        "en": "Surah Al-Jinn",
+        "source": "معاني كلمات تبارك ص 8–9",
+        "tag": "study",
+        "facts": [
+          [
+            "الرشد",
+            "الحق والصواب أو التوحيد والإيمان.",
+            "الآية 2."
+          ],
+          [
+            "جد ربنا",
+            "جلاله أو سلطانه أو غناه.",
+            "الآية 3."
+          ],
+          [
+            "شططًا",
+            "قولًا مفرطًا في الكذب والضلال.",
+            "الآية 4."
+          ],
+          [
+            "يعوذون",
+            "يستعيذون ويتحصنون.",
+            "الآية 6."
+          ],
+          [
+            "طرائق قددًا",
+            "مذاهب وطرق مختلفة.",
+            "الآية 11."
+          ],
+          [
+            "بخسًا",
+            "نقصًا من ثوابه.",
+            "الآية 13."
+          ],
+          [
+            "أمدًا",
+            "زمنًا بعيدًا.",
+            "الآية 25."
+          ]
+        ],
+        "apply": [
+          "ما معنى «شططًا»؟",
+          "إفراطًا في الكذب والضلال.",
+          "المعنى يوضح تجاوز الحق."
+        ]
+      },
+      {
+        "no": "s73",
+        "title": "سورة المزمل · معاني الكلمات",
+        "en": "Surah Al-Muzzammil",
+        "source": "معاني كلمات تبارك ص 9–10",
+        "tag": "study",
+        "facts": [
+          [
+            "المزمل",
+            "المتلفف بثيابه.",
+            "الآية 1."
+          ],
+          [
+            "رتل القرآن",
+            "اقرأه بتمهل وتبيين للحروف.",
+            "الآية 4."
+          ],
+          [
+            "ناشئة الليل",
+            "العبادة التي تنشأ في الليل.",
+            "الآية 6."
+          ],
+          [
+            "سبحًا طويلًا",
+            "تصرفًا وتقلبًا في المهمات.",
+            "الآية 7."
+          ],
+          [
+            "تبتل إليه",
+            "انقطع إلى عبادته.",
+            "الآية 8."
+          ],
+          [
+            "أنكالًا",
+            "قيودًا شديدة ثقيلة.",
+            "الآية 12."
+          ],
+          [
+            "ذا غصة",
+            "طعامًا ينشب في الحلق فلا يساغ.",
+            "الآية 13."
+          ]
+        ],
+        "apply": [
+          "ما معنى «المزمل»؟",
+          "المتلفف بثيابه.",
+          "الخطاب في أول السورة للنبي ﷺ."
+        ]
+      },
+      {
+        "no": "s74",
+        "title": "سورة المدثر · معاني الكلمات",
+        "en": "Surah Al-Muddaththir",
+        "source": "معاني كلمات تبارك ص 10–11",
+        "tag": "study",
+        "facts": [
+          [
+            "الرجز فاهجر",
+            "اهجر المآثم الموجبة للعذاب.",
+            "الآية 5، وفق تفسير الملف."
+          ],
+          [
+            "النقر في الناقور",
+            "النفخ في الصور للبعث والنشور.",
+            "الآية 8."
+          ],
+          [
+            "مالًا ممدودًا",
+            "مالًا كثيرًا دائمًا.",
+            "الآية 12."
+          ],
+          [
+            "بنين شهودًا",
+            "حاضرين معه.",
+            "الآية 13."
+          ],
+          [
+            "عنيدًا",
+            "جاحدًا معاندًا للحق.",
+            "الآية 16."
+          ],
+          [
+            "عبس",
+            "قطب وجهه.",
+            "الآية 22."
+          ],
+          [
+            "بسر",
+            "اشتد عبوس وجهه.",
+            "الآية 22."
+          ],
+          [
+            "سقر",
+            "جهنم.",
+            "الآية 26."
+          ]
+        ],
+        "apply": [
+          "ما معنى «عبس»؟",
+          "قطب وجهه.",
+          "يفرق الملف بين العبوس واشتداده في «بسر»."
+        ]
+      },
+      {
+        "no": "s75",
+        "title": "سورة القيامة · معاني الكلمات",
+        "en": "Surah Al-Qiyamah",
+        "source": "معاني كلمات تبارك ص 11–12",
+        "tag": "study",
+        "facts": [
+          [
+            "النفس اللوامة",
+            "كثيرة اللوم والندم على ما فات.",
+            "الآية 2."
+          ],
+          [
+            "بنانَه",
+            "أطراف أصابعه.",
+            "الآية 4."
+          ],
+          [
+            "برق البصر",
+            "دهش وتحير فزعًا.",
+            "الآية 7."
+          ],
+          [
+            "خسف القمر",
+            "ذهب ضوؤه.",
+            "الآية 8."
+          ],
+          [
+            "المفر",
+            "المهرب من الهول أو العذاب.",
+            "الآية 10."
+          ],
+          [
+            "لا وزر",
+            "لا ملجأ أو منجى.",
+            "الآية 11."
+          ],
+          [
+            "سدى",
+            "مهملًا دون تكليف أو جزاء.",
+            "الآية 36."
+          ]
+        ],
+        "apply": [
+          "ما معنى «لا وزر»؟",
+          "لا ملجأ ولا منجى.",
+          "المعنى يبين عدم وجود مهرب من الحساب."
+        ]
+      },
+      {
+        "no": "s76",
+        "title": "سورة الإنسان · معاني الكلمات",
+        "en": "Surah Al-Insan",
+        "source": "معاني كلمات تبارك ص 12–13",
+        "tag": "study",
+        "facts": [
+          [
+            "أمشاج",
+            "أخلاط ممتزجة.",
+            "الآية 2."
+          ],
+          [
+            "نبتليه",
+            "نختبره بالتكاليف.",
+            "الآية 2."
+          ],
+          [
+            "مستطيرًا",
+            "منتشرًا فاشيًا.",
+            "الآية 7."
+          ],
+          [
+            "عبوسًا",
+            "يومًا تكلح فيه الوجوه من الهول.",
+            "الآية 10."
+          ],
+          [
+            "سلسبيلًا",
+            "شراب سلس الانسياغ.",
+            "الآية 18."
+          ],
+          [
+            "سندس",
+            "ديباج رقيق.",
+            "الآية 21."
+          ],
+          [
+            "إستبرق",
+            "ديباج غليظ.",
+            "الآية 21."
+          ],
+          [
+            "بكرة وأصيلًا",
+            "أول النهار وآخره.",
+            "الآية 25."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين سندس وإستبرق؟",
+          "السندس ديباج رقيق، والإستبرق ديباج غليظ.",
+          "معنيان متقابلان وردا في شرح الملف."
+        ]
+      },
+      {
+        "no": "s77",
+        "title": "سورة المرسلات · معاني الكلمات",
+        "en": "Surah Al-Mursalat",
+        "source": "معاني كلمات تبارك ص 13–14",
+        "tag": "study",
+        "facts": [
+          [
+            "عصفًا",
+            "شدة هبوب الرياح.",
+            "الآية 2."
+          ],
+          [
+            "كفاتًا",
+            "وعاء يضم الأحياء والأموات.",
+            "الآيات 25–26."
+          ],
+          [
+            "رواسي شامخات",
+            "جبال ثابتة مرتفعة.",
+            "الآية 27."
+          ],
+          [
+            "ماء فراتًا",
+            "ماء عذبًا حلوًا.",
+            "الآية 27."
+          ],
+          [
+            "ثلاث شعب",
+            "ثلاث فرق من الظل المذكور.",
+            "الآية 30."
+          ],
+          [
+            "شرر",
+            "ما يتطاير من النار.",
+            "الآية 32."
+          ],
+          [
+            "القصر",
+            "البناء المشيد في العظم والارتفاع.",
+            "الآية 32."
+          ]
+        ],
+        "apply": [
+          "ما معنى «ماءً فراتًا»؟",
+          "ماءً عذبًا حلوًا.",
+          "يأتي اللفظ مع ذكر نعم الأرض."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fiqh",
+    "title": "دراسات في الفقه",
+    "en": "Islamic Jurisprudence",
+    "code": "SHAR 1202",
+    "date": "2027-01-11",
+    "time": "10:30–11:30",
+    "desc": "العبادات والمعاملات وفق الفقه المنهجي الشافعي",
+    "icon": "▤",
+    "color": "#ac7a29",
+    "lessons": [
+      {
+        "no": "1",
+        "title": "مدخل إلى الفقه ومصادره",
+        "en": "الفقه المنهجي · الجزء الأول",
+        "source": "الطهارة والصلاة، ص 7–26",
+        "tag": "mid",
+        "facts": [
+          [
+            "الفقه",
+            "معرفة الأحكام الشرعية العملية المستنبطة من أدلتها التفصيلية.",
+            "يميزه مجال الأحكام العملية عن مباحث العقيدة."
+          ],
+          [
+            "القرآن الكريم",
+            "أصل من أصول الاستدلال الشرعي.",
+            "يتناول الكتاب مصادر الفقه وارتباطها بالتطبيق."
+          ],
+          [
+            "السنة",
+            "ما ورد عن النبي ﷺ من قول أو فعل أو تقرير في هذا السياق.",
+            "تبين الأحكام وتفصلها."
+          ],
+          [
+            "الإجماع",
+            "اتفاق المجتهدين على حكم شرعي وفق تعريف الأصوليين.",
+            "من مصادر الاستدلال المذكورة في الكتاب."
+          ],
+          [
+            "القياس",
+            "إلحاق فرع بأصل في حكم لعلة جامعة.",
+            "يقوم على تحقق العلة وليس التشابه العشوائي."
+          ],
+          [
+            "رفع الحرج",
+            "مراعاة الشريعة اليسر عند تحقق أسباب الرخصة.",
+            "يشرح المدخل شمول الفقه وحاجة الناس إليه."
+          ]
+        ],
+        "apply": [
+          "ما المصادر الأربعة التي يناقشها المدخل؟",
+          "القرآن والسنة والإجماع والقياس.",
+          "هي عناوين المصادر الواردة في فهرس الجزء الأول."
+        ]
+      },
+      {
+        "no": "2",
+        "title": "الطهارة والمياه والنجاسات",
+        "en": "الفقه المنهجي · الطهارة",
+        "source": "الطهارة والصلاة، ص 27–43",
+        "tag": "mid",
+        "facts": [
+          [
+            "الطهارة",
+            "رفع الحدث وإزالة النجس وما في معناهما بحسب الاصطلاح الفقهي.",
+            "ليست مجرد النظافة الحسية؛ لها أحكام شرعية."
+          ],
+          [
+            "الماء الطهور",
+            "ماء طاهر في نفسه يصلح للتطهير وفق شروطه.",
+            "الأصل استعمال الماء المطلق في رفع الحدث."
+          ],
+          [
+            "الماء الطاهر غير المطهر",
+            "ماء طاهر في نفسه لا يستعمل في رفع الحدث في الحالات المبينة بالكتاب.",
+            "ينبغي التفريق بين وصف طهارة الماء وصلاحيته للتطهير."
+          ],
+          [
+            "النجاسة العينية",
+            "نجاسة ذات جرم أو أوصاف يمكن إدراكها.",
+            "تزال عينها وما يعتبر من آثارها."
+          ],
+          [
+            "النجاسة الحكمية",
+            "نجاسة لا يظهر لها وصف محسوس مع العلم بوجودها.",
+            "تطهر بالماء وفق كيفية التطهير المبينة في المقرر."
+          ],
+          [
+            "النجاسة المغلظة",
+            "نجاسة الكلب والخنزير وما تولد منهما في المذهب الشافعي.",
+            "لها كيفية غسل مخصوصة؛ تُراجع تفاصيلها في باب التطهير."
+          ]
+        ],
+        "apply": [
+          "هل كل ماء طاهر يصلح لرفع الحدث؟",
+          "لا.",
+          "يميز الكتاب بين الطاهر المطهر والطاهر غير المطهر."
+        ]
+      },
+      {
+        "no": "3",
+        "title": "الاستنجاء والوضوء والمسح",
+        "en": "الفقه المنهجي · رفع الحدث",
+        "source": "الطهارة والصلاة، ص 45–70",
+        "tag": "mid",
+        "facts": [
+          [
+            "الاستنجاء",
+            "إزالة الخارج النجس من السبيلين.",
+            "يتناول الكتاب ما يصح الاستنجاء به وآداب قضاء الحاجة."
+          ],
+          [
+            "الوضوء",
+            "طهارة مخصوصة لأعضاء معينة.",
+            "من فرائضه النية وغسل الوجه واليدين ومسح بعض الرأس وغسل الرجلين والترتيب وفق المذهب."
+          ],
+          [
+            "الترتيب",
+            "الإتيان بأفعال الوضوء المفروضة بالترتيب المذكور.",
+            "ليس جميع ما يذكر من سنن الوضوء من الفرائض."
+          ],
+          [
+            "نواقض الوضوء",
+            "أمور تزول بها طهارة الوضوء.",
+            "يناقش الكتاب الخارج من السبيلين وزوال العقل وغيرها مع تفصيل الحالات."
+          ],
+          [
+            "المسح على الخفين",
+            "رخصة بديلة عن غسل القدمين عند تحقق شروطها.",
+            "لها مدة وكيفية وشروط ومبطلات في المذهب."
+          ],
+          [
+            "الجبيرة",
+            "ما يوضع على موضع إصابة للعلاج.",
+            "يتناول المقرر أحكام المسح عليها والعصائب عند تعذر غسل الموضع."
+          ]
+        ],
+        "apply": [
+          "هل المسح على الخفين دون شروط يجزئ دائمًا؟",
+          "لا.",
+          "الرخصة مقيدة بالشروط والمدة المذكورة في الكتاب."
+        ]
+      },
+      {
+        "no": "4",
+        "title": "الغسل والحيض والنفاس والتيمم",
+        "en": "الفقه المنهجي · الطهارة",
+        "source": "الطهارة والصلاة، ص 71–97",
+        "tag": "study",
+        "facts": [
+          [
+            "الغسل",
+            "تعميم البدن بالماء على الوجه المعتبر شرعًا.",
+            "يميز الكتاب الغسل المفروض والمندوب، وأسبابه وكيفيته."
+          ],
+          [
+            "الجنابة",
+            "من أسباب الغسل الواجب في الحالات الشرعية المبينة.",
+            "يناقش الكتاب ما يحرم على الجنب قبل رفع الحدث."
+          ],
+          [
+            "الحيض",
+            "دم طبيعي له أحكام ومدد خاصة في المذهب.",
+            "ينبغي تمييزه عن الاستحاضة ودراسة شروط كل منهما من النص."
+          ],
+          [
+            "النفاس",
+            "دم يرتبط بالولادة وفق أحكام الباب.",
+            "له أحكام خاصة ومدة يناقشها الكتاب."
+          ],
+          [
+            "التيمم",
+            "طهارة بدلية بالتراب الطهور عند توفر سببها وشروطها.",
+            "يتناول الكتاب فقد الماء أو تعذر استعماله، وأركان التيمم ومبطلاته."
+          ],
+          [
+            "النية",
+            "قصد العبادة أو استباحة ما يتوقف على الطهارة وفق الصيغة الفقهية.",
+            "تختلف تفاصيل نية التيمم عن نية الوضوء والغسل."
+          ]
+        ],
+        "apply": [
+          "ما الفرق الأساسي بين الغسل والوضوء؟",
+          "الغسل يعم البدن، والوضوء يختص بأعضاء معينة.",
+          "لكل منهما أسباب وفرائض وكيفية خاصة."
+        ]
+      },
+      {
+        "no": "5",
+        "title": "الصلاة وأوقاتها وشروط صحتها",
+        "en": "الفقه المنهجي · الصلاة",
+        "source": "الطهارة والصلاة، ص 98–128",
+        "tag": "study",
+        "facts": [
+          [
+            "الصلاة",
+            "عبادة ذات أقوال وأفعال مخصوصة تفتتح بالتكبير وتختتم بالتسليم.",
+            "يعرض الكتاب مشروعيتها والصلوات المكتوبة ومكانتها."
+          ],
+          [
+            "الأذان",
+            "إعلام بدخول وقت الصلاة بألفاظ مخصوصة.",
+            "الإقامة إعلام بالقيام إليها بألفاظ مخصوصة؛ لهما أحكام وسنن."
+          ],
+          [
+            "دخول الوقت",
+            "من شروط صحة الصلاة المؤقتة.",
+            "يناقش الكتاب أوقات الصلوات المكتوبة والأوقات المكروهة."
+          ],
+          [
+            "الطهارة",
+            "طهارة من الحدث والنجاسة بحسب الشروط.",
+            "تعتبر في البدن والثوب والمكان وفق التفصيل."
+          ],
+          [
+            "ستر العورة",
+            "شرط للصلاة بحسب الحدود المقررة.",
+            "يراجع الطالب تفصيل الحدود والأحوال في ص 124–126."
+          ],
+          [
+            "استقبال القبلة",
+            "التوجه للقبلة عند القدرة وفق أحكام الباب.",
+            "توجد حالات خاصة يعرضها الفقهاء."
+          ]
+        ],
+        "apply": [
+          "هل الركن والشرط شيئان متماثلان؟",
+          "لا، الشرط خارج ماهية الصلاة والركن جزء منها.",
+          "كلاهما معتبر للصحة، مع اختلاف موضعهما في العبادة."
+        ]
+      },
+      {
+        "no": "6",
+        "title": "أركان الصلاة وسننها ومبطلاتها",
+        "en": "الفقه المنهجي · هيئة الصلاة",
+        "source": "الطهارة والصلاة، ص 128–175",
+        "tag": "study",
+        "facts": [
+          [
+            "تكبيرة الإحرام",
+            "افتتاح الصلاة بالتكبير.",
+            "من الأركان المذكورة في الكتاب."
+          ],
+          [
+            "القيام",
+            "ركن في الصلاة المكتوبة للقادر عليه.",
+            "تراعى أحوال العجز وفق أحكام الكتاب."
+          ],
+          [
+            "الفاتحة",
+            "قراءة الفاتحة من أركان الصلاة في المذهب الشافعي.",
+            "تراجع شروط قراءتها في النص المقرر."
+          ],
+          [
+            "الركوع والاعتدال",
+            "الانحناء المعتبر ثم العودة للاعتدال.",
+            "تراعى الطمأنينة في الأفعال."
+          ],
+          [
+            "السجود",
+            "سجدتان في كل ركعة مع الجلوس بينهما.",
+            "تميز الأركان عن الهيئات المسنونة."
+          ],
+          [
+            "التشهد الأخير والتسليم",
+            "من أركان خاتمة الصلاة وفق تفصيل المذهب.",
+            "الترتيب بين الأركان معتبر."
+          ],
+          [
+            "سجود السهو",
+            "سجود يتعلق بأسباب السهو الواردة في الباب.",
+            "لا يجبر كل ركن متروك تلقائيًا؛ تراجع أحكامه وشروطه."
+          ]
+        ],
+        "apply": [
+          "هل ترك ركن من أركان الصلاة مثل ترك هيئة مسنونة؟",
+          "لا.",
+          "الركن لازم للصحة، والسنن لها أحكام أخرى؛ راجع باب السهو عند وقوعه."
+        ]
+      },
+      {
+        "no": "7",
+        "title": "الجماعة والسفر والجمعة",
+        "en": "الفقه المنهجي · صلوات خاصة",
+        "source": "الطهارة والصلاة، ص 176–211",
+        "tag": "study",
+        "facts": [
+          [
+            "صلاة الجماعة",
+            "ائتمام المصلين بإمام.",
+            "يعرض الباب مشروعيتها وشروط الاقتداء والأعذار المبيحة للتخلف."
+          ],
+          [
+            "القصر",
+            "أداء الصلاة الرباعية ركعتين عند تحقق شروط السفر.",
+            "لا يشمل صلاة الفجر أو المغرب."
+          ],
+          [
+            "الجمع",
+            "أداء صلاتين في وقت إحداهما بشروطه.",
+            "جمع تقديم أو تأخير، ويختلف عن القصر."
+          ],
+          [
+            "صلاة الخوف",
+            "كيفيات للصلاة عند ظروف الخوف المعتبرة.",
+            "تراعى المحافظة على الصلاة حسب الاستطاعة والتفصيل الفقهي."
+          ],
+          [
+            "صلاة الجمعة",
+            "صلاة لها شروط وجوب وصحة وفرائض مخصوصة.",
+            "يراجع بابها بما فيه الخطبتان."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين القصر والجمع؟",
+          "القصر تقليل عدد ركعات الرباعية، والجمع ضم وقت صلاتين وفق شروطه.",
+          "قد يقع أحدهما دون الآخر وفق الأحكام."
+        ]
+      },
+      {
+        "no": "8",
+        "title": "النوافل والعيدان والصلوات الخاصة",
+        "en": "الفقه المنهجي · التطوع",
+        "source": "الطهارة والصلاة، ص 212–246",
+        "tag": "study",
+        "facts": [
+          [
+            "السنن الرواتب",
+            "نوافل مرتبطة بالصلوات المفروضة.",
+            "يميز الكتاب المؤكد وغير المؤكد."
+          ],
+          [
+            "صلاة العيد",
+            "صلاة ذات كيفية وتكبيرات مخصوصة.",
+            "يتناول الكتاب وقتها وخطبتها وآدابها."
+          ],
+          [
+            "زكاة الفطر",
+            "صدقة واجبة بشروطها مرتبطة بنهاية رمضان.",
+            "يعرض الباب وقت إخراجها وقدرها ومن تجب عليه."
+          ],
+          [
+            "الأضحية",
+            "ذبح تقربًا إلى الله في زمن مخصوص وفق أحكامها.",
+            "يعرض الكتاب شروطها ووقتها وكيفية الانتفاع بها."
+          ],
+          [
+            "التراويح",
+            "صلاة نافلة في ليالي رمضان.",
+            "وردت ضمن مباحث الصلوات الخاصة."
+          ],
+          [
+            "الكسوف والخسوف",
+            "صلوات مرتبطة بظاهرتي الكسوف والخسوف.",
+            "لكل منهما حكم وكيفية مبينة في الباب."
+          ],
+          [
+            "الاستسقاء",
+            "صلاة ودعاء لطلب السقيا.",
+            "يتناول المقرر التعريف والمشروعية والكيفية."
+          ]
+        ],
+        "apply": [
+          "أي صلاة تتعلق بطلب نزول المطر؟",
+          "صلاة الاستسقاء.",
+          "اسمها يدل على طلب السقيا."
+        ]
+      },
+      {
+        "no": "9",
+        "title": "أحكام الجنائز",
+        "en": "الفقه المنهجي · الجنائز",
+        "source": "الطهارة والصلاة، ص 247–266",
+        "tag": "study",
+        "facts": [
+          [
+            "الغسل والتكفين",
+            "من حقوق الميت على الأحياء وفق الأحكام المذكورة.",
+            "يناقش الكتاب كيفيتهما وما يراعى فيهما."
+          ],
+          [
+            "صلاة الجنازة",
+            "صلاة مخصوصة للميت لا ركوع فيها ولا سجود.",
+            "تتألف من تكبيرات وأذكار ودعاء وتسليم وفق المذهب."
+          ],
+          [
+            "الدفن",
+            "مواراة الميت بما يحفظ حرمته.",
+            "يعرض الكتاب كيفيته وأحكام القبر."
+          ],
+          [
+            "التعزية",
+            "مواساة أهل الميت وتذكيرهم بالصبر.",
+            "من آداب التعامل مع المصاب."
+          ],
+          [
+            "زيارة القبور",
+            "موضوع له أحكام وآداب في نهاية الجزء.",
+            "تُراعى الضوابط المذكورة في المقرر."
+          ]
+        ],
+        "apply": [
+          "هل تشتمل صلاة الجنازة على ركوع وسجود؟",
+          "لا.",
+          "هي صلاة قائمة ذات تكبيرات وأذكار ودعاء."
+        ]
+      },
+      {
+        "no": "10",
+        "title": "البيع وأركانه وشروطه",
+        "en": "الفقه المنهجي · الجزء السادس",
+        "source": "البيع والربا، ص 9–48",
+        "tag": "study",
+        "facts": [
+          [
+            "البيع",
+            "عقد مبادلة مال بمال تمليكًا على التأبيد وفق تعريف الكتاب.",
+            "شرع لتبادل المنافع والحاجات بالتراضي."
+          ],
+          [
+            "العاقدان",
+            "البائع والمشتري.",
+            "يشترط الكتاب أهلية التصرف والاختيار مع تفصيل الحالات."
+          ],
+          [
+            "الصيغة",
+            "ما يدل على الإيجاب والقبول ورضا المتعاقدين.",
+            "يعرض الكتاب الصريح والكناية والمعاطاة وشروط اتصال القبول بالإيجاب."
+          ],
+          [
+            "المعقود عليه",
+            "المبيع والثمن.",
+            "تبحث شروط وجوده وطهارته والمنفعة والقدرة على التسليم والعلم به بحسب الكتاب."
+          ],
+          [
+            "الخيارات",
+            "حقوق تسمح بإمضاء البيع أو فسخه في حالات معتبرة.",
+            "منها ما يتصل بالمجلس أو الشرط أو العيب وفق المبحث."
+          ],
+          [
+            "الإقالة",
+            "رفع العقد باتفاق الطرفين.",
+            "تختلف عن الفسخ المبني على خيار ثابت لأحدهما."
+          ]
+        ],
+        "apply": [
+          "ما الأركان الثلاثة للبيوع المذكورة في المقرر؟",
+          "العاقدان والصيغة والمعقود عليه.",
+          "يعرض الكتاب كل ركن وشروطه بالتفصيل."
+        ]
+      },
+      {
+        "no": "11",
+        "title": "السلم والربا والصرف",
+        "en": "الفقه المنهجي · المعاوضات",
+        "source": "البيع والربا، ص 51–98",
+        "tag": "study",
+        "facts": [
+          [
+            "السلم",
+            "بيع موصوف في الذمة بثمن معجل وفق شروط العقد.",
+            "يتناول الكتاب ضبط الصفات والأجل والقبض وشروط الصحة."
+          ],
+          [
+            "الربا",
+            "زيادة أو تأخير محرم في معاملات مخصوصة وفق ضوابط الأموال الربوية.",
+            "تدرس أنواع الربا والعلة وشروط بيع الأموال الربوية."
+          ],
+          [
+            "ربا الفضل",
+            "زيادة في أحد العوضين الربويين من الجنس الواحد عند مبادلتهما.",
+            "يبحث الفقه شروط التماثل والتقابض."
+          ],
+          [
+            "ربا النسيئة",
+            "تأخير القبض الواجب في مبادلة ربوية بحسب شروطها.",
+            "لا تختزل جميع أحكام الربا في زيادة رقمية فقط."
+          ],
+          [
+            "ربا القرض",
+            "منفعة أو زيادة مشروطة للمقرض على المقترض على الوجه المحرم.",
+            "يبحثه الكتاب ضمن فصل الربا."
+          ],
+          [
+            "الصرف",
+            "بيع الأثمان بعضها ببعض.",
+            "يتطلب ضوابط خاصة منها التقابض، والتماثل عند اتحاد الجنس وفق أحكامه."
+          ]
+        ],
+        "apply": [
+          "لماذا لا يكفي النظر إلى مقدار المال وحده لمعرفة حكم الصرف؟",
+          "لأن الجنس والتماثل والتقابض وشروط العقد تؤثر في الحكم.",
+          "ينبغي دراسة باب الصرف والربا معًا؛ المثال تعليمي وليس فتوى لصفقة فعلية."
+        ]
+      },
+      {
+        "no": "12",
+        "title": "القرض والهبة",
+        "en": "الفقه المنهجي · التبرعات",
+        "source": "البيع والربا، ص 101–134 (أبواب إضافية بالملف؛ نطاقها غير مؤكد)",
+        "tag": "extra",
+        "facts": [
+          [
+            "القرض",
+            "تمليك مال على أن يرد بدله وفق أحكامه.",
+            "يفرق المقرر بين القرض وعقود المعاوضة."
+          ],
+          [
+            "شروط القرض",
+            "ضوابط تتعلق بالعاقدين والمال والصيغة.",
+            "يبحث الكتاب الرد والشروط والأجل."
+          ],
+          [
+            "الهبة",
+            "تمليك مال دون عوض حال الحياة وفق تعريف الباب.",
+            "تختلف عن البيع المقابل بعوض."
+          ],
+          [
+            "القبض",
+            "تسلم الموهوب أو المعقود عليه وفق ضوابطه.",
+            "يناقش الكتاب أثر القبض في الهبة وشروطه."
+          ],
+          [
+            "الرجوع في الهبة",
+            "مسألة ذات قيود وأحكام خاصة.",
+            "تراجع النصوص والتفصيل في الباب قبل تطبيقها."
+          ]
+        ],
+        "apply": [
+          "ما الفرق الأساسي بين الهبة والقرض؟",
+          "الهبة تمليك دون عوض، والقرض يرد بدله.",
+          "لكل عقد أركان وشروط وآثار مختلفة."
+        ]
+      },
+      {
+        "no": "13",
+        "title": "الإجارة والجعالة والصلح والحوالة",
+        "en": "الفقه المنهجي · المعاملات",
+        "source": "البيع والربا، ص 137–195 (أبواب إضافية بالملف؛ نطاقها غير مؤكد)",
+        "tag": "extra",
+        "facts": [
+          [
+            "الإجارة",
+            "عقد على منفعة بعوض وفق الشروط.",
+            "يفرق بين المنفعة المملوكة والعين المؤجرة."
+          ],
+          [
+            "الجعالة",
+            "التزام عوض لمن يحقق عملًا أو نتيجة على الوجه المعتبر.",
+            "يعرض الكتاب الفرق بينها وبين الإجارة."
+          ],
+          [
+            "الصلح",
+            "عقد يرفع النزاع وفق ضوابطه الشرعية.",
+            "تختلف أنواعه وشروطه بحسب الحقوق موضوع النزاع."
+          ],
+          [
+            "الحوالة",
+            "نقل الدين من ذمة إلى ذمة وفق شروطه.",
+            "يتناول الكتاب أطرافها وآثار صحتها وانتهاءها."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين البيع والإجارة من حيث موضوع العقد؟",
+          "البيع يتعلق بتمليك العين أو المال، والإجارة بتمليك المنفعة بعوض.",
+          "الفرق جوهري في آثار العقد وشروطه."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sira",
+    "title": "دراسات في السيرة",
+    "en": "Prophetic Biography",
+    "code": "HADT 1202",
+    "date": "2027-01-12",
+    "time": "12:00–13:00",
+    "desc": "السيرة النبوية وأحداثها والدروس المستفادة",
+    "icon": "◈",
+    "color": "#7661a5",
+    "lessons": [
+      {
+        "no": "0",
+        "title": "مقدمات السيرة والشمائل",
+        "en": "مدخل الكتاب",
+        "source": "دراسات في السيرة النبوية، ص 2–10",
+        "tag": "mid",
+        "facts": [
+          [
+            "السيرة لغة",
+            "الطريقة والسنة والهيئة.",
+            "وفي الاصطلاح العام ترجمة حياة شخص، وفي الخاص سيرة النبي ﷺ."
+          ],
+          [
+            "أهمية السيرة",
+            "تعين على فهم الوحي والاقتداء بالنبي ﷺ.",
+            "تربط أحداث الحياة بالتطبيق العملي للقيم الإسلامية."
+          ],
+          [
+            "مصادر السيرة",
+            "القرآن والسنة وكتب السيرة والتاريخ والشعر المعاصر للعهد النبوي.",
+            "يميز الطالب مصدر الخبر من الدرس المستفاد منه."
+          ],
+          [
+            "ميزات السيرة",
+            "يعرض الكتاب الصحة والوضوح والإنسانية والشمول والواقعية.",
+            "تقدم السيرة مثالًا متكاملًا في مجالات الحياة."
+          ],
+          [
+            "أقارب النبي ﷺ",
+            "عبد الله والده، وآمنة والدته، وعبد المطلب جده.",
+            "ورد الموضوع في ص 7 ويستثنى من النصفي بحسب الجدول؛ إدراجه هنا للمنهاج الكامل."
+          ],
+          [
+            "الشمائل",
+            "أوصاف النبي ﷺ الخَلقية والخُلقية الواردة في الكتاب.",
+            "تراجع التفاصيل والروايات في ص 7–10."
+          ]
+        ],
+        "apply": [
+          "اذكر مصدرين أساسيين للسيرة.",
+          "القرآن الكريم والسنة النبوية.",
+          "ويعرض الكتاب أيضًا كتب السيرة والتاريخ والشعر المعاصر."
+        ]
+      },
+      {
+        "no": "1",
+        "title": "أحداث ما قبل البعثة",
+        "en": "الوحدة الأولى",
+        "source": "دراسات في السيرة ص 11–18",
+        "tag": "mid",
+        "facts": [
+          [
+            "النسب",
+            "محمد ﷺ بن عبد الله بن عبد المطلب من بني هاشم.",
+            "يعرض الكتاب شرف النسب ودلالاته في سياق الدعوة."
+          ],
+          [
+            "المولد",
+            "ولد في عام الفيل يوم الاثنين كما ورد في الكتاب.",
+            "يدرس الطالب الحدث وصلته بحماية الله للبيت."
+          ],
+          [
+            "الرضاعة",
+            "أرضعته حليمة السعدية، وذكرت ثويبة ضمن مرضعاته.",
+            "يعرض الكتاب أحداثًا ودروسًا تتصل بالرضاعة في البادية."
+          ],
+          [
+            "شق الصدر",
+            "حادثة وردت في طفولته عند حليمة بحسب الرواية المذكورة.",
+            "تناقش الوحدة دلالاتها."
+          ],
+          [
+            "الكفالة",
+            "كفله جده عبد المطلب ثم عمه أبو طالب بعد وفاة أمه.",
+            "ترتبط مراحل الكفالة بنشأته ويتُمه."
+          ],
+          [
+            "رعي الغنم",
+            "من أعماله قبل البعثة.",
+            "يستنبط الكتاب معاني الصبر والتواضع وتحمل المسؤولية."
+          ]
+        ],
+        "apply": [
+          "من كفله بعد وفاة جده؟",
+          "عمه أبو طالب.",
+          "انتقلت كفالته من جده إلى عمه."
+        ]
+      },
+      {
+        "no": "2",
+        "title": "شباب النبي ﷺ",
+        "en": "الوحدة الثانية",
+        "source": "دراسات في السيرة ص 19–24",
+        "tag": "mid",
+        "facts": [
+          [
+            "رحلة الشام",
+            "خرج مع عمه أبو طالب في شبابه.",
+            "تتناول الوحدة قصة بحيرى والدروس المستفادة."
+          ],
+          [
+            "حلف الفضول",
+            "حلف لنصرة المظلوم ورد الحقوق.",
+            "شهد النبي ﷺ الحلف قبل البعثة، وأقر معنى نصرة المظلوم."
+          ],
+          [
+            "التجارة",
+            "عمل في تجارة خديجة رضي الله عنها.",
+            "يربط الكتاب ذلك بالأمانة والصدق."
+          ],
+          [
+            "الزواج من خديجة",
+            "تزوجها قبل البعثة.",
+            "يعرض المقرر مكانتها ومساندتها."
+          ],
+          [
+            "بناء الكعبة",
+            "شارك في حل النزاع حول وضع الحجر الأسود.",
+            "يبرز الحدث الحكمة في حل الخلاف بما يحفظ مشاركة الأطراف."
+          ]
+        ],
+        "apply": [
+          "ما القيمة الرئيسية في حلف الفضول؟",
+          "نصرة المظلوم وإقامة العدل.",
+          "يربط الكتاب الحدث بقيمة التعاون في الخير."
+        ]
+      },
+      {
+        "no": "3",
+        "title": "البعثة ومراحل الدعوة",
+        "en": "الوحدة الثالثة",
+        "source": "دراسات في السيرة ص 25–34",
+        "tag": "mid",
+        "facts": [
+          [
+            "غار حراء",
+            "موضع اعتكاف النبي ﷺ قبل نزول الوحي.",
+            "يعرض الكتاب إرهاصات الوحي وأهمية الخلوة والتأمل."
+          ],
+          [
+            "بدء الوحي",
+            "جاء جبريل عليه السلام للنبي ﷺ بأول آيات اقرأ.",
+            "توضح الوحدة تثبيت خديجة له ولقاء ورقة بن نوفل."
+          ],
+          [
+            "ورقة بن نوفل",
+            "عرف ما جاء النبي ﷺ من الوحي بحسب الرواية.",
+            "بيّن أن الناموس الذي جاءه هو الذي نزل على موسى."
+          ],
+          [
+            "فترة الوحي",
+            "انقطاع مؤقت للوحي كما يذكر الكتاب.",
+            "تلاه نزول آيات المدثر وبداية الإنذار."
+          ],
+          [
+            "الدعوة السرية",
+            "مرحلة أولى من الدعوة استمرت ثلاث سنوات بحسب المقرر.",
+            "اتجهت إلى بناء جماعة مؤمنة وتربيتها."
+          ],
+          [
+            "الجهر بالدعوة",
+            "إعلان الدعوة للناس بعد المرحلة السرية.",
+            "يتناول الكتاب إنذار العشيرة وموقف قريش."
+          ]
+        ],
+        "apply": [
+          "بماذا بدأ الوحي في غار حراء؟",
+          "بأول آيات سورة العلق: اقرأ باسم ربك الذي خلق.",
+          "تناقش الوحدة بداية الوحي ومراحل الدعوة."
+        ]
+      },
+      {
+        "no": "4a",
+        "title": "موقف قريش والهجرة إلى الحبشة",
+        "en": "الوحدة الرابعة · الجزء الأول",
+        "source": "دراسات في السيرة ص 35–50",
+        "tag": "mid",
+        "facts": [
+          [
+            "الإيذاء",
+            "واجه النبي ﷺ وأصحابه أذى المشركين بعد الجهر بالدعوة.",
+            "يناقش الكتاب صور الابتلاء والثبات."
+          ],
+          [
+            "المقاطعة الشاملة",
+            "حصار اجتماعي واقتصادي تعرض له بنو هاشم ومن معهم.",
+            "تستخلص الوحدة معاني الصبر والتكافل."
+          ],
+          [
+            "المفاوضات",
+            "محاولات لصرف النبي ﷺ عن الدعوة مقابل عروض مختلفة.",
+            "يبين الكتاب ثباته على المبدأ."
+          ],
+          [
+            "الهجرة إلى الحبشة",
+            "انتقال بعض المسلمين إلى الحبشة طلبًا للأمان.",
+            "يذكر الكتاب عدل النجاشي سببًا لاختيارها."
+          ],
+          [
+            "جعفر بن أبي طالب",
+            "تحدث أمام النجاشي مبينًا رسالة الإسلام.",
+            "تظهر القصة أثر حسن البيان وصدق الخطاب."
+          ]
+        ],
+        "apply": [
+          "لماذا اختيرت الحبشة للهجرة؟",
+          "لوجود ملك عادل لا يُظلم عنده أحد بحسب الرواية.",
+          "كان مقصد الهجرة حفظ الدين والنفس من الأذى."
+        ]
+      },
+      {
+        "no": "4b",
+        "title": "عام الحزن والطائف والإسراء",
+        "en": "الوحدة الرابعة · الجزء الثاني",
+        "source": "دراسات في السيرة ص 50–59",
+        "tag": "study",
+        "facts": [
+          [
+            "عام الحزن",
+            "العام الذي توفي فيه أبو طالب وخديجة رضي الله عنها بحسب تسمية السيرة.",
+            "اجتمع فقد الحماية والمساندة مع صعوبات الدعوة."
+          ],
+          [
+            "الطائف",
+            "رحلة النبي ﷺ للدعوة بعد اشتداد أذى قريش.",
+            "تبرز الوحدة الصبر والرحمة واستمرار الدعوة."
+          ],
+          [
+            "الإسراء",
+            "رحلة النبي ﷺ ليلًا من المسجد الحرام إلى المسجد الأقصى.",
+            "يعرض الكتاب مشروعية الاعتقاد بالمعجزة ودلالاتها."
+          ],
+          [
+            "المعراج",
+            "العروج إلى السماوات كما في الروايات المقررة.",
+            "ترتبط به فريضة الصلاة."
+          ],
+          [
+            "المسجد الأقصى",
+            "موضع انتهاء الإسراء وبداية المعراج في سياق الوحدة.",
+            "يناقش الكتاب مكانته الدينية."
+          ]
+        ],
+        "apply": [
+          "ما الفرق بين الإسراء والمعراج؟",
+          "الإسراء من المسجد الحرام إلى الأقصى، والمعراج العروج إلى السماوات.",
+          "هما مرحلتان في المعجزة كما يعرضها الكتاب."
+        ]
+      },
+      {
+        "no": "4c",
+        "title": "عرض الدعوة وبيعتا العقبة",
+        "en": "الوحدة الرابعة · الجزء الثالث",
+        "source": "دراسات في السيرة ص 60–69",
+        "tag": "study",
+        "facts": [
+          [
+            "عرض الدعوة على القبائل",
+            "واصل النبي ﷺ دعوته في المواسم وبين القبائل.",
+            "توضح الوحدة البحث عن بيئة تستقبل الرسالة."
+          ],
+          [
+            "بدء إسلام الأنصار",
+            "استجاب أفراد من أهل يثرب للدعوة.",
+            "مهدت الاستجابة لبيعة العقبة."
+          ],
+          [
+            "العقبة الأولى",
+            "بيعة على الإيمان والطاعة وترك المحرمات المذكورة.",
+            "أرسل النبي ﷺ مصعب بن عمير للتعليم والدعوة."
+          ],
+          [
+            "مصعب بن عمير",
+            "قام بتعليم أهل المدينة القرآن والإسلام.",
+            "يبرز دوره أهمية العلم قبل الانتقال إلى المدينة."
+          ],
+          [
+            "العقبة الثانية",
+            "بيعة تضمنت النصرة والحماية بالإضافة إلى الالتزام بالإسلام.",
+            "كانت تمهيدًا للهجرة."
+          ]
+        ],
+        "apply": [
+          "من المبعوث لتعليم أهل المدينة بعد العقبة الأولى؟",
+          "مصعب بن عمير.",
+          "ارتبطت مهمته بالدعوة والتعليم."
+        ]
+      },
+      {
+        "no": "5",
+        "title": "الهجرة إلى المدينة",
+        "en": "الوحدة الخامسة",
+        "source": "دراسات في السيرة ص 70–88",
+        "tag": "study",
+        "facts": [
+          [
+            "الهجرة",
+            "انتقال النبي ﷺ والمسلمين إلى المدينة في سياق بناء المجتمع المسلم.",
+            "يصفها الكتاب بأنها نقطة تحول وانطلاق."
+          ],
+          [
+            "الأخذ بالأسباب",
+            "التخطيط والعمل مع التوكل على الله.",
+            "تناقش الوحدة الدروس المستفادة من ترتيبات الهجرة."
+          ],
+          [
+            "أبو بكر الصديق",
+            "صاحب النبي ﷺ في الهجرة.",
+            "يظهر الحدث قيمة الصحبة والثبات."
+          ],
+          [
+            "الغار",
+            "موضع اختباء النبي ﷺ وصاحبه في طريق الهجرة كما في القصة.",
+            "يستخلص الكتاب دلالات التوكل والطمأنينة."
+          ],
+          [
+            "الوصول إلى المدينة",
+            "انتقال إلى مرحلة جديدة من الدعوة.",
+            "تبدأ الوحدة التالية بمظاهر الاستقبال وتأسيس المجتمع."
+          ]
+        ],
+        "apply": [
+          "ما المعنى الذي تجمعه قصة الهجرة بين التوكل والعمل؟",
+          "الأخذ بالأسباب لا ينافي التوكل.",
+          "يبرز الكتاب الجمع بين حسن التخطيط والثقة بالله."
+        ]
+      },
+      {
+        "no": "6",
+        "title": "تأسيس الدولة في المدينة",
+        "en": "الوحدة السادسة",
+        "source": "دراسات في السيرة ص 89–111",
+        "tag": "study",
+        "facts": [
+          [
+            "قباء",
+            "استقبل أهل المدينة النبي ﷺ، ونزل بقباء في بداية وصوله.",
+            "تذكر الوحدة بناء المسجد في قباء."
+          ],
+          [
+            "المسجد النبوي",
+            "من أسس المجتمع الجديد.",
+            "كان موضع عبادة وتعليم واجتماع وتوجيه."
+          ],
+          [
+            "المؤاخاة",
+            "ربط المهاجرين والأنصار بأخوة تعزز التكافل.",
+            "تعالج آثار الانتقال وتدعم الوحدة الاجتماعية."
+          ],
+          [
+            "الوثيقة الدستورية",
+            "وثيقة تنظم علاقات مكونات المجتمع في المدينة.",
+            "يعرض الكتاب حقوق المجتمع والتزاماته ضمن سياق التأسيس."
+          ],
+          [
+            "أبو أيوب الأنصاري",
+            "نزل النبي ﷺ عنده بعد وصوله المدينة كما في الوحدة.",
+            "يتصل الحدث بكرم الاستقبال والمساندة."
+          ]
+        ],
+        "apply": [
+          "اذكر ثلاثة أسس يناقشها الكتاب في بناء مجتمع المدينة.",
+          "بناء المسجد، المؤاخاة، والوثيقة الدستورية.",
+          "تمثل أسسًا دينية واجتماعية وتنظيمية."
+        ]
+      },
+      {
+        "no": "7a",
+        "title": "غزوتا بدر وأحد",
+        "en": "الوحدة السابعة · الغزوات",
+        "source": "دراسات في السيرة ص 112–133",
+        "tag": "study",
+        "facts": [
+          [
+            "بدر",
+            "أول الغزوات الكبرى التي يعرضها الباب.",
+            "يدرس الطالب أسبابها ونتائجها والدروس المستفادة دون الاقتصار على الأسماء."
+          ],
+          [
+            "الشورى",
+            "مراجعة الرأي والتشاور قبل اتخاذ القرارات.",
+            "يبرز الكتاب أهمية الشورى في أحداث بدر وأحد."
+          ],
+          [
+            "أحد",
+            "غزوة جاءت بعد بدر.",
+            "يناقش الكتاب الابتلاء ونتائج مخالفة التوجيهات."
+          ],
+          [
+            "الثبات",
+            "الاستمرار على الحق عند الشدة.",
+            "تربط الوحدة بين الأحداث والمعاني التربوية."
+          ]
+        ],
+        "apply": [
+          "ما القيمة المتعلقة باتخاذ القرار في الغزوتين؟",
+          "الشورى.",
+          "تؤكد أحداث الوحدة أهمية التشاور والمسؤولية."
+        ]
+      },
+      {
+        "no": "7b",
+        "title": "الأحزاب والحديبية وفتح مكة",
+        "en": "الوحدة السابعة · بقية الغزوات",
+        "source": "دراسات في السيرة ص 134–156",
+        "tag": "study",
+        "facts": [
+          [
+            "الأحزاب",
+            "غزوة ارتبطت باجتماع الأحزاب ضد المدينة.",
+            "تتناول الوحدة معاني التعاون والصبر والثبات."
+          ],
+          [
+            "الحديبية",
+            "صلح بين النبي ﷺ وقريش.",
+            "يعرض الكتاب المفاوضات والدروس المتعلقة بالوفاء بالعهد والنظر إلى المآلات."
+          ],
+          [
+            "فتح مكة",
+            "حدث عودة المسلمين إلى مكة بعد المرحلة السابقة.",
+            "يناقش المقرر أسبابه وأحداثه والمعاني المستفادة."
+          ],
+          [
+            "مكاتبة الملوك",
+            "رسائل أرسلها النبي ﷺ إلى الملوك والأمراء للدعوة إلى الإسلام.",
+            "يعرضها الكتاب في ص 155 ضمن توسع الدعوة."
+          ]
+        ],
+        "apply": [
+          "ما الحدث الذي يمثل مثالًا للتفاوض والصلح مع قريش؟",
+          "الحديبية.",
+          "تتناول الوحدة قيمة العهد والنظر إلى النتائج بعيدة المدى."
+        ]
+      },
+      {
+        "no": "8",
+        "title": "علاقات المدينة والصراع مع بعض القبائل اليهودية",
+        "en": "الوحدة الثامنة",
+        "source": "دراسات في السيرة ص 157–169",
+        "tag": "study",
+        "facts": [
+          [
+            "سياق المدينة",
+            "يناقش الكتاب الجماعات والعلاقات القائمة في المدينة عند الهجرة.",
+            "تُدرس الأحداث التاريخية في ظروفها الخاصة، دون تعميم على جماعات معاصرة."
+          ],
+          [
+            "بنو قينقاع",
+            "إحدى الجماعات التي يتناول الكتاب أحداثها في المدينة.",
+            "يبحث النص السياق والأسباب والنتائج."
+          ],
+          [
+            "خيبر",
+            "حدث يتناوله الكتاب ضمن الوحدة، ويذكر موقع خيبر شمال المدينة.",
+            "تُراجع روايات الغزوة والدروس في موضعها."
+          ],
+          [
+            "العهد",
+            "الوفاء بالالتزامات والعهود من الموضوعات التي ترتبط بالسياق السياسي للمدينة.",
+            "تُدرس الوقائع من الروايات المقررة وفق ظروفها."
+          ]
+        ],
+        "apply": [
+          "كيف ينبغي دراسة أحداث الصراع في السيرة؟",
+          "من خلال سياقها التاريخي وأطرافها وأسبابها المحددة.",
+          "لا يصح تعميم أفعال أطراف تاريخية على أناس في الحاضر."
+        ]
+      },
+      {
+        "no": "9",
+        "title": "المنافقون وحجة الوداع",
+        "en": "الوحدة التاسعة وخاتمة الملف",
+        "source": "دراسات في السيرة ص 170–175",
+        "tag": "study",
+        "facts": [
+          [
+            "النفاق",
+            "يتناول الكتاب ظاهرة المنافقين في المدينة وأثرها على المجتمع.",
+            "تدرس الوقائع الواردة لا الحكم على ضمائر أفراد معاصرين."
+          ],
+          [
+            "عبد الله بن أبي",
+            "شخصية يذكرها المقرر في سياق أحداث النفاق.",
+            "يعرض الكتاب وقائع الأذى والتحريض."
+          ],
+          [
+            "حادثة الإفك",
+            "واقعة اتهام عائشة رضي الله عنها بالباطل، يناقشها الكتاب في ص 173.",
+            "تظهر أهمية التثبت وعدم نقل الشائعات."
+          ],
+          [
+            "لمز المؤمنين",
+            "يناقش الكتاب انتقاد المنافقين لبعض أعمال المؤمنين.",
+            "تربط الروايات بين الصدق والإخلاص وحماية المجتمع."
+          ],
+          [
+            "حجة الوداع",
+            "الحجة التي حجها النبي ﷺ في أواخر حياته كما في خاتمة الملف.",
+            "يراجع الطالب تفاصيل الخطبة والمعاني المذكورة في ص 175."
+          ]
+        ],
+        "apply": [
+          "ما الدرس المرتبط بحادثة الإفك عند تداول الأخبار؟",
+          "وجوب التثبت وعدم نقل الاتهامات بلا دليل.",
+          "يناقش الكتاب خطورة نشر الباطل وآثاره الاجتماعية."
+        ]
+      }
+    ]
+  }
+]
